@@ -6,17 +6,23 @@ Proposal: `docs/SNAM.pdf`, slides: `docs/merger_case_proposal_updated_v3.pptx`.
 ## Layout
 
 ```
-config/aliases.csv      hand-curated company name aliases (versioned)
-data/raw/               original exports, never modified (git-ignored)
-data/processed/         pipeline outputs (git-ignored)
-src/names.py            title -> company name parsing and normalisation
-src/prepare_data.py     step 1: cases.parquet, case_company_edges.parquet, data_prep_report.md
-src/clean_data.py       step 1b: cleaning rules R1-R7 -> *_clean.parquet, cleaning_log.csv
-src/build_network.py    step 2: company network, measures, communities, snapshots
-src/feasibility.py      step 3: per-year positives, coverage, reachability
-results/                reports and tables
-cleaning_eda.ipynb      self-contained: the code of all scripts above, run from data/raw, plus the EDA
-notebooks/explore.ipynb interactive exploration (run main.py first)
+main.py                       runs the whole pipeline (steps 1, 1b, 2, 3)
+config/aliases.csv            hand-curated name aliases, applied while parsing titles
+config/cleaning_aliases.csv   verified typo/variant merges for cleaning rule R4
+data/raw/                     original exports, never modified (git-ignored)
+data/processed/               pipeline outputs: parquet tables, GraphML (git-ignored)
+src/names.py                  title -> company name parsing and normalisation
+src/prepare_data.py           step 1: cases.parquet, case_company_edges.parquet
+src/clean_data.py             step 1b: cleaning rules R1-R7 -> *_clean.parquet
+src/build_network.py          step 2: company network, measures, communities, snapshots
+src/feasibility.py            step 3: per-year positives, coverage, reachability
+notebooks/cleaning_eda.ipynb  self-contained: the code of all scripts, run from data/raw, plus the EDA
+notebooks/explore.ipynb       interactive exploration (run main.py first)
+results/reports/              markdown reports written by each step
+results/tables/               CSV tables (cleaning log, snapshots, feasibility, network comparison)
+results/figures/              charts saved by cleaning_eda.ipynb
+docs/                         proposal, slides, data documentation
+archive/                      old bundles kept for reference (git-ignored)
 ```
 
 ## Data

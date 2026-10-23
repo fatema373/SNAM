@@ -9,7 +9,7 @@ company pairs that first appear together in a case during year Y+1 and report:
   - how many positives involve a hub company (>= HUB_CASES prior cases)
 
 Reads  data/processed/case_company_edges.parquet
-Writes results/feasibility_by_year.csv, results/feasibility_report.md
+Writes results/tables/feasibility_by_year.csv, results/reports/feasibility_report.md
 """
 
 from collections import defaultdict
@@ -20,7 +20,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 EDGES = ROOT / "data" / "processed" / "case_company_edges.parquet"
-RESULTS = ROOT / "results"
+REPORTS = ROOT / "results" / "reports"
+TABLES = ROOT / "results" / "tables"
 
 FIRST_COMPLETE_YEAR = 1990
 LAST_COMPLETE_YEAR = 2025  # 2026 is partial; reported but flagged
@@ -110,8 +111,9 @@ def main():
         })
 
     table = pd.DataFrame(rows)
-    RESULTS.mkdir(parents=True, exist_ok=True)
-    table.to_csv(RESULTS / "feasibility_by_year.csv", index=False)
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    TABLES.mkdir(parents=True, exist_ok=True)
+    table.to_csv(TABLES / "feasibility_by_year.csv", index=False)
 
     complete = table[~table["partial_year"]]
     recent = complete[complete["target_year"] >= 2015]
@@ -147,7 +149,7 @@ def main():
                                                  ".3f", ".2e", ".3f", ".3f", ".3f")),
         "",
     ])
-    (RESULTS / "feasibility_report.md").write_text(report, encoding="utf-8")
+    (REPORTS / "feasibility_report.md").write_text(report, encoding="utf-8")
     print(report)
 
 

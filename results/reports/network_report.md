@@ -22,7 +22,7 @@ Two companies are linked when they appear in the same EC merger case.
 - Average clustering coefficient: 0.457
 - Transitivity (global clustering): 0.088
 - Degree assortativity: -0.036
-- Diameter of largest component (approximate lower bound): 21
+- Diameter of largest component (approximate lower bound): 22
 
 ## Communities (Louvain, weighted, largest component)
 - Communities: 65

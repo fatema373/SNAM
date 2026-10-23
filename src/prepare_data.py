@@ -3,7 +3,7 @@
 Reads  data/raw/case-data-M.json (+ the DIW CSV for a coverage audit)
 Writes data/processed/cases.parquet
        data/processed/case_company_edges.parquet
-       results/data_prep_report.md
+       results/reports/data_prep_report.md
 """
 
 import json
@@ -18,7 +18,7 @@ RAW_JSON = ROOT / "data" / "raw" / "case-data-M.json"
 RAW_DIW = ROOT / "data" / "raw" / "eu_merger_control_database_data.csv"
 ALIASES = ROOT / "config" / "aliases.csv"
 PROCESSED = ROOT / "data" / "processed"
-RESULTS = ROOT / "results"
+REPORTS = ROOT / "results" / "reports"
 
 # Fallback order for the event (start) date of a case. DIW only fills cases where
 # the EC export has neither a notification nor an initiation date.
@@ -245,7 +245,7 @@ def write_report(cases: pd.DataFrame, edges: pd.DataFrame, audit: dict,
 
 def main():
     PROCESSED.mkdir(parents=True, exist_ok=True)
-    RESULTS.mkdir(parents=True, exist_ok=True)
+    REPORTS.mkdir(parents=True, exist_ok=True)
 
     aliases = load_aliases(ALIASES)
     diw = load_diw()
@@ -256,7 +256,7 @@ def main():
     cases.to_parquet(PROCESSED / "cases.parquet", index=False)
     edges.to_parquet(PROCESSED / "case_company_edges.parquet", index=False)
     report = write_report(cases, edges, audit, outcome_check(cases, diw), variants)
-    (RESULTS / "data_prep_report.md").write_text(report, encoding="utf-8")
+    (REPORTS / "data_prep_report.md").write_text(report, encoding="utf-8")
     print(report)
 
 

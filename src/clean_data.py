@@ -2,7 +2,7 @@
 
 Runs after prepare_data.py. It does NOT need the raw EC JSON: it starts from the
 company lists already parsed into data/processed/cases.parquet and fixes the problems
-found in the data audit (see results/cleaning_report.md).
+found in the data audit (see results/reports/cleaning_report.md).
 
 Cleaning rules (Lecture 4, "graph identification": make sure the graph is right
 before analysing it):
@@ -31,8 +31,8 @@ Writes data/processed/cases_clean.parquet
        data/processed/case_company_edges_clean.parquet
        data/processed/company_edges_clean.parquet   (pairs, with Newman weights)
        data/processed/company_nodes_clean.parquet
-       results/cleaning_log.csv                      (every name change)
-       results/cleaning_report.md
+       results/tables/cleaning_log.csv                      (every name change)
+       results/reports/cleaning_report.md
 """
 
 import re
@@ -44,7 +44,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
-RESULTS = ROOT / "results"
+REPORTS = ROOT / "results" / "reports"
+TABLES = ROOT / "results" / "tables"
 ALIASES = ROOT / "config" / "cleaning_aliases.csv"
 
 # R3: names that are only a file reference left over from a bracket, e.g. "35271)",
@@ -237,13 +238,15 @@ def main():
     cases, log, summary = clean_cases(cases, aliases)
     edges, pairs, nodes = build_tables(cases)
 
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    TABLES.mkdir(parents=True, exist_ok=True)
     cases.to_parquet(PROCESSED / "cases_clean.parquet", index=False)
     edges.to_parquet(PROCESSED / "case_company_edges_clean.parquet", index=False)
     pairs.to_parquet(PROCESSED / "company_edges_clean.parquet", index=False)
     nodes.to_parquet(PROCESSED / "company_nodes_clean.parquet", index=False)
-    log.to_csv(RESULTS / "cleaning_log.csv", index=False)
+    log.to_csv(TABLES / "cleaning_log.csv", index=False)
     text = report(summary, log, cases, edges, pairs, nodes, before)
-    (RESULTS / "cleaning_report.md").write_text(text, encoding="utf-8")
+    (REPORTS / "cleaning_report.md").write_text(text, encoding="utf-8")
     print(text)
 
 

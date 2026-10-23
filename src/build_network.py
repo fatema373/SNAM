@@ -7,8 +7,8 @@ Reads  data/processed/case_company_edges.parquet
 Writes data/processed/company_nodes.parquet
        data/processed/company_edges.parquet
        data/processed/company_network.graphml   (for Gephi / other tools)
-       results/network_report.md
-       results/network_snapshots.csv            (cumulative yearly and five-year windows)
+       results/reports/network_report.md
+       results/tables/network_snapshots.csv            (cumulative yearly and five-year windows)
 """
 
 from itertools import combinations
@@ -21,7 +21,8 @@ from networkx.algorithms.community import louvain_communities, modularity
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
-RESULTS = ROOT / "results"
+REPORTS = ROOT / "results" / "reports"
+TABLES = ROOT / "results" / "tables"
 
 SEED = 42
 BETWEENNESS_SAMPLE = 1000  # sampled source nodes for approximate betweenness
@@ -157,11 +158,12 @@ def main():
     snaps = snapshots(edges, pairs)
 
     PROCESSED.mkdir(parents=True, exist_ok=True)
-    RESULTS.mkdir(parents=True, exist_ok=True)
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    TABLES.mkdir(parents=True, exist_ok=True)
     company_nodes.to_parquet(PROCESSED / "company_nodes.parquet", index=False)
     pairs.to_parquet(PROCESSED / "company_edges.parquet", index=False)
     nx.write_graphml(g, PROCESSED / "company_network.graphml")
-    snaps.to_csv(RESULTS / "network_snapshots.csv", index=False)
+    snaps.to_csv(TABLES / "network_snapshots.csv", index=False)
 
     degrees = pd.Series(dict(g.degree()))
     weights = pairs["weight"]
@@ -225,7 +227,7 @@ def main():
         shown.to_markdown(index=False),
         "",
     ])
-    (RESULTS / "network_report.md").write_text(report, encoding="utf-8")
+    (REPORTS / "network_report.md").write_text(report, encoding="utf-8")
     print(report)
 
 
