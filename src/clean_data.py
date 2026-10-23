@@ -197,6 +197,8 @@ def build_tables(cases: pd.DataFrame):
 
 def report(summary, log, cases, edges, pairs, nodes, before) -> str:
     by_rule = log["rule"].value_counts()
+    before_pairs = pd.Series(Counter(p for names in before.groupby("case_id")["company"].apply(list)
+                                     for p in combinations(sorted(names), 2)))   # pair -> shared cases
     biggest = (log[log["rule"].str.startswith(("R4", "R5"))]
                .assign(cases=lambda d: d["before"].map(before["company"].value_counts()))
                .sort_values("cases", ascending=False).head(15))
@@ -220,8 +222,8 @@ def report(summary, log, cases, edges, pairs, nodes, before) -> str:
         "|---|---:|---:|",
         f"| case-company edges | {len(before):,} | {len(edges):,} |",
         f"| companies | {before['company'].nunique():,} | {len(nodes):,} |",
-        f"| company pairs | 20,449 | {len(pairs):,} |",
-        f"| pairs seen in 2+ cases | 838 | {(pairs['weight'] > 1).sum():,} |",
+        f"| company pairs | {len(before_pairs):,} | {len(pairs):,} |",
+        f"| pairs seen in 2+ cases | {(before_pairs > 1).sum():,} | {(pairs['weight'] > 1).sum():,} |",
         "",
         "## Merges that touch the most cases",
         biggest[["before", "after", "rule", "cases"]].to_markdown(index=False),

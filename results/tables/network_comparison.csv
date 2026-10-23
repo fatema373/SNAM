@@ -1,8 +1,0 @@
-,Real,Rewired,Random (ER)
-companies,14225.0,14225.0,14225.0
-links,20407.0,20407.0,20407.0
-mean degree,2.87,2.87,2.87
-max degree,208.0,208.0,11.0
-average clustering,0.458,0.003,0.0
-avg shortest path,6.07,5.8,8.9
-giant component share,0.702,0.925,0.926

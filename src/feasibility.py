@@ -8,7 +8,7 @@ company pairs that first appear together in a case during year Y+1 and report:
   - how many positives are reachable by structure: same component, common neighbour
   - how many positives involve a hub company (>= HUB_CASES prior cases)
 
-Reads  data/processed/case_company_edges.parquet
+Reads  data/processed/case_company_edges_clean.parquet   (output of clean_data.py)
 Writes results/tables/feasibility_by_year.csv, results/reports/feasibility_report.md
 """
 
@@ -19,7 +19,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-EDGES = ROOT / "data" / "processed" / "case_company_edges.parquet"
+EDGES = ROOT / "data" / "processed" / "case_company_edges_clean.parquet"
 REPORTS = ROOT / "results" / "reports"
 TABLES = ROOT / "results" / "tables"
 

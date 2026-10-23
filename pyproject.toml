@@ -5,6 +5,7 @@ description = "Predicting new company co-participation in EU merger cases (CSCE 
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "ipykernel>=7.4.0",
     "matplotlib>=3.8",
     "networkx>=3.2",
     "pandas>=2.2",

@@ -14,8 +14,8 @@ data/processed/               pipeline outputs: parquet tables, GraphML (git-ign
 src/names.py                  title -> company name parsing and normalisation
 src/prepare_data.py           step 1: cases.parquet, case_company_edges.parquet
 src/clean_data.py             step 1b: cleaning rules R1-R7 -> *_clean.parquet
-src/build_network.py          step 2: company network, measures, communities, snapshots
-src/feasibility.py            step 3: per-year positives, coverage, reachability
+src/build_network.py          step 2: company network, measures, communities, snapshots (cleaned data)
+src/feasibility.py            step 3: per-year positives, coverage, reachability (cleaned data)
 notebooks/cleaning_eda.ipynb  self-contained: the code of all scripts, run from data/raw, plus the EDA
 notebooks/explore.ipynb       interactive exploration (run main.py first)
 results/reports/              markdown reports written by each step

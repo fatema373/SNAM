@@ -3,7 +3,7 @@
 Two companies are linked when they appear in the same merger case. The link carries how
 many cases they share (weight) and the year they first appeared together (first_year).
 
-Reads  data/processed/case_company_edges.parquet
+Reads  data/processed/case_company_edges_clean.parquet   (output of clean_data.py)
 Writes data/processed/company_nodes.parquet
        data/processed/company_edges.parquet
        data/processed/company_network.graphml   (for Gephi / other tools)
@@ -122,7 +122,7 @@ def centrality_table(g: nx.Graph, lcc: nx.Graph) -> pd.DataFrame:
 
 
 def main():
-    edges = pd.read_parquet(PROCESSED / "case_company_edges.parquet")
+    edges = pd.read_parquet(PROCESSED / "case_company_edges_clean.parquet")
     nodes = company_table(edges)
     pairs = company_pairs(edges)
     g = projection_graph(nodes, pairs)
@@ -139,7 +139,7 @@ def main():
     lcc = g.subgraph(comps[0]).copy()
     whole = snapshot(g)
     assortativity = nx.degree_assortativity_coefficient(g)
-    diameter = nx.approximation.diameter(lcc)
+    diameter = nx.approximation.diameter(lcc, seed=SEED)
 
     communities = louvain_communities(lcc, weight="weight", seed=SEED)
     communities = sorted(communities, key=len, reverse=True)

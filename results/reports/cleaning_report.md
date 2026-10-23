@@ -19,8 +19,8 @@
 |---|---:|---:|
 | case-company edges | 25,486 | 25,455 |
 | companies | 14,262 | 14,225 |
-| company pairs | 20,449 | 20,407 |
-| pairs seen in 2+ cases | 838 | 850 |
+| company pairs | 20,404 | 20,407 |
+| pairs seen in 2+ cases | 859 | 850 |
 
 ## Merges that touch the most cases
 | before                                | after                              | rule                |   cases |
