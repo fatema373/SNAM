@@ -71,3 +71,4 @@ uv run main.py     # runs all steps
   remedies > Phase 1 clearance > referral > withdrawal). Also `phase2`, `remedies`, and
   `outcome_date` (adoption date).
   When outcomes are used as features, only use cases whose `outcome_date` is before the cutoff.
+# SNAM
