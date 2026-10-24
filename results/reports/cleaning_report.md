@@ -3,24 +3,25 @@
 ## Records
 - Cases in: 10,335
 - R1 dropped ancillary procedures (.AP): 17
-- R2 dropped cases without a date: 7
-- Cases out: 10,311
+- R2 dropped cases without a date: 149
+- Cases out: 10,169
 
 ## Names (entity resolution)
-- Distinct names before: 14,280; after merging (R4-R5): 14,234; after splitting placeholders (R7): 14,251
+- Distinct names before: 14,101; after merging (R4-R5): 14,056; after splitting placeholders (R7): 14,067
 - R4 manual alias: 43 changes
 - R7 generic placeholder: 34 changes
+- R8 CVC/KKR removed: 10 changes
 - R5 spelling variant: 5 changes
 - R3 manual: 1 changes
-- R6 carve-out nodes flagged as 'asset': 428
+- R6 carve-out nodes flagged as 'asset': 420
 
 ## Network tables, before -> after
 | table | before | after |
 |---|---:|---:|
-| case-company edges | 25,486 | 25,455 |
-| companies | 14,281 | 14,251 |
-| company pairs | 20,418 | 20,423 |
-| pairs seen in 2+ cases | 850 | 840 |
+| case-company edges | 25,143 | 24,837 |
+| companies | 14,102 | 14,067 |
+| company pairs | 20,145 | 19,752 |
+| pairs seen in 2+ cases | 836 | 799 |
 
 ## Merges that touch the most cases
 | before                                | after                              | rule                |   cases |

@@ -1,12 +1,12 @@
 ,value
-companies,14251
-links,20423
-mean degree,2.87
+companies,14067
+links,19752
+mean degree,2.81
 median degree,2
-max degree,202
-average clustering,0.457
-transitivity,0.092
-avg shortest path (giant component),6.11
-giant component share,0.703
-communities (Louvain),68
-modularity,0.841
+max degree,180
+average clustering,0.449
+transitivity,0.105
+avg shortest path (giant component),6.21
+giant component share,0.688
+communities (Louvain),66
+modularity,0.847

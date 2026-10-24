@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparing the EU Merger Data</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+* { box-sizing: border-box; margin: 0; }
+section { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+section aside { display: none; }
+table { border-collapse: collapse; } th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid #DAD8CF; }
+.arrow { display: flex; align-items: center; justify-content: center; font-size: 36px; }
+body { background: #2b2f36; padding: 24px 16px; font-family: 'IBM Plex Sans', Arial, sans-serif; }
+.slide { width: min(1200px, 100%); aspect-ratio: 16 / 9; margin: 0 auto; container-type: inline-size; overflow: hidden; }
+.frame { width: 1920px; height: 1080px; transform: scale(calc(100cqw / 1920px)); transform-origin: 0 0; }
+@supports not (transform: scale(calc(100cqw / 1920px))) { .frame { zoom: 0.6; } }
+.notes { width: min(1200px, 100%); margin: 0 auto 40px; background: #F7F6F2; color: #14213D; padding: 20px 24px;
+         font-size: 17px; line-height: 1.5; border-radius: 0 0 10px 10px; }
+.notes p { margin-top: 6px; }
+</style></head><body>
+<h1 style="color:#F7F6F2;text-align:center;margin-bottom:24px;font-size:28px">Preparing the EU Merger Data</h1>
+<div class="slide"><div class="frame"><section id="cover" data-transition="fade" style="background:#14213D;color:#F7F6F2;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px;display:flex;flex-direction:column;justify-content:space-between">
+<p style="font-size:26px;letter-spacing:3px;text-transform:uppercase;color:#8FB8EA;font-weight:500">CSCE 5265 · Part 1 of 2 · Data preparation</p>
+<div style="display:flex;flex-direction:column;gap:40px">
+<h1 style="font-family:'Source Serif 4', Georgia, serif;font-size:96px;font-weight:600;line-height:1.1;color:#F7F6F2">Preparing the EU merger data</h1>
+<p style="font-size:40px;line-height:1.35;color:#C9D3E0">From the raw EC export to one clean table of cases and their companies, step by step</p>
+</div>
+<p style="font-size:28px;color:#C9D3E0">Ahmad Abdelaal · Fatema Hesham · notebook: data_preparation.ipynb</p>
+<aside>This deck walks through the data preparation: how the raw European Commission export becomes one table with a row per merger case, its companies, its date and its outcome. Every step follows a section of the data_preparation notebook, which runs from the raw files and produces exactly the same tables as the project pipeline. The second deck continues with cleaning and the network analysis.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 1 · speaker notes</b><p>This deck walks through the data preparation: how the raw European Commission export becomes one table with a row per merger case, its companies, its date and its outcome. Every step follows a section of the data_preparation notebook, which runs from the raw files and produces exactly the same tables as the project pipeline. The second deck continues with cleaning and the network analysis.</p></div>
+<div class="slide"><div class="frame"><section id="stages" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Overview</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Five stages from raw records to the network</h2>
+</div>
+<div style="display:flex;align-items:center;gap:12px">
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:2px solid #1F5FAE;border-radius:16px;padding:28px 22px">
+<p style="font-size:24px;font-weight:600;color:#1F5FAE">STAGE 1</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:52px;font-weight:600;color:#14213D;line-height:1">10,337</p>
+<p style="font-size:26px;line-height:1.3">raw JSON records</p>
+</div>
+<div class="arrow" style="width:32px;color:#9AA3AE">→</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:2px solid #1F5FAE;border-radius:16px;padding:28px 22px">
+<p style="font-size:24px;font-weight:600;color:#1F5FAE">STAGE 2</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:52px;font-weight:600;color:#14213D;line-height:1">10,335</p>
+<p style="font-size:26px;line-height:1.3">case rows with companies</p>
+</div>
+<div class="arrow" style="width:32px;color:#9AA3AE">→</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#ECEBE4;border:1px solid #DAD8CF;border-radius:16px;padding:28px 22px">
+<p style="font-size:24px;font-weight:600;color:#6B7280">STAGE 3</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:52px;font-weight:600;color:#6B7280;line-height:1">10,169</p>
+<p style="font-size:26px;line-height:1.3">cleaned cases</p>
+</div>
+<div class="arrow" style="width:32px;color:#9AA3AE">→</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#ECEBE4;border:1px solid #DAD8CF;border-radius:16px;padding:28px 22px">
+<p style="font-size:24px;font-weight:600;color:#6B7280">STAGE 4</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:52px;font-weight:600;color:#6B7280;line-height:1">24,837</p>
+<p style="font-size:26px;line-height:1.3">company-in-case rows</p>
+</div>
+<div class="arrow" style="width:32px;color:#9AA3AE">→</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px;background:#ECEBE4;border:1px solid #DAD8CF;border-radius:16px;padding:28px 22px">
+<p style="font-size:24px;font-weight:600;color:#6B7280">STAGE 5</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:52px;font-weight:600;color:#6B7280;line-height:1">19,752</p>
+<p style="font-size:26px;line-height:1.3">company pairs (links)</p>
+</div>
+</div>
+<div style="display:flex;gap:40px">
+<p style="flex:1;font-size:28px;line-height:1.4;color:#14213D"><b style="color:#1F5FAE">This deck:</b> stages 1–2, from the raw files to one row per case with its companies, date and outcome.</p>
+<p style="flex:1;font-size:28px;line-height:1.4;color:#14213D"><b style="color:#6B7280">Part 2:</b> stages 3–5, cleaning rules and the network built from the cleaned cases.</p>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">2</p>
+</div>
+<aside>The whole pipeline has five stages. This deck covers the first two: reading the raw records and turning each into one clean row per case, with its list of companies, one date, its sectors and its outcome. The cleaning rules and the network tables, stages three to five, are in the second deck. The counts on each card are the real numbers from the notebook.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 2 · speaker notes</b><p>The whole pipeline has five stages. This deck covers the first two: reading the raw records and turning each into one clean row per case, with its list of companies, one date, its sectors and its outcome. The cleaning rules and the network tables, stages three to five, are in the second deck. The counts on each card are the real numbers from the notebook.</p></div>
+<div class="slide"><div class="frame"><section id="rawrecord" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 1 · The EC export</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">What one raw record looks like</h2>
+</div>
+<div style="display:flex;gap:48px;align-items:start">
+<p style="width:880px;font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;line-height:1.6;color:#E6EDF5;background:#14213D;border-radius:16px;padding:40px;white-space:nowrap">"M.9871": {<br>  caseTitle: ["TELEFONICA / LIBERTY GLOBAL / JV"]<br>  caseCompanies: []<br>  caseNotificationDate: ["2020-09-30"]<br>  caseInitiationDate: ["2020-05-11"]<br>  caseSectors: ['{"label": "J.61 - Telecom…"}']<br>  decisions: [Art. 9(3) full referral, 2020-11-19]<br>  … 28 fields in total<br>}</p>
+<div style="flex:1;display:flex;flex-direction:column;gap:24px">
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">1. Every value is a list,</b> even one date: we always take the first element.</p>
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">2. The company field is empty</b> for 3,984 cases (39%): companies come from the <b style="color:#14213D">title</b>, which is always there.</p>
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">3. JSON inside JSON:</b> sectors and decisions must be decoded twice.</p>
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">4. Several dates</b> per case: we must choose one.</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">3</p>
+</div>
+<aside>The EC export is one big JSON file with 10,337 records: 10,335 merger cases and two records from other instruments, which we skip. Here is a real record, Telefonica and Liberty Global. Four things to notice. Every field is a list. The company field is empty, as it is for 39 percent of cases, so the title is our only consistent source of companies. Sectors and decision types are JSON text inside the JSON. And there are several dates, so we need a rule to pick one.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 3 · speaker notes</b><p>The EC export is one big JSON file with 10,337 records: 10,335 merger cases and two records from other instruments, which we skip. Here is a real record, Telefonica and Liberty Global. Four things to notice. Every field is a list. The company field is empty, as it is for 39 percent of cases, so the title is our only consistent source of companies. Sectors and decision types are JSON text inside the JSON. And there are several dates, so we need a rule to pick one.</p></div>
+<div class="slide"><div class="frame"><section id="brackets" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 2 · Names, step 1</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Remove brackets before cutting the title</h2>
+</div>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:30px;color:#14213D;background:#ECEBE4;border-radius:12px;padding:24px 32px">RHEINELEKTRA / COFIRA / DEKRA (IV/35271)</p>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:2px solid #C2571B;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#A6461A">WRONG: CUT AT EVERY “/” FIRST</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:28px;line-height:1.5;color:#14213D">RHEINELEKTRA<br>COFIRA<br>DEKRA (IV<br><span style="color:#A6461A">35271)   ← fake company</span></p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:2px solid #1F5FAE;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#1F5FAE">RIGHT: REMOVE “( … )” FIRST, THEN CUT</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:28px;line-height:1.5;color:#14213D">RHEINELEKTRA<br>COFIRA<br>DEKRA</p>
+</div>
+</div>
+<p style="font-size:28px;line-height:1.4;color:#14213D">9 titles had a “/” inside brackets. Nested brackets are removed from the inside out. One bracket named real companies (Albacom’s parents BT and BNL): they are put back in cleaning.</p>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">4</p>
+</div>
+<aside>Companies in a title are separated by slashes. But some titles end with a file reference in brackets that itself contains a slash, like IV slash 35271. Cutting at every slash first splits the bracket and creates a fake company called 35271. The fix, in the function strip_parens, removes every bracket group first, from the innermost outwards, and only then cuts. Nine titles were affected. Text in brackets is usually a reference, a country or the business being sold, so ignoring it is the right default; the one case where it named real companies, Albacom, is fixed by hand in cleaning.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 4 · speaker notes</b><p>Companies in a title are separated by slashes. But some titles end with a file reference in brackets that itself contains a slash, like IV slash 35271. Cutting at every slash first splits the bracket and creates a fake company called 35271. The fix, in the function strip_parens, removes every bracket group first, from the innermost outwards, and only then cuts. Nine titles were affected. Text in brackets is usually a reference, a country or the business being sold, so ignoring it is the right default; the one case where it named real companies, Albacom, is fixed by hand in cleaning.</p></div>
+<div class="slide"><div class="frame"><section id="steps" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:44px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 2 · Names, steps 2–13</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Each piece is normalised by 13 small rules</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+<div style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:32px">
+<h3 style="font-size:30px;font-weight:600;color:#14213D">Characters · rules 1–5</h3>
+<p style="font-size:26px;line-height:1.35">Curly quotes to plain, accents removed, uppercase, leftover brackets, quotes and commas</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#1F5FAE">Société → SOCIETE · SOTHEBY’S → SOTHEBYS</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:32px">
+<h3 style="font-size:30px;font-weight:600;color:#14213D">Punctuation · rules 6–9</h3>
+<p style="font-size:26px;line-height:1.35">Dots removed, hyphens and “&amp;” tidied, spaces collapsed, single initials joined</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#1F5FAE">E.ON → EON · A P MOLLER → AP MOLLER</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:32px">
+<h3 style="font-size:30px;font-weight:600;color:#14213D">Endings · rules 10–11</h3>
+<p style="font-size:26px;line-height:1.35">Leading THE; legal forms (LTD, GMBH, PLC), GROUP, HOLDING, FUND and fund numbers</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#1F5FAE">CD &amp; R FUND VI LIMITED → CD &amp; R</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:32px">
+<h3 style="font-size:30px;font-weight:600;color:#14213D">Placeholders · rules 12–13</h3>
+<p style="font-size:26px;line-height:1.35">Pieces that are not companies are dropped: JV, NEWCO, TARGET; a JV at either end is cut</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;color:#1F5FAE">TELEFONICA / LIBERTY GLOBAL / JV → 2 firms</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">5</p>
+</div>
+<aside>After cutting, each piece goes through thirteen small rules, grouped here in four families. First the characters: plain quotes, no accents, uppercase. Then punctuation, so E dot ON becomes EON and A P MOLLER becomes AP MOLLER. Then endings that do not identify the firm: legal forms like LTD or GmbH, words like GROUP or HOLDING, and fund numbers like FUND VI, so different funds of one manager map to the manager. Finally, pieces that are not companies, like JV or NEWCO, are dropped. Parents and subsidiaries are deliberately kept separate.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 5 · speaker notes</b><p>After cutting, each piece goes through thirteen small rules, grouped here in four families. First the characters: plain quotes, no accents, uppercase. Then punctuation, so E dot ON becomes EON and A P MOLLER becomes AP MOLLER. Then endings that do not identify the firm: legal forms like LTD or GmbH, words like GROUP or HOLDING, and fund numbers like FUND VI, so different funds of one manager map to the manager. Finally, pieces that are not companies, like JV or NEWCO, are dropped. Parents and subsidiaries are deliberately kept separate.</p></div>
+<div class="slide"><div class="frame"><section id="trace" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:44px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 2 · Names in action</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">One name through the rules</h2>
+</div>
+<div style="display:flex;gap:48px;align-items:start">
+<table style="width:1060px;font-size:26px;color:#14213D;font-family:'IBM Plex Sans', Arial, sans-serif">
+<tr style="background:#ECEBE4"><th style="width:42%">Rule that changed it</th><th style="width:58%">Value after the rule</th></tr>
+<tr><td>input</td><td>A. P. Møller - Mærsk A/S</td></tr>
+<tr><td>3 · uppercase</td><td>A. P. MØLLER - MÆRSK A/S</td></tr>
+<tr><td>6 · remove dots</td><td>A P MØLLER - MÆRSK A/S</td></tr>
+<tr><td>7 · tidy hyphens</td><td>A P MØLLER-MÆRSK A/S</td></tr>
+<tr><td>9 · join initials</td><td>AP MØLLER-MÆRSK A/S</td></tr>
+<tr><td>11 · strip legal form</td><td><b>AP MØLLER-MÆRSK</b></td></tr>
+</table>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<h3 style="font-size:30px;font-weight:600;color:#A6461A">Two known limits</h3>
+<p style="font-size:26px;line-height:1.4"><b style="color:#14213D">Ø and Æ are letters, not accents,</b> so MØLLER and MOLLER stay different unless an alias joins them.</p>
+<p style="font-size:26px;line-height:1.4"><b style="color:#14213D">TRITON III HOLDING 6</b> keeps everything: the final “6” is not an ending, so stripping stops.</p>
+</div>
+</div>
+<p style="font-size:26px;line-height:1.4;color:#14213D">Try it: <span style="color:#1F5FAE"><b>show_steps("any name")</b></span> in the notebook prints this table for any name.</p>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">6</p>
+</div>
+<aside>Here is a real trace from the notebook’s show_steps tool, which prints only the rules that changed the name. A dot P dot Møller Mærsk A slash S becomes AP MØLLER-MÆRSK: uppercase, dots removed, the hyphen tidied, the initials joined and the legal form A slash S stripped. Two honest limits: Ø and Æ are separate letters, so they are not turned into O and AE; and a name ending in a number, like TRITON III HOLDING 6, is not stripped at all. The step-by-step version gives exactly the same result as the project code for all 17,244 title pieces.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 6 · speaker notes</b><p>Here is a real trace from the notebook’s show_steps tool, which prints only the rules that changed the name. A dot P dot Møller Mærsk A slash S becomes AP MØLLER-MÆRSK: uppercase, dots removed, the hyphen tidied, the initials joined and the legal form A slash S stripped. Two honest limits: Ø and Æ are separate letters, so they are not turned into O and AE; and a name ending in a number, like TRITON III HOLDING 6, is not stripped at all. The step-by-step version gives exactly the same result as the project code for all 17,244 title pieces.</p></div>
+<div class="slide"><div class="frame"><section id="aliases" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 2 · Names, the last two steps</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Merging spellings of the same name</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#1F5FAE">HAND-MADE ALIASES · config/aliases.csv</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:26px;color:#14213D">DOW CHEMICALS → DOW CHEMICAL</p>
+<p style="font-size:26px;line-height:1.4"><b style="color:#14213D">Spelling fixes only.</b> If two names might be different legal entities, they stay separate:</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;line-height:1.6;color:#A6461A">APOLLO · APOLLO MANAGEMENT<br>PAI · PAI PARTNERS</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#1F5FAE">AUTOMATIC · SPACES AND HYPHENS</p>
+<p style="font-size:26px;line-height:1.4">Names equal once spaces and hyphens are removed take the <b style="color:#14213D">most frequent spelling</b>: <b style="color:#14213D">85 names</b> merged.</p>
+<table style="width:100%;font-size:24px;color:#14213D;font-family:'IBM Plex Sans', Arial, sans-serif">
+<tr style="background:#ECEBE4"><th style="width:40%">Variant</th><th style="width:40%">Becomes</th><th style="width:20%;text-align:right">Cases</th></tr>
+<tr><td>LONE-STAR</td><td>LONE STAR</td><td style="text-align:right">21</td></tr>
+<tr><td>DU PONT</td><td>DUPONT</td><td style="text-align:right">17</td></tr>
+<tr><td>ABN-AMRO</td><td>ABN AMRO</td><td style="text-align:right">15</td></tr>
+</table>
+</div>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">7</p>
+</div>
+<aside>Two last name steps. First, a hand-made alias list for spellings no rule can catch. By our team rule it contains spelling fixes only, so today just one row, DOW CHEMICALS to DOW CHEMICAL. Names that might be different legal entities, like Apollo and Apollo Management, or PAI and PAI Partners, stay separate on purpose. Second, after all titles are parsed, names that are identical once spaces and hyphens are ignored are merged into their most frequent spelling. This can only run at the end because it needs the counts; it merges 85 names, for example DU PONT into DUPONT.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 7 · speaker notes</b><p>Two last name steps. First, a hand-made alias list for spellings no rule can catch. By our team rule it contains spelling fixes only, so today just one row, DOW CHEMICALS to DOW CHEMICAL. Names that might be different legal entities, like Apollo and Apollo Management, or PAI and PAI Partners, stay separate on purpose. Second, after all titles are parsed, names that are identical once spaces and hyphens are ignored are merged into their most frequent spelling. This can only run at the end because it needs the counts; it merges 85 names, for example DU PONT into DUPONT.</p></div>
+<div class="slide"><div class="frame"><section id="dates" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 2 · Dates</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">One date per case: the initiation date</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:2px solid #1F5FAE;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#1F5FAE">USED · INITIATION DATE</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:80px;font-weight:600;color:#1F5FAE;line-height:1">149</p>
+<p style="font-size:26px;line-height:1.4">cases missing (1.4%): the fewest of any date</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#6B7280">NOTIFICATION DATE</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:80px;font-weight:600;color:#14213D;line-height:1">260</p>
+<p style="font-size:26px;line-height:1.4">cases missing (2.5%)</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:40px">
+<p style="font-size:24px;font-weight:600;color:#6B7280">HOW THEY DIFFER</p>
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:80px;font-weight:600;color:#14213D;line-height:1">52 days</p>
+<p style="font-size:26px;line-height:1.4">median head start when initiation is earlier (3,868 of 10,075 cases)</p>
+</div>
+</div>
+<div style="display:flex;gap:40px">
+<p style="flex:1;font-size:28px;line-height:1.4;color:#14213D"><b>Initiation</b> = the day the Commission opened the case file, often during talks before notification. Example: M.9871 initiated 2020-05-11, notified 2020-09-30.</p>
+<p style="flex:1;font-size:28px;line-height:1.4;color:#14213D">Every case uses the same date. The <b>149 cases without one</b> cannot be placed in a year and are removed in cleaning (R2).</p>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">8</p>
+</div>
+<aside>Everything later is organised by year, so each case needs exactly one date. We use the initiation date, the day the Commission opened the case file, because it has the fewest missing values: 149 cases, against 260 for the notification date. It exists for every case that has a notification date, plus 94 more. The two dates are the same day for most cases, but in 3,868 cases the file was opened earlier, typically 52 days before notification, during pre-notification talks. For example, Telefonica and Liberty Global was opened in May 2020 and notified in September. Using one date for every case keeps the timeline consistent. The 149 cases without an initiation date are removed in cleaning.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 8 · speaker notes</b><p>Everything later is organised by year, so each case needs exactly one date. We use the initiation date, the day the Commission opened the case file, because it has the fewest missing values: 149 cases, against 260 for the notification date. It exists for every case that has a notification date, plus 94 more. The two dates are the same day for most cases, but in 3,868 cases the file was opened earlier, typically 52 days before notification, during pre-notification talks. For example, Telefonica and Liberty Global was opened in May 2020 and notified in September. Using one date for every case keeps the timeline consistent. The 149 cases without an initiation date are removed in cleaning.</p></div>
+<div class="slide"><div class="frame"><section id="outcomes" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Stage 2 · Sectors and outcomes</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Sector codes and the most final decision</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:40px">
+<h3 style="font-size:30px;font-weight:600;color:#14213D">Sectors: keep the NACE code</h3>
+<table style="width:100%;font-size:24px;color:#14213D;font-family:'IBM Plex Sans', Arial, sans-serif">
+<tr style="background:#ECEBE4"><th style="width:32%">Code</th><th style="width:68%">Meaning</th></tr>
+<tr><td>C</td><td>Manufacturing</td></tr>
+<tr><td>C.10</td><td>Food products</td></tr>
+<tr><td>C.10.5</td><td>Dairy products</td></tr>
+<tr><td>C.10.52</td><td>Ice cream</td></tr>
+</table>
+<p style="font-size:24px;line-height:1.4">Short, standard and hierarchical: cut the code to group sectors.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:16px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:40px">
+<h3 style="font-size:30px;font-weight:600;color:#14213D">Outcome: the most final legal decision</h3>
+<p style="font-size:24px;line-height:1.4;color:#1F5FAE"><b>prohibited › Phase 2 + remedies › Phase 2 cleared › Phase 1 + remedies › Phase 1 cleared › referred › withdrawn</b></p>
+<p style="font-size:24px;line-height:1.4">METSO / SVEDALA had three decisions:</p>
+<p style="font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;line-height:1.5;color:#14213D">Art. 6(1)(c)  2000-09-20<br>Art. 18 (objections)  2000-11-22<br>Art. 8(2) with conditions  2001-01-24</p>
+<p style="font-size:24px;line-height:1.4">→ <b style="color:#14213D">phase2_remedies</b>, decided 2001-01-24</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">9</p>
+</div>
+<aside>Sectors arrive as JSON text; we keep only the official NACE code. The code is hierarchical, so cutting it zooms out: C is manufacturing, C.10 food, C.10.52 ice cream. It is also more stable than the description, which sometimes has different wordings. For the outcome, each decision is recorded as the legal article of the EU Merger Regulation it used. A case can have several, so we check them from most final to least final and take the first match. METSO and SVEDALA opened Phase 2 and were then cleared with conditions under Article 8(2), so the outcome is Phase 2 with remedies. We also store when it was decided, so a model never uses an outcome before it was known.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 9 · speaker notes</b><p>Sectors arrive as JSON text; we keep only the official NACE code. The code is hierarchical, so cutting it zooms out: C is manufacturing, C.10 food, C.10.52 ice cream. It is also more stable than the description, which sometimes has different wordings. For the outcome, each decision is recorded as the legal article of the EU Merger Regulation it used. A case can have several, so we check them from most final to least final and take the first match. METSO and SVEDALA opened Phase 2 and were then cleared with conditions under Article 8(2), so the outcome is Phase 2 with remedies. We also store when it was decided, so a model never uses an outcome before it was known.</p></div>
+<div class="slide"><div class="frame"><section id="check" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Check</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Checking the case table</h2>
+</div>
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:44px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:96px;font-weight:600;color:#1F5FAE;line-height:1">98.6%</p>
+<p style="font-size:28px;line-height:1.4">of cases have an <b style="color:#14213D">initiation date</b>, including every case that has a notification date.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:44px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:96px;font-weight:600;color:#1F5FAE;line-height:1">89.6%</p>
+<p style="font-size:28px;line-height:1.4">of cleaned cases are <b style="color:#14213D">Phase 1 clearances</b>, as expected for EU merger control.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px;background:#FFFFFF;border:1px solid #DAD8CF;border-radius:16px;padding:44px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:96px;font-weight:600;color:#1F5FAE;line-height:1">33</p>
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">prohibitions</b> since 1990: rare, as they should be.</p>
+</div>
+</div>
+<p style="font-size:28px;line-height:1.4;color:#14213D">Every name, date and outcome comes from the EC export alone; no second dataset is needed.</p>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">10</p>
+</div>
+<aside>Before trusting the table, we check that it makes sense. Almost every case, 98.6 percent, has an initiation date, and that includes every case with a notification date, so the chosen date loses the fewest cases. The outcomes look as expected for EU merger control: about nine in ten cases are cleared in Phase 1 without conditions, and there were only 33 prohibitions since 1990. Everything in the table comes from the European Commission export alone.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 10 · speaker notes</b><p>Before trusting the table, we check that it makes sense. Almost every case, 98.6 percent, has an initiation date, and that includes every case with a notification date, so the chosen date loses the fewest cases. The outcomes look as expected for EU merger control: about nine in ten cases are cleared in Phase 1 without conditions, and there were only 33 prohibitions since 1990. Everything in the table comes from the European Commission export alone.</p></div>
+<div class="slide"><div class="frame"><section id="result" data-transition="fade" style="background:#ECEBE4;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:52px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Result</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">The case table, ready for cleaning</h2>
+</div>
+<div style="display:flex;gap:24px">
+<div style="flex:1;display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border-radius:16px;padding:32px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:60px;font-weight:600;color:#14213D;line-height:1">10,335</p>
+<p style="font-size:26px;line-height:1.35">cases, one row each</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border-radius:16px;padding:32px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:60px;font-weight:600;color:#14213D;line-height:1">99.4%</p>
+<p style="font-size:26px;line-height:1.35">with 2 or more companies (59 have one)</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border-radius:16px;padding:32px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:60px;font-weight:600;color:#14213D;line-height:1">25,143</p>
+<p style="font-size:26px;line-height:1.35">company-in-case rows</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border-radius:16px;padding:32px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:60px;font-weight:600;color:#14213D;line-height:1">14,102</p>
+<p style="font-size:26px;line-height:1.35">distinct company names</p>
+</div>
+</div>
+<table style="width:1664px;font-size:24px;color:#14213D;font-family:'IBM Plex Sans', Arial, sans-serif;background:#FFFFFF">
+<tr style="background:#DAD8CF"><th style="width:10%">case_id</th><th style="width:30%">companies</th><th style="width:20%">date (initiation)</th><th style="width:32%">outcome</th><th style="width:8%">sectors</th></tr>
+<tr><td>M.9871</td><td>TELEFONICA, LIBERTY GLOBAL</td><td>2020-05-11</td><td>referred</td><td>J.61</td></tr>
+</table>
+<p style="font-size:28px;line-height:1.4;color:#14213D">Saved as <b>cases.parquet</b> and <b>case_company_edges.parquet</b>. Part 2 applies the cleaning rules R1–R8.</p>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">11</p>
+</div>
+<aside>The result of stage two: 10,335 cases, one row each. 99.4 percent name at least two companies; 59 name only one, typically a joint venture known by its own name. Exploding the company lists gives 25,143 rows for the dated cases, the case to company table, with 14,102 distinct names. Here is the finished row for Telefonica and Liberty Global: two companies, the initiation date, the outcome and the sector. Both tables are saved as Parquet files, which keep dates and lists intact. The second deck takes them through the cleaning rules.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 11 · speaker notes</b><p>The result of stage two: 10,335 cases, one row each. 99.4 percent name at least two companies; 59 name only one, typically a joint venture known by its own name. Exploding the company lists gives 25,143 rows for the dated cases, the case to company table, with 14,102 distinct names. Here is the finished row for Telefonica and Liberty Global: two companies, the initiation date, the outcome and the sector. Both tables are saved as Parquet files, which keep dates and lists intact. The second deck takes them through the cleaning rules.</p></div>
+<div class="slide"><div class="frame"><section id="tools" data-transition="fade" style="background:#F7F6F2;color:#4A5568;font-family:'IBM Plex Sans', Arial, sans-serif;padding:128px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#1F5FAE;font-weight:600">Try it yourself</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;line-height:1.15;color:#14213D">Follow any case through every stage</h2>
+</div>
+<div style="display:flex;gap:48px;align-items:start">
+<p style="width:1000px;font-family:'IBM Plex Mono', 'Courier New', monospace;font-size:24px;line-height:1.6;color:#E6EDF5;background:#14213D;border-radius:16px;padding:40px">follow_case("M.604")<br><span style="color:#8FB8EA">STAGE 1 raw:</span> ALBACOM (BT / BNL)<br><span style="color:#8FB8EA">STAGE 2 parsed:</span> [ALBACOM]  1995-08-11<br><span style="color:#8FB8EA">STAGE 3 cleaned:</span> [ALBACOM, BT, BNL]<br><span style="color:#8FB8EA">STAGE 4 rows:</span> ALBACOM, BT, BNL<br><span style="color:#8FB8EA">STAGE 5 pairs:</span> 3 links</p>
+<div style="flex:1;display:flex;flex-direction:column;gap:24px">
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">show_steps("name")</b> traces one name through the 13 rules.</p>
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">10 sanity checks</b> pass at the end of the notebook.</p>
+<p style="font-size:28px;line-height:1.4"><b style="color:#14213D">Identical to the pipeline:</b> all 17,244 title pieces and all 4 final tables.</p>
+</div>
+</div>
+<div style="position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between">
+<p style="font-size:24px;color:#6B7280">CSCE 5265 · Data preparation</p>
+<p style="font-size:24px;color:#6B7280">12</p>
+</div>
+<aside>The notebook includes two tools for studying the data. follow_case shows one case at all five stages; here is Albacom, whose bracket hid its two parent companies: parsing keeps only ALBACOM, and cleaning puts BT and BNL back, creating three links. show_steps traces any name through the rules. At the end the notebook runs ten sanity checks and compares its tables with the project pipeline: every title piece and all four final tables are identical. That closes the preparation; the next deck covers cleaning and the analysis.</aside>
+</section>
+</div></div>
+<div class="notes"><b>Slide 12 · speaker notes</b><p>The notebook includes two tools for studying the data. follow_case shows one case at all five stages; here is Albacom, whose bracket hid its two parent companies: parsing keeps only ALBACOM, and cleaning puts BT and BNL back, creating three links. show_steps traces any name through the rules. At the end the notebook runs ten sanity checks and compares its tables with the project pipeline: every title piece and all four final tables are identical. That closes the preparation; the next deck covers cleaning and the analysis.</p></div>
+<script>
+function fit(){document.querySelectorAll('.slide').forEach(s=>{s.querySelector('.frame').style.transform='scale('+(s.clientWidth/1920)+')';});}
+addEventListener('resize',fit);addEventListener('load',fit);fit();
+</script>
+</body></html>

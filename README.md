@@ -13,25 +13,25 @@ data/raw/                     original exports, never modified (git-ignored)
 data/processed/               pipeline outputs: parquet tables, GraphML (git-ignored)
 src/names.py                  title -> company name parsing and normalisation
 src/prepare_data.py           step 1: cases.parquet, case_company_edges.parquet
-src/clean_data.py             step 1b: cleaning rules R1-R7 (R8 optional) -> *_clean.parquet
+src/clean_data.py             step 1b: cleaning rules R1-R8 -> *_clean.parquet
 src/build_network.py          step 2: company network, measures, communities, snapshots (cleaned data)
 src/feasibility.py            step 3: per-year positives, coverage, reachability (cleaned data)
-src/robustness.py             step 4: key numbers with and without CVC and KKR (optional rule R8)
+src/robustness.py             step 4: key numbers without (main) and with CVC and KKR
 notebooks/data_preparation.ipynb  step-by-step teaching version of the data preparation (raw files -> clean tables)
 notebooks/cleaning_eda.ipynb  self-contained: the code of all scripts, run from data/raw, plus the EDA
 notebooks/explore.ipynb       interactive exploration (run main.py first)
 results/reports/              markdown reports written by each step
-results/tables/               CSV tables (cleaning log, snapshots, feasibility, network summary,
+results/tables/               CSV tables (cleaning log, snapshots with communities, hubs by window, community
+                              stability, feasibility, network summary, robustness,
                               alias_candidates_review.csv: possible typo merges to check by hand)
 results/figures/              charts saved by cleaning_eda.ipynb
-docs/                         proposal, slides, data documentation```
+docs/                         proposal, slides, data documentation
+docs/presentations/           the three progress decks: PDF (to present) and HTML (slides + speaker notes)```
 
 ## Data
 
 - `data/raw/case-data-M.json`: EC Competition Case Search export, merger instrument
-  (https://competition-cases.ec.europa.eu/search?caseInstrument=M). Sole experimental source.
-- `data/raw/eu_merger_control_database_data.csv`: DIW EU Merger Control Database (1990-2014),
-  used to check EC coverage, dates and outcomes, and to fill 53 missing notification dates.
+  (https://competition-cases.ec.europa.eu/search?caseInstrument=M). The only data source.
 
 ## Run
 
@@ -55,12 +55,12 @@ uv run main.py     # runs all steps
 - Aliases (`config/aliases.csv`, `config/cleaning_aliases.csv`) are **spelling fixes only** (typos, plural/singular,
   transliterations). Anything blurrier stays a separate company: manager entities (`APOLLO MANAGEMENT` vs `APOLLO`),
   fund vehicles, renamed firms, and parents vs subsidiaries (`SIEMENS` vs `SIEMENS BUSINESS SERVICES`).
-- CVC and KKR are kept in the main analysis. Optional cleaning rule R8 (`REMOVE_CVC_KKR` in `src/clean_data.py`, off)
-  removes them: a company named only `CVC` or `KKR` leaves every case, and the word is deleted from other names
-  (`CVC CAPITAL PARTNERS` -> `CAPITAL PARTNERS`). `src/robustness.py` compares the key numbers with and without them
-  (`results/tables/robustness_cvc_kkr.csv`): every conclusion holds.
-- Case date: EC notification date, else EC initiation date, else DIW notification date
-  (fills 53 cases), else EC last decision date. `date_source` in `cases.parquet` records which.
+- CVC and KKR are removed (cleaning rule R8, team decision; `REMOVE_CVC_KKR = True` in `src/clean_data.py`): a company
+  named only `CVC` or `KKR` leaves every case, and the word is deleted from other names (`CVC CAPITAL PARTNERS` ->
+  `CAPITAL PARTNERS`, `PERMIRA-KKR` -> `PERMIRA`). `src/robustness.py` compares with the network that keeps them
+  (`results/tables/robustness_cvc_kkr.csv`): the conclusions are the same.
+- Case date: the EC initiation date (when the Commission opened the case file), the date with the fewest missing
+  values (149 cases, which cleaning rule R2 drops; the notification date is missing for 260).
 - Network: two companies are linked when they appear in the same case. `company_edges.parquet`
   holds each pair with `weight` (shared cases), `first_year` and `case_ids`; `company_nodes.parquet`
   holds degree, weighted degree, approximate betweenness (1,000 sampled sources), component and
@@ -69,5 +69,5 @@ uv run main.py     # runs all steps
 - Outcomes: `outcome` in `cases.parquet` comes from the EC decision types (all years), taking
   the most final decision (prohibition > Phase 2 remedies > Phase 2 clearance > Phase 1
   remedies > Phase 1 clearance > referral > withdrawal). Also `phase2`, `remedies`, and
-  `outcome_date` (adoption date). Agrees with DIW outcomes for 1990-2014 in about 98% of cases.
+  `outcome_date` (adoption date).
   When outcomes are used as features, only use cases whose `outcome_date` is before the cutoff.

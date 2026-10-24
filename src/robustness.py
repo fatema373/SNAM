@@ -1,8 +1,8 @@
-"""Step 4: robustness check. Do the main results hold without CVC and KKR?
+"""Step 4: robustness check. Do the main results depend on removing CVC and KKR?
 
-CVC and KKR are two of the biggest private-equity hubs. The main analysis keeps them (they are
-real participants in about 280 cases); this step reruns the cleaning with the optional rule R8
-(clean_data.REMOVE_CVC_KKR) switched on and compares the key numbers of both networks.
+CVC and KKR are two of the biggest private-equity hubs. The main analysis removes them (rule R8,
+team decision); this step reruns the cleaning with R8 switched off, so they stay, and compares the
+key numbers of both networks.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes results/tables/robustness_cvc_kkr.csv          (key numbers, both networks)
@@ -86,7 +86,7 @@ def main():
     aliases = pd.read_csv(clean_data.ALIASES).set_index("variant")["canonical"].to_dict()
 
     results, cleaned = {}, {}
-    for label, remove in [("with CVC and KKR (main)", False), ("without CVC and KKR (R8)", True)]:
+    for label, remove in [("without CVC and KKR (main)", True), ("with CVC and KKR", False)]:
         cases, _, _ = clean_data.clean_cases(raw, aliases, remove_cvc_kkr=remove)
         edges, pairs, nodes = clean_data.build_tables(cases)
         results[label] = key_numbers(pairs, nodes, edges)
@@ -109,10 +109,10 @@ def main():
     table.to_csv(TABLES / "robustness_cvc_kkr.csv")
     single.to_csv(TABLES / "r8_single_company_cases.csv", index=False)
     report = "\n".join([
-        "# Robustness check: without CVC and KKR",
+        "# Robustness check: with and without CVC and KKR",
         "",
-        "The main analysis keeps CVC and KKR. Rule R8 removes them: a company named only CVC or KKR",
-        "leaves every case, and the word is deleted from other names. Same cleaning otherwise.",
+        "The main analysis removes CVC and KKR (rule R8): a company named only CVC or KKR leaves every",
+        "case, and the word is deleted from other names. The comparison keeps them; same cleaning otherwise.",
         f"Average path from {PATH_SOURCES} sampled sources and betweenness from {BETWEENNESS_SAMPLE}, seed {SEED}.",
         "",
         table.to_markdown(),

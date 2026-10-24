@@ -17,15 +17,14 @@ you are using the right graph before doing the analysis"*). So the notebook:
 
 1. **reads** the raw EC export and turns every case title into a clean list of companies (section 2),
 2. **audits** the data for problems (section 3),
-3. **cleans** it with seven rules R1–R7 (section 4),
+3. **cleans** it with eight rules R1–R8 (section 4), including the team decision to remove CVC and KKR,
 4. **builds** the company network and **describes** it with the course measures (sections 5–14),
 5. **checks** whether next-year link prediction is even feasible on this data (section 15),
-6. **tests robustness:** do the results hold without the two biggest private-equity hubs, CVC and KKR? (section 15.1).
+6. **tests robustness:** would the results change if CVC and KKR were kept? (section 15.1).
 
 ```
-raw EC JSON ──► parse titles ──► case table ──► audit ──► clean (R1–R7) ──► company network ──► measures ──► feasibility
- (+ DIW CSV        (2.1)          (2.4)          (3)          (4)                (6)              (7–14)        (15)
-  as a check)
+raw EC JSON ──► parse titles ──► case table ──► audit ──► clean (R1–R8) ──► company network ──► measures ──► feasibility
+                   (2.1)          (2.3)          (3)          (4)                (6)              (7–14)        (15)
 ```
 
 ---
@@ -44,12 +43,11 @@ A fixed seed makes the results the same every time you run the notebook.
 
 ## 2. Preprocessing: from the raw files to a case table
 
-### The two input files
+### The input file
 
 | File | What it is | Role |
 |---|---|---|
-| `data/raw/case-data-M.json` | EC Competition Case Search export, merger cases | **the only source of the network** |
-| `data/raw/eu_merger_control_database_data.csv` | DIW EU Merger Control Database, 1990–2014 | only to **check** the EC data and fill 53 missing dates |
+| `data/raw/case-data-M.json` | EC Competition Case Search export, merger cases | **the only data source** |
 
 ### 2.1 Company names from the case title (`names.py` code)
 
@@ -70,7 +68,7 @@ companies must be read from the title, e.g. `ABB / BILFINGER / MVV ENERGIE / JV`
 4. **Drop placeholders** that are not companies: `JV`, `NEWCO`, `TARGET`…
 5. **Apply hand-made aliases** from `config/aliases.csv`: **spelling fixes only** (`DOW CHEMICALS` → `DOW CHEMICAL`).
    Blurry cases stay separate companies: manager entities (`APOLLO MANAGEMENT` vs `APOLLO`), full names
-   (`KOHLBERG KRAVIS ROBERTS` vs `KKR`), fund vehicles and renamed firms.
+   (`PAI PARTNERS` vs `PAI`), fund vehicles and renamed firms.
 6. **Merge spacing/hyphen variants** (`spelling_variants`) after all titles are parsed: names that are equal
    once spaces and hyphens are ignored get the most frequent spelling (`DU PONT` → `DUPONT`). 85 names merged.
 
@@ -84,21 +82,15 @@ different unless an alias joins them.
 For every case whose ID starts with `M.` (two non-merger `C.` records are skipped) the code keeps:
 
 - **companies** (from 2.1),
-- **dates**, with a fallback order: notification date → initiation date → DIW notification date → last decision date.
-  The column `date_source` records which one was used,
+- **the case date** = the **initiation date** (when the Commission opened the case file). Of the EC's dates it has the
+  fewest missing values (149, against 260 for the notification date); cases without one are dropped in cleaning (R2),
 - **sectors** (NACE codes like `G.46`),
 - **outcome**: a case can have several decisions; `classify_outcome` takes the *most final* one in the order
   prohibition > Phase 2 with remedies > Phase 2 clearance > Phase 1 with remedies > Phase 1 clearance > referral > withdrawal.
   `outcome_date` is when it was decided. **Leakage rule:** if outcomes are ever used as features, only cases
   decided before the cutoff may be used.
 
-### 2.3 Preprocessing the DIW CSV
-
-The DIW file has one row per **market inside a decision** (31,451 rows for 5,196 cases, up to 245 rows per case),
-so it is reduced to **one row per case**. It is read with `sep=";"` and `cp1252` encoding (it is not UTF-8).
-DIW names are typed by hand and noisy (it spells Volvo `VOVLO`), another reason the network uses only EC titles.
-
-### 2.4 Building the case table
+### 2.3 Building the case table
 
 `load_cases` turns the JSON into one row per case; `build_edges` turns that into one row per company in a case
 (the **bipartite edge list**).
@@ -106,23 +98,12 @@ DIW names are typed by hand and noisy (it spells Volvo `VOVLO`), another reason 
 | Result | Value |
 |---|---|
 | merger cases | 10,335 |
-| cases without any date | 7 |
+| cases without an initiation date | 149 |
 | cases with 1 / 2+ companies | 59 / 10,276 |
-| case-company rows | 25,486 |
-| distinct companies | 14,281 |
+| case-company rows | 25,143 |
+| distinct companies | 14,102 |
 
-### 2.5 Cross-checking against DIW (1990–2014)
-
-| Check | Result | Meaning |
-|---|---|---|
-| DIW cases found in the EC data | 5,196 of 5,196 | EC coverage is complete |
-| identical start date | 4,814 (92.6%) | dates are reliable |
-| within 30 days | 5,013 | |
-| more than a year apart | 12 | a handful of odd records |
-| EC start date missing → filled from DIW | 53 | |
-| outcome agrees with DIW | **98.1%** | our outcome rule is correct; the biggest disagreement (39 cases) is DIW coding "outside scope" as Phase 1 clearance |
-
-### 2.6 Save
+### 2.4 Save
 
 Writes `cases.parquet` and `case_company_edges.parquet` (the same files `src/prepare_data.py` writes).
 
@@ -135,15 +116,18 @@ problems in the **records** (cases) and in the **names** (nodes).
 
 ### 3.1 Missing values
 
-- `notification_date` missing for 260 cases → the date fallback handles it; only 7 cases have no date at all.
+- `initiation_date` (the case date) is missing for 149 cases; they cannot be placed in a year and R2 drops them.
+  `notification_date` is missing more often (260 cases) and is not used.
 - `simplified` missing for 52% of cases: filled for early cases, empty for recent ones (78% missing in 2015–2019,
   all of 2020–2026). Used only for description.
 - `sectors` empty for 148 cases: sectors are a node *attribute*, never a node, so the graph is not affected.
-- `diw_notification_date` exists only up to 2014 because DIW ends there.
 
-### 3.2 Which date each case uses
+### 3.2 Which date: initiation or notification?
 
-97.5% use the notification date, the right one for prediction (that is when the parties become public).
+The initiation date exists for every case that has a notification date, plus 94 more, so it has the fewest gaps. It is
+often *earlier* than the notification (the Commission opens the file during pre-notification contacts): of 10,075 cases with
+both, 3,868 have an earlier initiation date (median 52 days), and 778 fall in a different year. Every case uses the
+initiation date, so all cases are dated the same way.
 
 ### 3.3 Records that are not merger notifications
 
@@ -172,18 +156,18 @@ years, example titles, sectors, shared partners, Levenshtein distance, and wheth
 
 ---
 
-## 4. Cleaning: rules R1–R7 (`clean_data.py` code)
+## 4. Cleaning: rules R1–R8 (`clean_data.py` code)
 
 | Rule | What it does | Why | Changes |
 |---|---|---|---|
 | **R1** | drop the 17 `.AP` records | not new notifications | 17 cases |
-| **R2** | drop the 7 undated cases | can't be placed in a year | 7 cases |
+| **R2** | drop the 149 cases without an initiation date | can't be placed in a year | 149 cases |
 | **R3** | repair bracket leftovers; restore `ALBACOM (BT / BNL)` to 3 companies | parsing noise | 1 (the rest is already fixed by 2.1) |
 | **R4** | 43 verified manual aliases (`config/cleaning_aliases.csv`), **spelling only** | typos (`BERTELSMAN`), transliterations (`KLOECKNER` = `KLOCKNER`), plural/singular, punctuation (`BILFINGER+BERGER`); renamed firms and fund vehicles stay separate | 43 |
 | **R5** | merge names equal after ignoring spaces, hyphens, dots, apostrophes, `+`/`&` | `CABLE + WIRELESS` = `CABLE & WIRELESS` | 5 |
-| **R6** | flag carve-outs (`CERTAIN ASSETS OF PFIZER`) as `node_type = "asset"` | real participants, but can never return in a later case | 428 flagged, not dropped |
+| **R6** | flag carve-outs (`CERTAIN ASSETS OF PFIZER`) as `node_type = "asset"` | real participants, but can never return in a later case | 420 flagged, not dropped |
 | **R7** | give generic placeholders one node per case (`HOTEL PORTFOLIO [M.7705]`) | one shared node would falsely link unrelated deals | 34 |
-| *R8* | *optional, off in the main analysis* (`REMOVE_CVC_KKR = False`): remove CVC and KKR; a name that is only `CVC`/`KKR` leaves every case, the word is deleted from other names (`CVC CAPITAL PARTNERS` → `CAPITAL PARTNERS`) | used only for the robustness check (section 15.1) | 10 names when on |
+| **R8** | remove CVC and KKR (`REMOVE_CVC_KKR = True`): a name that is only `CVC`/`KKR` leaves every case, the word is deleted from other names (`CVC CAPITAL PARTNERS` → `CAPITAL PARTNERS`, `PERMIRA-KKR` → `PERMIRA`, `CVC DIF` → `DIF`) | team decision | 10 names |
 
 **How R4 + R5 work in code (`build_name_map`):** first the manual aliases, then group names by a "squashed" key
 (R5) and give every group its most frequent spelling. Grouping by a key is **transitive by construction**, which
@@ -199,13 +183,14 @@ avoids Lecture 4's pairwise-matching problem (a ≈ b and b ≈ c but a ≠ c).
 
 | | before | after |
 |---|---:|---:|
-| cases | 10,335 | 10,311 |
-| case-company links | 25,486 | 25,455 |
-| companies | 14,281 | 14,251 |
-| company pairs | 20,418 | 20,423 |
+| cases | 10,335 | 10,169 |
+| case-company links | 25,143 | 24,837 |
+| companies | 14,102 | 14,067 |
+| company pairs | 20,145 | 19,752 |
 
-**Why do pairs go *up*?** Splitting placeholders (R7) and restoring BT/BNL in the Albacom case create new pairs,
-while merges only join duplicate pairs. The 31 removed links are the `.AP` cases' links minus the 2 restored for Albacom.
+**Why do links and pairs go down?** Removing CVC and KKR (R8) takes out 275 case-company links and all their pairs;
+137 cases are left with a single company. The other 31 removed links belong to the `.AP` cases (minus the 2 restored for
+Albacom). Splitting placeholders (R7) and restoring BT/BNL add a few pairs; merges only join duplicate pairs.
 
 **Did the hubs change?** Bertelsmann, Macquarie and Merrill Lynch gained partners hidden under a typo (R4);
 DuPont and ThyssenKrupp were already merged in 2.1.
@@ -224,7 +209,7 @@ A case with *n* companies creates *n(n−1)/2* pairs, a fully connected group (*
 
 | companies in case | share of cases | share of pairs created |
 |---|---:|---:|
-| 2 | 63% | 30% |
+| 2 | 62% | 30% |
 | 3 | 29% | 41% |
 | 4 or more | 8% | 29% |
 
@@ -252,11 +237,11 @@ Each link carries:
 - `newman_weight` = Σ 1/(n_c − 1) over shared cases: a 2-company case gives 1, a 7-company case only 1/6,
   so large consortia don't dominate (Newman's collaboration weighting).
 
-**Result:** 14,251 companies, 20,423 links, mean degree 2.87, density 0.000201 (very sparse).
+**Result:** 14,067 companies, 19,752 links, mean degree 2.81, density 0.000200 (very sparse).
 
 **Nice property:** a company's Newman strength equals its number of cases (counting only cases where it has at least
-one partner). So Newman weighting turns "how many partners" back into "how many deals". CVC, KKR and Goldman Sachs stay
-on top under both weightings; Macquarie drops from 5th to 6th because many of its deals are big consortia.
+one partner). So Newman weighting turns "how many partners" back into "how many deals". Goldman Sachs stays
+on top under both weightings; Macquarie drops from 3rd to 4th because many of its deals are big consortia.
 
 **What a link does *not* mean:** that the two companies dealt with each other. A 5-company consortium links all 5.
 
@@ -266,7 +251,7 @@ on top under both weightings; Macquarie drops from 5th to 6th because many of it
 
 Degree *k* = number of distinct partners; P(k) = share of companies with degree *k*.
 
-**Result:** median 2, mean 2.87, maximum 202 (KKR); 37% have exactly one partner. On a log-log plot the points fall
+**Result:** median 2, mean 2.81, maximum 180 (Goldman Sachs); 37% have exactly one partner. On a log-log plot the points fall
 roughly on a straight line up to k ≈ 200: a **heavy-tailed (power-law-like)** distribution, as for MSN in Lecture 2.
 Most companies appear in one deal; a few private-equity houses have 180–200 partners. The mean says little about a
 typical company.
@@ -278,8 +263,8 @@ typical company.
 Cᵢ = 2eᵢ / (kᵢ(kᵢ−1)) = share of a company's partner pairs that are themselves linked. C(k) = average over companies
 with degree *k*.
 
-**Result:** average clustering **0.457**, transitivity (global clustering) **0.092**. C(k) **falls with degree**
-(from 0.88 for degree 2 to 0.02 for the biggest hubs): small companies sit inside one deal (a clique, C = 1); hubs
+**Result:** average clustering **0.449**, transitivity (global clustering) **0.105**. C(k) **falls with degree**
+(from 0.88 for degree 2 to 0.025 for the biggest hubs): small companies sit inside one deal (a clique, C = 1); hubs
 connect many deals whose members don't know each other. Transitivity is lower because most connected triples sit
 around hubs and rarely close.
 
@@ -294,7 +279,7 @@ link); here it comes mostly from case cliques. This matters for section 15.
 All-pairs shortest paths are too slow for ~10,000 companies, so BFS runs from 500 random companies in the giant
 component (a very accurate estimate).
 
-**Result:** average path **6.11 hops**, 90% of pairs within 8, longest seen 22. Close to MSN's 6.6 in Lecture 2,
+**Result:** average path **6.21 hops**, 90% of pairs within 9, longest seen 21. Close to MSN's 6.6 in Lecture 2,
 even though most companies have only 2 partners: private-equity hubs act as **shortcuts**. Short paths + high
 clustering = the two marks of a **small world**. The long tail (22 hops) shows groups hanging off the core through
 long chains (*edge locality*).
@@ -303,8 +288,8 @@ long chains (*edge locality*).
 
 ## 10. Connected components (Lecture 1, Lecture 2)
 
-**Result:** 1,551 components. The **giant component** holds 10,014 companies (**70.3%**); the second largest has only
-19; 871 components are a single 2-company deal between firms that never appear again.
+**Result:** 1,659 components. The **giant component** holds 9,673 companies (**68.8%**); the second largest has only
+19; 888 components are a single 2-company deal between firms that never appear again.
 
 **Why it matters for prediction:** two companies in different components have **no path**, so path-based methods
 cannot score them.
@@ -317,7 +302,7 @@ Betweenness of v = share of shortest paths between other companies that pass thr
 sources).
 
 **Result:** **82%** of companies have betweenness 0 (leaves, inside one clique, or in small components). A handful of
-firms carry most paths: CVC (0.059), Goldman Sachs (0.057), KKR (0.055), Blackstone, Carlyle, Macquarie, Allianz,
+firms carry most paths: Goldman Sachs (0.064), Blackstone (0.050), Macquarie (0.040), Siemens, Carlyle, Allianz,
 Siemens, CPPIB, 3i. These are Lecture 3's **brokers / gatekeepers** that connect otherwise separate groups; they are
 also the highest-degree companies.
 
@@ -325,8 +310,8 @@ also the highest-degree companies.
 
 ## 12. Concentration of participation
 
-**Result:** 77.3% of companies appear in only one case; the top 1% (142 companies) hold 16.0% of all participations;
-Gini = 0.40. The Gini looks moderate only because almost everyone sits at the minimum of one case: the inequality is in
+**Result:** 77.4% of companies appear in only one case; the top 1% (140 companies) hold 15.1% of all participations;
+Gini = 0.39. The Gini looks moderate only because almost everyone sits at the minimum of one case: the inequality is in
 the tail. Carve-out *asset* nodes (R6) appear in one case in 97% of instances, as expected.
 
 ---
@@ -337,10 +322,10 @@ The cumulative network at the end of each year (everything observed so far).
 
 | year | companies | links | mean degree | giant share | newcomers that year |
 |---|---:|---:|---:|---:|---:|
-| 1995 | 666 | 489 | 1.47 | 3% | 79% |
-| 2005 | 4,144 | 4,573 | 2.21 | 52% | 64% |
-| 2015 | 8,631 | 10,805 | 2.50 | 64% | 63% |
-| 2025 | 13,923 | 19,789 | 2.84 | 70% | 58% |
+| 1995 | 665 | 488 | 1.47 | 3% | 79% |
+| 2005 | 4,109 | 4,454 | 2.17 | 49% | 64% |
+| 2015 | 8,498 | 10,441 | 2.46 | 62% | 63% |
+| 2025 | 13,828 | 19,281 | 2.79 | 68% | 58% |
 
 **Result:** the network keeps getting more connected (the mean degree rises: *densification*), yet in **every year
 most companies are newcomers** (at least 58% in complete years, 54% in the partial year 2026). This is the data-side reason why only a small share of future links
@@ -350,36 +335,58 @@ can be predicted from history (section 15).
 
 ## 14. Communities, assortativity, five-year windows, GraphML (`build_network.py` code, Lecture 3)
 
-- **Bipartite graph:** 10,311 case nodes, 14,251 company nodes, 25,455 edges; the largest component holds 74.2% of all nodes.
-- **Links shared in 2+ cases:** 840 (maximum 22, PSPIB–SEGRO).
-- **Degree assortativity −0.033:** essentially neutral; big firms don't especially link to big firms.
+- **Bipartite graph:** 10,169 case nodes, 14,067 company nodes, 24,837 edges; the largest component holds 72.6% of all nodes.
+- **Links shared in 2+ cases:** 799 (maximum 22, PSPIB–SEGRO).
+- **Degree assortativity −0.028:** essentially neutral; big firms don't especially link to big firms.
 - **Diameter of the giant component:** at least 22 (an approximation that gives a lower bound).
 
-**Communities (Lecture 3, modularity).** Louvain on the giant component finds **68 communities, modularity Q = 0.841**.
+**Communities (Lecture 3, modularity).** Louvain on the giant component finds **66 communities, modularity Q = 0.847** (68 and 0.848 in the scripts, see the note below).
 Lecture 3 defines modularity as actual minus expected links inside groups and calls 0.3 < Q < 0.7 a significant
 community structure; ours is higher, partly because every case is a clique that stays inside one community.
 Louvain is not in the lecture: it is a fast greedy method that maximises the **same Q** as the lecture's methods.
-Many large communities form around private-equity houses and investors (CVC/Cinven/PAI, Carlyle/Permira/Warburg Pincus,
-KKR, Blackstone/CDPQ, APG/PGGM), plus sector clusters: chemicals & trading (Shell/BASF/Vitol/DuPont/Dow), energy
-(BP/Total/Mubadala), utilities (CDC/EDF/Engie), insurers & pension funds (Allianz/Generali/OMERS) and industrial
-technology (Ineos/Philips/Ericsson/Thales).
+Most large communities form around investors (Blackstone/CPPIB/CDPQ/GIP, Macquarie/OTPP/APG/BCI, Carlyle/Advent/PAI,
+TPG/TA Associates/Oaktree, Goldman Sachs/Deutsche Bank/Cerberus, Bain Capital/EQT/BC Partners), plus sector clusters:
+utilities & insurers (CDC/EDF/Engie/AXA), energy (BP/ENI/Total/Mubadala) and chemicals & trading (Mitsui/DuPont/Dow).
 
 > **Reproducibility note:** Louvain iterates over sets of names, and Python changes string hashes in every run, so a
 > seed alone is not enough. The notebook runs Louvain on integer labels with names sorted. The count still depends on
-> the networkx version: 68 with networkx 3.2 (the notebook), 66 with networkx 3.7 (the project environment used by
-> `src/build_network.py`). Modularity is 0.841 in both, so the two partitions are equally good.
+> the networkx version: 66 with networkx 3.2 (the notebook), 68 with networkx 3.7 (the project environment used by
+> `src/build_network.py`). Modularity is 0.85 in both, so the two partitions are equally good.
 
 **Five-year windows:** only the cases inside each window. A window's giant component holds under a third of its
-companies in most windows (44% at most, in 2020–2024), because firms rarely meet twice within five years. 2020–2024 has
+companies in most windows (40% at most, in 2020–2024), because firms rarely meet twice within five years. 2020–2024 has
 the highest clustering (larger consortia).
 
 **Outputs:** a node table with betweenness, component and community, and `data/processed/company_network_clean.graphml`
 for Gephi.
 
-**14.1 Drawing the core.** All 14,000 companies would be a hairball, so the notebook draws the *core*: the 305 companies
-with at least 8 cases and the 787 links among them, coloured by communities found within the core, sized by partners.
+**14.1 Drawing the core.** All 14,000 companies would be a hairball, so the notebook draws the *core*: the 298 companies
+with at least 8 cases and the 731 links among them, coloured by communities found within the core, sized by partners.
 It is saved as `results/figures/network_core.png`. Private-equity houses and banks form the dense centre; industrial
 groups (Siemens, Mitsubishi, Mitsui) sit around it.
+
+**14.2 How communities and hubs evolved (RQ1).** The proposal's RQ1 asks how the network evolved, with Louvain on the
+cumulative and five-year snapshots. So every snapshot gets its own Louvain partition (`results/tables/network_snapshots.csv`),
+the five biggest hubs of each window are listed (`hubs_by_window.csv`), and community **stability** is measured with the
+normalised mutual information (NMI) of two partitions on the companies they share (1 = same groups, 0 = unrelated;
+`community_stability.csv`). Chart: `results/figures/evolution.png`.
+
+| Window | Biggest hub | Hubs 2–3 |
+|---|---|---|
+| 1990–1994 | Mannesmann | Philips, Elf |
+| 1995–1999 | BT | Siemens, Bertelsmann |
+| 2000–2004 | Siemens | Goldman Sachs, 3i |
+| 2005–2009 | Goldman Sachs | Deutsche Bank, 3i |
+| 2010–2014 | Mitsubishi | Goldman Sachs, Carlyle |
+| 2015–2019 | CPPIB | Engie, Macquarie |
+| 2020–2024 | Macquarie | Blackstone, OTPP |
+
+- **Hubs shifted from industry to finance:** industrial groups in the 1990s, banks and early private equity in the 2000s,
+  and since 2015 almost only financial investors (pension funds, infrastructure investors, private equity).
+- **Modularity rose, then fell:** about 0.91 in 2003–2006 while the giant component formed, then down to 0.85 in 2026
+  (windows stay between about 0.83 and 0.89). Groups stay strong but are increasingly joined together.
+- **Communities reorganise more over time:** NMI between cumulative partitions five years apart falls from about 0.86
+  (2000→2005) to about 0.73 (2020→2025).
 
 ---
 
@@ -398,39 +405,38 @@ Here: at the end of year Y, predict which pairs appear together **for the first 
 
 | Measure | Value | What it means |
 |---|---|---|
-| coverage | **15.7%** | 84% of new pairs involve a newcomer: no history-based method can predict them |
-| positives in 2025 | **153** among **90.0 million** candidates | base rate ≈ 1.7 × 10⁻⁶: a needle in a haystack |
-| positives with a common neighbour | **13.5%** | common neighbours, Jaccard and Adamic–Adar give 0 for most positives |
-| positives in the same component | **75%** | path-based scores can reach most of them |
-| positives involving a hub (≥ 10 prior cases) | **53%** | preferential attachment (degree) is promising |
+| coverage | **15.4%** | 85% of new pairs involve a newcomer: no history-based method can predict them |
+| positives in 2025 | **150** among **88.8 million** candidates | base rate ≈ 1.7 × 10⁻⁶: a needle in a haystack |
+| positives with a common neighbour | **12.1%** | common neighbours, Jaccard and Adamic–Adar give 0 for most positives |
+| positives in the same component | **73%** | path-based scores can reach most of them |
+| positives involving a hub (≥ 10 prior cases) | **50%** | preferential attachment (degree) is promising |
 
-**How to evaluate** (Lecture 4): rank all candidate pairs, take the top |E_new| (153 in 2025), count how many are
+**How to evaluate** (Lecture 4): rank all candidate pairs, take the top |E_new| (150 in 2025), count how many are
 correct; also AUC-PR and Hits@k, with sampled negatives for training.
 
 **The key insight for the report:** Lecture 4 motivates common-neighbour scores by high clustering (triadic closure).
 Our clustering is high, but mostly *inside* cases (section 8), so it helps little for *new* pairs.
 
-**15.1 Robustness check: without CVC and KKR (`robustness.py` code).** CVC and KKR are two of the biggest hubs. We keep them
-in the main analysis: they are real participants in about 280 cases, and dropping data because results look different would
-be cherry-picking. Instead the cleaning is rerun with the optional rule R8 on, and the key numbers are compared
-(`results/tables/robustness_cvc_kkr.csv`):
+**15.1 Robustness check: with CVC and KKR kept (`robustness.py` code).** The team removed CVC and KKR, two of the biggest
+hubs (R8). To show the conclusions do not depend on that decision, the cleaning is rerun with R8 off and the key numbers are
+compared (`results/tables/robustness_cvc_kkr.csv`):
 
-| | with CVC and KKR (main) | without (R8) |
+| | without CVC and KKR (main) | with CVC and KKR |
 |---|---:|---:|
-| companies / links | 14,251 / 20,423 | 14,245 / 20,024 |
-| max degree | 202 (KKR) | 180 (Goldman Sachs) |
-| average clustering / transitivity | 0.457 / 0.092 | 0.448 / 0.105 |
-| giant component share | 70.3% | 68.7% |
-| average shortest path | 6.11 | 6.38 |
-| modularity | 0.841 | 0.848 |
-| top brokers | CVC, Goldman Sachs, KKR | Goldman Sachs, Blackstone, Carlyle |
-| coverage of new pairs 2015–2025 | 15.7% | 15.4% |
-| positives in 2025 | 153 | 146 |
-| positives sharing a neighbour / same component / with a hub | 13.5% / 75% / 53% | 11.9% / 73% / 51% |
+| companies / links | 14,067 / 19,752 | 14,073 / 20,150 |
+| max degree | 180 (Goldman Sachs) | 202 (KKR) |
+| average clustering / transitivity | 0.449 / 0.105 | 0.458 / 0.092 |
+| giant component share | 68.8% | 70.3% |
+| average shortest path | 6.21 | 6.24 |
+| modularity | 0.848 | 0.842 |
+| top brokers | Goldman Sachs, Blackstone, Macquarie | KKR, Goldman Sachs, CVC |
+| coverage of new pairs 2015–2025 | 15.4% | 15.7% |
+| positives in 2025 | 150 | 157 |
+| positives sharing a neighbour / same component / with a hub | 12.1% / 72.7% / 50.4% | 13.7% / 74.5% / 52.5% |
 
-**Every conclusion holds.** The only differences go the expected way: without two big hubs the network is slightly less
-connected and slightly harder to predict. 138 cases would be left with one company (almost all "CVC / target" or "KKR / target"
-buyouts; listed in `results/tables/r8_single_company_cases.csv`).
+**Same conclusions either way.** Removing the two hubs makes the network slightly less connected and slightly harder to
+predict. It left 137 cases with one company (almost all "CVC / target" or "KKR / target" buyouts; listed in
+`results/tables/r8_single_company_cases.csv`).
 
 ---
 
@@ -438,14 +444,14 @@ buyouts; listed in `results/tables/r8_single_company_cases.csv`).
 
 | Finding | Number |
 |---|---|
-| cases after cleaning | 10,311 |
-| companies / links | 14,251 / 20,423 |
-| mean / median / max degree | 2.87 / 2 / 202 |
-| average clustering / transitivity | 0.457 / 0.092 |
-| average shortest path (giant component) | 6.11 |
-| giant component share | 70.3% |
-| communities / modularity | 68 / 0.841 |
-| coverage of next-year new pairs | 15.7% |
+| cases after cleaning | 10,169 |
+| companies / links | 14,067 / 19,752 |
+| mean / median / max degree | 2.81 / 2 / 180 |
+| average clustering / transitivity | 0.449 / 0.105 |
+| average shortest path (giant component) | 6.21 |
+| giant component share | 68.8% |
+| communities / modularity | 66 / 0.847 (scripts: 68 / 0.848) |
+| coverage of next-year new pairs | 15.4% |
 
 In one sentence: **a sparse, heavy-tailed small world of small deal-cliques held together by a few private-equity hubs,
 where most future links involve companies never seen before.**
@@ -488,16 +494,19 @@ where most future links involve companies never seen before.**
 6. **Is the high clustering a social effect?** Mostly not: every case with 3+ companies is a clique by construction.
 7. **Why is modularity above Lecture 3's 0.3–0.7 range?** Partly the same mechanical effect: each case is a clique
    inside one community.
-8. **Why can't we predict most future links?** 84% of new pairs involve a company never seen before (newcomers are the
+8. **Why can't we predict most future links?** 85% of new pairs involve a company never seen before (newcomers are the
    majority in every complete year).
-9. **Which baseline should work best?** Preferential attachment and path-based scores: 53% of positives involve a hub
-   and 75% are in the same component, while only 13.5% share a neighbour.
-10. **Why 68 communities in the notebook but 66 in the report?** Different networkx versions (3.2 vs 3.7); modularity
-    0.841 in both, equally good.
+9. **Which baseline should work best?** Preferential attachment and path-based scores: 50% of positives involve a hub
+   and 73% are in the same component, while only 12.1% share a neighbour.
+10. **Why 66 communities in the notebook but 68 in the report?** Different networkx versions (3.2 vs 3.7); modularity
+    0.85 in both, equally good.
 11. **Why are `APOLLO` and `APOLLO MANAGEMENT` separate nodes?** Aliases are spelling fixes only; whenever it is unclear
     whether two names are the same company (manager entities, fund vehicles, renamed firms), they stay separate.
-12. **Do the results depend on CVC and KKR, the biggest hubs?** No. With the optional rule R8 they are removed and every
-    conclusion holds (section 15.1); we keep them in the main analysis because they are real participants.
+12. **Where are CVC and KKR?** The team decided to remove them (rule R8): the names `CVC` and `KKR` leave every case, and
+    the word is deleted from other names. Keeping them gives the same conclusions (section 15.1).
+13. **How did the network evolve (RQ1)?** It grew from a few hundred to 14,000 companies and the giant component from 3%
+    to 68%; the hubs shifted from industrial groups to financial investors; modularity peaked around 2004 and has fallen
+    since; communities persist but reorganise more over time (section 14.2).
 
 ---
 

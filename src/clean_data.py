@@ -11,7 +11,7 @@ before analysing it):
       (Interim measures ...)"). They are fines/interim-measure files about a merger
       that already has its own case, not new notifications. Keeping them repeats old
       links in later years and adds garbage names such as "GRAIL A)".
-  R2  Drop cases without any date (they cannot be placed in a yearly snapshot).
+  R2  Drop cases without an initiation date (they cannot be placed in a yearly snapshot).
   R3  Repair title parsing artefacts left by brackets, e.g. "35271)" from
       "(IV/35271)" or "BNL)" from "ALBACOM (BT / BNL)".
   R4  Entity resolution, manual: merge verified spelling variants and typos
@@ -25,10 +25,10 @@ before analysing it):
   R7  Make generic placeholders case-specific: "HOTEL PORTFOLIO", "REAL ESTATE",
       "BIDCO" ... name a different object in every case, so one shared node would
       create false links between unrelated deals.
-  R8  Optional, off by default (REMOVE_CVC_KKR): remove CVC and KKR. A name that is only
+  R8  Remove CVC and KKR (team decision; REMOVE_CVC_KKR = True). A name that is only
       "CVC" or "KKR" is taken out of every case; in any other name the word is deleted
       ("CVC CAPITAL PARTNERS" -> "CAPITAL PARTNERS", "PERMIRA-KKR" -> "PERMIRA"). "CVCI" is
-      a different word. The main analysis keeps them; src/robustness.py compares both.
+      a different word. src/robustness.py compares with the network that keeps them.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes data/processed/cases_clean.parquet
@@ -76,9 +76,9 @@ GENERIC_WORDS = {
 }
 KEEP_AS_FIRM = {"REAL"}  # "REAL" hypermarkets (Metro group) is a real firm
 
-# R8 (optional): the words CVC and KKR (not inside another word such as "CVCI").
-# Off for the main analysis; src/robustness.py runs the pipeline both ways.
-REMOVE_CVC_KKR = False
+# R8: the words CVC and KKR (not inside another word such as "CVCI").
+# On for the main analysis (team decision); src/robustness.py runs the pipeline both ways.
+REMOVE_CVC_KKR = True
 CVC_KKR = re.compile(r"(?<![A-Z0-9&])(?:CVC|KKR)(?![A-Z0-9])")
 
 
@@ -163,7 +163,7 @@ def clean_cases(cases: pd.DataFrame, aliases: dict[str, str], remove_cvc_kkr: bo
         return out
     cases["companies"] = cases["companies"].apply(canonical)
 
-    if remove_cvc_kkr:                                                      # R8 (optional)
+    if remove_cvc_kkr:                                                      # R8
         cvc_kkr = {n: strip_cvc_kkr(n) for names in cases["companies"] for n in names if CVC_KKR.search(n)}
         for raw, new in sorted(cvc_kkr.items()):
             log.append(("(all cases)", raw, new or "(removed)", "R8 CVC/KKR removed"))
