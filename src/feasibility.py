@@ -47,8 +47,8 @@ def case_pairs(companies: list[str]) -> list[tuple[str, str]]:
     return list(combinations(sorted(companies), 2))
 
 
-def main():
-    edges = pd.read_parquet(EDGES)
+def feasibility_table(edges: pd.DataFrame) -> pd.DataFrame:
+    """One row per target year: new pairs, positives and how reachable the positives are."""
     by_year = {
         year: grp.groupby("case_id")["company"].apply(list).tolist()
         for year, grp in edges.groupby("year")
@@ -110,14 +110,14 @@ def main():
             "pos_with_hub": hub / n_pos if n_pos else float("nan"),
         })
 
-    table = pd.DataFrame(rows)
-    REPORTS.mkdir(parents=True, exist_ok=True)
-    TABLES.mkdir(parents=True, exist_ok=True)
-    table.to_csv(TABLES / "feasibility_by_year.csv", index=False)
+    return pd.DataFrame(rows)
 
+
+def summarise(table: pd.DataFrame) -> dict:
+    """Pooled shares over the complete target years 2015-2025."""
     complete = table[~table["partial_year"]]
     recent = complete[complete["target_year"] >= 2015]
-    summary = {
+    return {
         "positives, all complete target years": int(complete["positives"].sum()),
         "positives, target years 2015-2025": int(recent["positives"].sum()),
         "positives in 2025 (final test year)": int(complete.iloc[-1]["positives"]),
@@ -130,6 +130,14 @@ def main():
         f"pooled hub share (>= {HUB_CASES} prior cases) 2015-2025":
             (recent["pos_with_hub"] * recent["positives"]).sum() / recent["positives"].sum(),
     }
+
+
+def main():
+    table = feasibility_table(pd.read_parquet(EDGES))
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    TABLES.mkdir(parents=True, exist_ok=True)
+    table.to_csv(TABLES / "feasibility_by_year.csv", index=False)
+    summary = summarise(table)
 
     shown = table[["target_year", "seen_companies", "candidates", "new_pairs", "positives",
                    "coverage", "base_rate", "pos_same_component", "pos_common_neighbour",

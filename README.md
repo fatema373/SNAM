@@ -13,17 +13,18 @@ data/raw/                     original exports, never modified (git-ignored)
 data/processed/               pipeline outputs: parquet tables, GraphML (git-ignored)
 src/names.py                  title -> company name parsing and normalisation
 src/prepare_data.py           step 1: cases.parquet, case_company_edges.parquet
-src/clean_data.py             step 1b: cleaning rules R1-R7 -> *_clean.parquet
+src/clean_data.py             step 1b: cleaning rules R1-R7 (R8 optional) -> *_clean.parquet
 src/build_network.py          step 2: company network, measures, communities, snapshots (cleaned data)
 src/feasibility.py            step 3: per-year positives, coverage, reachability (cleaned data)
+src/robustness.py             step 4: key numbers with and without CVC and KKR (optional rule R8)
+notebooks/data_preparation.ipynb  step-by-step teaching version of the data preparation (raw files -> clean tables)
 notebooks/cleaning_eda.ipynb  self-contained: the code of all scripts, run from data/raw, plus the EDA
 notebooks/explore.ipynb       interactive exploration (run main.py first)
 results/reports/              markdown reports written by each step
-results/tables/               CSV tables (cleaning log, snapshots, feasibility, network comparison)
+results/tables/               CSV tables (cleaning log, snapshots, feasibility, network summary,
+                              alias_candidates_review.csv: possible typo merges to check by hand)
 results/figures/              charts saved by cleaning_eda.ipynb
-docs/                         proposal, slides, data documentation
-archive/                      old bundles kept for reference (git-ignored)
-```
+docs/                         proposal, slides, data documentation```
 
 ## Data
 
@@ -50,8 +51,14 @@ uv run main.py     # runs all steps
   and fund vintages (`EQT IV` -> `EQT`) stripped; placeholders (`JV`, `NEWCO`, `TARGET`) dropped.
 - Names that differ only in spaces or hyphens are merged to their most frequent spelling
   (`DU PONT` -> `DUPONT`, `ABN-AMRO` -> `ABN AMRO`); 85 such names. This runs after
-  `config/aliases.csv`, which covers other spellings of the same firm.
-- Parents and subsidiaries are kept separate (`SIEMENS` vs `SIEMENS BUSINESS SERVICES`).
+  `config/aliases.csv`.
+- Aliases (`config/aliases.csv`, `config/cleaning_aliases.csv`) are **spelling fixes only** (typos, plural/singular,
+  transliterations). Anything blurrier stays a separate company: manager entities (`APOLLO MANAGEMENT` vs `APOLLO`),
+  fund vehicles, renamed firms, and parents vs subsidiaries (`SIEMENS` vs `SIEMENS BUSINESS SERVICES`).
+- CVC and KKR are kept in the main analysis. Optional cleaning rule R8 (`REMOVE_CVC_KKR` in `src/clean_data.py`, off)
+  removes them: a company named only `CVC` or `KKR` leaves every case, and the word is deleted from other names
+  (`CVC CAPITAL PARTNERS` -> `CAPITAL PARTNERS`). `src/robustness.py` compares the key numbers with and without them
+  (`results/tables/robustness_cvc_kkr.csv`): every conclusion holds.
 - Case date: EC notification date, else EC initiation date, else DIW notification date
   (fills 53 cases), else EC last decision date. `date_source` in `cases.parquet` records which.
 - Network: two companies are linked when they appear in the same case. `company_edges.parquet`

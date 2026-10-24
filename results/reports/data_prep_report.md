@@ -7,7 +7,7 @@
 - Cases with 0 / 1 / 2+ parsed companies: 0 / 59 / 10,276
 - Spacing/hyphen spelling variants merged: 85 names into 85 (e.g. ABN-AMRO -> ABN AMRO, AKZONOBEL -> AKZO NOBEL, ALIMENTATION COUCHE-TARD -> ALIMENTATION COUCHE TARD)
 - Case-company edges: 25,486
-- Distinct companies: 14,262
+- Distinct companies: 14,281
 - Within-case company pairs (with repeats): 21,513
 
 ## DIW cross-check (1990-2014)
@@ -99,23 +99,23 @@ Agreement: 98.1% of 5,196 cases (DIW codes Art. 6(1)(a) 'outside scope' cases as
 ## Most frequent companies (check these for aliases)
 | company       |   cases |
 |:--------------|--------:|
-| CVC           |     154 |
-| KKR           |     136 |
+| CVC           |     143 |
+| KKR           |     134 |
 | GOLDMAN SACHS |     108 |
 | CARLYLE       |      97 |
 | BLACKSTONE    |      92 |
-| APOLLO        |      92 |
-| ADVENT        |      76 |
-| CINVEN        |      72 |
+| CINVEN        |      70 |
 | MACQUARIE     |      70 |
-| BAIN CAPITAL  |      69 |
 | SIEMENS       |      68 |
-| PAI           |      60 |
+| APOLLO        |      58 |
 | ALLIANZ       |      57 |
+| BAIN CAPITAL  |      54 |
 | MITSUBISHI    |      50 |
 | EDF           |      49 |
 | MITSUI        |      49 |
-| BROOKFIELD    |      49 |
-| TPG           |      48 |
 | 3I            |      48 |
-| EQT           |      47 |
+| ADVENT        |      47 |
+| BROOKFIELD    |      46 |
+| CPPIB         |      45 |
+| TPG           |      44 |
+| OTPP          |      44 |

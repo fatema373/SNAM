@@ -1,23 +1,5 @@
 alias,canonical,note
 # Hand-curated. Both columns are passed through names.normalise(), so raw or normalised spellings work.
-# Only merge spellings of the SAME firm. Do not merge subsidiaries into parents (e.g. SIEMENS BUSINESS SERVICES).
-CVC CAPITAL PARTNERS,CVC,manager entity
-CVC CAPITAL,CVC,manager entity
-KKR ASSOCIATES,KKR,manager entity
-KOHLBERG KRAVIS ROBERTS,KKR,full name
-ADVENT INTERNATIONAL,ADVENT,manager entity
-APOLLO MANAGEMENT,APOLLO,manager entity
-APOLLO CAPITAL MANAGEMENT,APOLLO,manager entity
-BAIN CAPITAL INVESTORS,BAIN CAPITAL,manager entity
-CINVEN CAPITAL MANAGEMENT,CINVEN,manager entity
-PAI PARTNERS,PAI,manager entity
-APAX PARTNERS,APAX,manager entity
-APAX PARTNERS WORLDWIDE LLP,APAX,manager entity
-EQT FUND MANAGEMENT,EQT,manager entity
-TPG CAPITAL,TPG,manager entity
-BRIDGEPOINT CAPITAL,BRIDGEPOINT,manager entity
-BROOKFIELD ASSET MANAGEMENT,BROOKFIELD,manager entity
-CERBERUS CAPITAL MANAGEMENT,CERBERUS,manager entity
-OAKTREE CAPITAL,OAKTREE,manager entity
-TA ASSOCIATES MANAGEMENT,TA ASSOCIATES,manager entity
+# Only merge SPELLINGS of the same name (typos, plural/singular, transliterations). Anything blurrier -
+# manager entities (APOLLO MANAGEMENT), fund vehicles, divisions, subsidiaries, renamed firms - stays a separate company.
 DOW CHEMICALS,DOW CHEMICAL,spelling

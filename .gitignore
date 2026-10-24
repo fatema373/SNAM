@@ -12,7 +12,7 @@ __pycache__/
 __MACOSX/
 .DS_Store
 
-# Office lock files and archives (the zip duplicates files already in the repo, incl. data)
+# Office lock files, archives, and course slides (not ours to share)
 ~$*
 *.zip
-archive/
+lectures/

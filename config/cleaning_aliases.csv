@@ -20,7 +20,6 @@ KEMNA BAU ANDRAE,KEMNA BAU ANDREAE,ae = a umlaut transliteration
 KLOECKNER,KLOCKNER,oe = o umlaut transliteration
 KUEHNE + NAGEL DRINKFLOW LOGISTICS,KUEHNE + NAGEL DRINKSFLOW LOGISTICS,typo in title
 LEHMANN BROTHERS,LEHMAN BROTHERS,typo in title
-LLOYDS TSB DEVELOPMENT CAPITAL,LLOYDS DEVELOPMENT CAPITAL,same firm (former name)
 MACQUAIRIE,MACQUARIE,typo in title
 MERILL LYNCH,MERRILL LYNCH,typo in title
 MERRIL LYNCH,MERRILL LYNCH,typo in title
@@ -31,21 +30,15 @@ PHILLIP MORRIS,PHILIP MORRIS,typo in title
 POST DANMARK A,POST DANMARK,leftover of legal form A/S
 RAFFEISENBANK INTERNATIONAL,RAIFFEISEN BANK INTERNATIONAL,typo in title
 RUETGERS,RUTGERS,ue = u umlaut transliteration
-SODEXHO,SODEXO,company renamed (same firm)
 STARWOOD HOTEL & RESORTS WORLDWIDE,STARWOOD HOTELS & RESORTS WORLDWIDE,singular/plural
-UNICREDITO,UNICREDIT,company renamed (same firm)
 VALOUREC,VALLOUREC,typo in title
 VEOLIA ENVIRONMENT,VEOLIA ENVIRONNEMENT,English/French spelling
 VIAG INTERCOM,VIAG INTERKOM,typo in title
 VOLVO CAR,VOLVO CARS,singular/plural
 ZUERICH,ZURICH,ue = u umlaut transliteration
-CVC CAPITAL PARTNERS SICAV-FIS,CVC,fund vehicle of the same manager
-PAI EUROPE,PAI,fund vehicle of the same manager
-APAX EUROPE,APAX,fund vehicle of the same manager
-PERMIRA EUROPE,PERMIRA,fund vehicle of the same manager
-EQT NORTHERN EUROPE,EQT,fund vehicle of the same manager
-BAIN CAPITAL PRIVATE EQUITY,BAIN CAPITAL,fund vehicle of the same manager
-TPG PARTNERS,TPG,fund vehicle of the same manager
 AXA PE,AXA PRIVATE EQUITY,abbreviation
 PARTNERS,PARTNERS GROUP,"normaliser stripped GROUP from ""PARTNERS GROUP"" (Swiss PE firm)"
 INVESTOR,INVESTOR AB,"normaliser stripped AB from ""INVESTOR AB"" (Swedish holding)"
+KOHLBERG KRAVIS & ROBERTS,KOHLBERG KRAVIS ROBERTS,punctuation variant (&)
+DAEWOO SHIPBUILDING MARINE ENGINEERING,DAEWOO SHIPBUILDING & MARINE ENGINEERING,punctuation variant (&)
+BILFINGER+BERGER,BILFINGER BERGER,punctuation variant (+)

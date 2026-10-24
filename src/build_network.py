@@ -38,7 +38,7 @@ def company_pairs(edges: pd.DataFrame) -> pd.DataFrame:
         date = grp["date"].iloc[0]
         for a, b in combinations(sorted(grp["company"]), 2):
             rows.append((a, b, case_id, date))
-    pairs = pd.DataFrame(rows, columns=["u", "v", "case_id", "date"]).sort_values("date")
+    pairs = pd.DataFrame(rows, columns=["u", "v", "case_id", "date"]).sort_values("date", kind="stable")
     out = pairs.groupby(["u", "v"]).agg(weight=("case_id", "size"), first_date=("date", "min"),
                                         case_ids=("case_id", list)).reset_index()
     out["first_year"] = out["first_date"].dt.year
@@ -141,8 +141,18 @@ def main():
     assortativity = nx.degree_assortativity_coefficient(g)
     diameter = nx.approximation.diameter(lcc, seed=SEED)
 
-    communities = louvain_communities(lcc, weight="weight", seed=SEED)
-    communities = sorted(communities, key=len, reverse=True)
+    # Louvain iterates over sets of node names, and Python randomises string hashes in every run,
+    # so the seed alone does not fix the result: run it on integer labels (names sorted) instead
+    # (built canonically: names sorted, edges added in sorted order, so every script gets the same graph)
+    names = sorted(lcc)
+    index = {name: i for i, name in enumerate(names)}
+    lcc_int = nx.Graph()
+    lcc_int.add_nodes_from(range(len(names)))
+    lcc_int.add_weighted_edges_from(sorted((min(index[u], index[v]), max(index[u], index[v]), d["weight"])
+                                           for u, v, d in lcc.edges(data=True)))
+    communities = [{names[i] for i in group}
+                   for group in louvain_communities(lcc_int, weight="weight", seed=SEED)]
+    communities = sorted(communities, key=lambda g: (-len(g), min(g)))  # ties broken by name
     lcc_modularity = modularity(lcc, communities, weight="weight")
     community_of = {c: i for i, members in enumerate(communities) for c in members}
 

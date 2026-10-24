@@ -25,6 +25,10 @@ before analysing it):
   R7  Make generic placeholders case-specific: "HOTEL PORTFOLIO", "REAL ESTATE",
       "BIDCO" ... name a different object in every case, so one shared node would
       create false links between unrelated deals.
+  R8  Optional, off by default (REMOVE_CVC_KKR): remove CVC and KKR. A name that is only
+      "CVC" or "KKR" is taken out of every case; in any other name the word is deleted
+      ("CVC CAPITAL PARTNERS" -> "CAPITAL PARTNERS", "PERMIRA-KKR" -> "PERMIRA"). "CVCI" is
+      a different word. The main analysis keeps them; src/robustness.py compares both.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes data/processed/cases_clean.parquet
@@ -72,6 +76,19 @@ GENERIC_WORDS = {
 }
 KEEP_AS_FIRM = {"REAL"}  # "REAL" hypermarkets (Metro group) is a real firm
 
+# R8 (optional): the words CVC and KKR (not inside another word such as "CVCI").
+# Off for the main analysis; src/robustness.py runs the pipeline both ways.
+REMOVE_CVC_KKR = False
+CVC_KKR = re.compile(r"(?<![A-Z0-9&])(?:CVC|KKR)(?![A-Z0-9])")
+
+
+def strip_cvc_kkr(name: str) -> str | None:
+    """R8: delete the word CVC or KKR; a name that is only CVC or KKR is dropped (None)."""
+    new = CVC_KKR.sub(" ", name)
+    new = re.sub(r"-\s+|\s+-", " ", new)       # "PERMIRA-KKR" leaves a dangling hyphen
+    new = re.sub(r"\s+", " ", new).strip(" -")
+    return new or None
+
 
 def squash(name: str) -> str:
     """R5 key: ignore spaces, hyphens, dots and apostrophes; read '+' as '&'."""
@@ -104,7 +121,7 @@ def build_name_map(names: Counter, aliases: dict[str, str]) -> dict[str, str]:
     return {raw: canonical[after_alias[raw]] for raw in names}
 
 
-def clean_cases(cases: pd.DataFrame, aliases: dict[str, str]):
+def clean_cases(cases: pd.DataFrame, aliases: dict[str, str], remove_cvc_kkr: bool = REMOVE_CVC_KKR):
     log = []
     n0 = len(cases)
 
@@ -146,6 +163,13 @@ def clean_cases(cases: pd.DataFrame, aliases: dict[str, str]):
         return out
     cases["companies"] = cases["companies"].apply(canonical)
 
+    if remove_cvc_kkr:                                                      # R8 (optional)
+        cvc_kkr = {n: strip_cvc_kkr(n) for names in cases["companies"] for n in names if CVC_KKR.search(n)}
+        for raw, new in sorted(cvc_kkr.items()):
+            log.append(("(all cases)", raw, new or "(removed)", "R8 CVC/KKR removed"))
+        cases["companies"] = cases["companies"].apply(
+            lambda names: list(dict.fromkeys(n for n in (cvc_kkr.get(m, m) for m in names) if n)))
+
     def split_generic(row):                                                  # R7
         out = []
         for name in row["companies"]:
@@ -175,7 +199,7 @@ def build_tables(cases: pd.DataFrame):
         for u, v in combinations(sorted(case.companies), 2):
             rows.append((u, v, case.date, case.year, case.case_id, 1.0 / (n - 1)))
     pairs = pd.DataFrame(rows, columns=["u", "v", "date", "year", "case_id", "newman"])
-    pairs = (pairs.sort_values("date")
+    pairs = (pairs.sort_values("date", kind="stable")
              .groupby(["u", "v"], as_index=False)
              .agg(weight=("case_id", "size"),          # number of shared cases
                   newman_weight=("newman", "sum"),     # sum of 1/(n-1) over shared cases
