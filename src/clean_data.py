@@ -25,11 +25,9 @@ before analysing it):
   R7  Make generic placeholders case-specific: "HOTEL PORTFOLIO", "REAL ESTATE",
       "BIDCO" ... name a different object in every case, so one shared node would
       create false links between unrelated deals.
-  R8  Legacy comparison only (REMOVE_CVC_KKR = False in the main run). A name that is only
-      "CVC" or "KKR" is taken out of every case; in any other name the word is deleted
-      ("CVC CAPITAL PARTNERS" -> "CAPITAL PARTNERS", "PERMIRA-KKR" -> "PERMIRA"). "CVCI" is
-      a different word. This rewrites identities and is NOT recommended cleaning.
-      src/robustness.py retains it only to show the effect of the earlier rule.
+  R8  Exclude whole CVC/KKR identities listed in config/excluded_participants.csv.
+      Keep the case and all remaining participants. Compound labels are never
+      rewritten by deleting tokens; unresolved related names are exported for review.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes data/processed/cases_clean.parquet
@@ -40,6 +38,7 @@ Writes data/processed/cases_clean.parquet
        results/reports/cleaning_report.md
 """
 
+import json
 import re
 from collections import Counter, defaultdict
 from itertools import combinations
@@ -77,19 +76,14 @@ GENERIC_WORDS = {
 }
 KEEP_AS_FIRM = {"REAL"}  # "REAL" hypermarkets (Metro group) is a real firm
 
-# R8: the words CVC and KKR (not inside another word such as "CVCI").
-# Preserve investment-firm names in the main analysis. Token deletion is retained
-# only as an explicitly selected legacy sensitivity comparison, not entity resolution.
-REMOVE_CVC_KKR = False
-CVC_KKR = re.compile(r"(?<![A-Z0-9&])(?:CVC|KKR)(?![A-Z0-9])")
+# User-selected exclusion policy; False is available for a sensitivity comparison.
+REMOVE_CVC_KKR = True
+EXCLUSIONS = ROOT / 'config' / 'excluded_participants.csv'
 
 
-def strip_cvc_kkr(name: str) -> str | None:
-    """R8: delete the word CVC or KKR; a name that is only CVC or KKR is dropped (None)."""
-    new = CVC_KKR.sub(" ", name)
-    new = re.sub(r"-\s+|\s+-", " ", new)       # "PERMIRA-KKR" leaves a dangling hyphen
-    new = re.sub(r"\s+", " ", new).strip(" -")
-    return new or None
+def excluded_participants() -> set[str]:
+    """Reviewed whole canonical identities; no token deletion or substring matching."""
+    return set(pd.read_csv(EXCLUSIONS)['canonical'])
 
 
 def squash(name: str) -> str:
@@ -135,6 +129,8 @@ def clean_cases(cases: pd.DataFrame, aliases: dict[str, str], remove_cvc_kkr: bo
     for case_id, fixed in MANUAL_COMPANY_FIX.items():                       # R3
         idx = cases.index[cases["case_id"] == case_id]
         for i in idx:
+            if 'participant_source' in cases and cases.at[i, 'participant_source'] != 'title_fallback':
+                continue
             log.append((case_id, str(list(cases.at[i, "companies"])), str(fixed), "R3 manual"))
             cases.at[i, "companies"] = fixed
 
@@ -166,11 +162,13 @@ def clean_cases(cases: pd.DataFrame, aliases: dict[str, str], remove_cvc_kkr: bo
     cases["companies"] = cases["companies"].apply(canonical)
 
     if remove_cvc_kkr:                                                      # R8
-        cvc_kkr = {n: strip_cvc_kkr(n) for names in cases["companies"] for n in names if CVC_KKR.search(n)}
-        for raw, new in sorted(cvc_kkr.items()):
-            log.append(("(all cases)", raw, new or "(removed)", "R8 CVC/KKR removed"))
-        cases["companies"] = cases["companies"].apply(
-            lambda names: list(dict.fromkeys(n for n in (cvc_kkr.get(m, m) for m in names) if n)))
+        excluded = excluded_participants()
+        def exclude(row):
+            for name in row['companies']:
+                if name in excluded:
+                    log.append((row['case_id'], name, '(removed)', 'R8 resolved CVC/KKR exclusion'))
+            return [name for name in row['companies'] if name not in excluded]
+        cases['companies'] = cases.apply(exclude, axis=1)
 
     def split_generic(row):                                                  # R7
         out = []
@@ -236,6 +234,11 @@ def report(summary, log, cases, edges, pairs, nodes, before) -> str:
         f"- R1 dropped ancillary procedures (.AP): {summary['ancillary_procedures_AP']}",
         f"- R2 dropped cases without a date: {summary['no_date']}",
         f"- Cases out: {summary['cases_out']:,}",
+        f"- Cases with 0 / 1 / 2+ participants after cleaning: "
+        f"{(cases['n_companies'] == 0).sum()} / {(cases['n_companies'] == 1).sum()} / "
+        f"{(cases['n_companies'] >= 2).sum()}",
+        "- CVC/KKR exclusion uses whole canonical names in config/excluded_participants.csv.",
+        "- Cases and unrelated compound participant labels are retained; no substring deletion.",
         "",
         "## Names (entity resolution)",
         f"- Distinct names before: {summary['names_in']:,}; after merging (R4-R5): "
@@ -269,10 +272,21 @@ def main():
     REPORTS.mkdir(parents=True, exist_ok=True)
     TABLES.mkdir(parents=True, exist_ok=True)
     cases.to_parquet(PROCESSED / "cases_clean.parquet", index=False)
+    # Keep CSVs convenient to inspect while parquet retains list-valued columns.
+    csv_cases = cases.copy()
+    for column in ['companies', 'companies_raw', 'sectors', 'sector_labels_raw', 'decision_types']:
+        if column in csv_cases:
+            csv_cases[column] = csv_cases[column].map(lambda values: json.dumps(list(values), ensure_ascii=False))
+    csv_cases.to_csv(PROCESSED / 'cases_clean.csv', index=False)
     edges.to_parquet(PROCESSED / "case_company_edges_clean.parquet", index=False)
     pairs.to_parquet(PROCESSED / "company_edges_clean.parquet", index=False)
     nodes.to_parquet(PROCESSED / "company_nodes_clean.parquet", index=False)
     log.to_csv(TABLES / "cleaning_log.csv", index=False)
+    remaining = nodes[nodes['company'].str.contains(r'CVC|KKR|KOHLBERG', regex=True)]
+    remaining.to_csv(TABLES / 'remaining_cvc_kkr_labels_for_review.csv', index=False)
+    text_counts = cases['n_companies'].value_counts()
+    pd.DataFrame([{'participants_after_cleaning': n, 'cases': int(text_counts.get(n, 0))}
+                  for n in [0, 1]]).to_csv(TABLES / 'cases_with_fewer_than_two_participants.csv', index=False)
     text = report(summary, log, cases, edges, pairs, nodes, before)
     (REPORTS / "cleaning_report.md").write_text(text, encoding="utf-8")
     print(text)

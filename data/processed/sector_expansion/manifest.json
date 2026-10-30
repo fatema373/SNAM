@@ -1,0 +1,38 @@
+{
+  "target_year": null,
+  "cases": 10169,
+  "participant_sources": {
+    "caseCompanies": 6202,
+    "title_fallback": 3967
+  },
+  "node_types": {
+    "sector": 1058,
+    "case": 10169,
+    "company": 14878,
+    "regulation": 2
+  },
+  "edge_types": {
+    "CHILD_OF": 1038,
+    "INVOLVES_COMPANY": 25944,
+    "HAS_SECTOR": 15998,
+    "UNDER_REGULATION": 10169,
+    "OBSERVED_IN_SECTOR": 91462
+  },
+  "profile_rows": 1252119,
+  "last_complete_year": 2025,
+  "policy": "M. only; caseCompanies first; slash-title fallback; whole-identity CVC/KKR exclusion",
+  "taxonomy": "Source prefix hierarchy only; NACE revisions are not harmonized.",
+  "temporal_limit": "Event-date cutoff enforced; historical metadata availability and identity mappings unverified.",
+  "models": "Existing model outputs and fitted weights predate this dataset and must be rerun before comparison.",
+  "sha256": {
+    "data/raw/case-data-M.json": "9d5b09b8e7bcff20d7c2e87d19c4c41e2283382504af4a05774a420c7949fb5d",
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "config/excluded_participants.csv": "0be75c7a40a73546edd409611eb7fb7beb4456daca155a1ac7a4a88dc2050c98",
+    "config/aliases.csv": "10b555bc3c816dc0a68b94a1898676da2ec084ab1bc90aafff12b4e9addfae6e",
+    "config/cleaning_aliases.csv": "dcaaf760acf07c648d9d5d5de5333fce40c7e6f8315ac745b0006a1088c4e11c",
+    "src/names.py": "9f072575f70fbde1a4e4c0687ccb87d2edf52873bcf096c407e46ae94a607f21",
+    "src/prepare_data.py": "d44184d43e9bbf0340cb578fcfb0b204c4af829ca73c548b6beff0c475be1a01",
+    "src/clean_data.py": "5023d301a77e1399d3e233b3865a8b5f082fd43ef7265ea81197b29f26902b17",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff"
+  }
+}

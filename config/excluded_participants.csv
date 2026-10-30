@@ -1,0 +1,9 @@
+canonical,entity,reason
+CVC,CVC,user-selected exclusion
+CVC CAPITAL,CVC,explicit CVC capital name
+CVC CAPITAL PARTNERS,CVC,explicit expanded name
+CVC CAPITAL PARTNERS SICAV-FIS,CVC,explicit expanded vehicle name
+KKR,KKR,user-selected exclusion
+KKR ASSOCIATES,KKR,explicit expanded name
+KOHLBERG KRAVIS ROBERTS,KKR,expanded KKR name after canonicalization
+KOHLBERG KRAVIS & ROBERTS,KKR,expanded KKR name

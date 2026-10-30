@@ -2,6 +2,8 @@
 
 Updated **30 October 2026**. This covers the local work on this project.
 
+**Dataset revision:** the canonical dataset now uses structured company metadata first, slash-title fallback, and whole-identity CVC/KKR exclusion. The sector extension exports source-code hierarchy and historical company–sector profiles. See [the preprocessing guide](docs/PREPROCESSING_AND_GRAPH.md) for scripts, outputs and rules. The model results and earlier work record below predate this revision; no model has been retrained on the new data or graph extension. Main pipeline reports have been regenerated separately.
+
 ## Where we are now
 
 The improved temporal graph model found **8 correct pairs among its top 100 predictions for 2025**. The feature-only neural model also found 8. Combining the models did not improve that result. All eight successes were repeated relationships, across six cases.

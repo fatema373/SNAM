@@ -4,9 +4,11 @@ CSCE 5265 Social Network Analysis and Mining project — Ahmad Abdelaal and Fate
 
 The project asks whether two previously observed participants will share a merger case next year. A link means shared case participation. It does not identify an acquisition direction.
 
+**Dataset updated 30 October 2026:** preprocessing now prefers structured `caseCompanies`, falls back to slash-separated titles, and excludes reviewed whole CVC/KKR identities. The new sector graph adds source-code hierarchy and historical company–sector profiles. [Scripts, data locations and rules](docs/PREPROCESSING_AND_GRAPH.md). Earlier model results and fitted weights below belong to the previous dataset; they have not been rerun or trained on the extension.
+
 [Current project update](PROJECT_UPDATE.md) · [Detailed earlier documentation](docs/updates/README_detailed_2026-10-30.md)
 
-## Current result
+## Earlier model result
 
 The improved temporal GNN finds 8/100 correct pairs for 2025, matching a feature-only neural control. All eight are repeats. None of the 33 tested ensembles beats 8/100. Overall accuracy is misleading because predicting no links gives about 99.9998%.
 
@@ -18,9 +20,9 @@ The [continuation model and future-model plan](PROJECT_UPDATE.md#graph-model-to-
 
 ## Data
 
-Put the unchanged input at `data/raw/case-data-M.json`. Raw data, processed data and `.venv` are Git-ignored.
+The unchanged source is committed at `data/raw/case-data-M.json`, together with canonical cleaned data and sector-graph exports under `data/processed/`. Local caches, archived datasets and `.venv` remain Git-ignored. See [the data inventory](data/README.md).
 
-The full cleaned export has 10,169 cases and 14,072 participant labels from 1990 through partial 2026. Through 2025 it has 9,979 cases and 13,833 labels. Names come from case titles and remain heuristic identities; some labels represent funds or assets.
+The updated cleaned export has 10,169 cases and 14,878 participant labels from 1990 through partial 2026. It uses structured company metadata for 6,202 retained cases and title fallback for 3,967. Names remain heuristic identities; some labels represent funds or assets. See the regenerated reports for the current network counts.
 
 Case initiation is the event date. Notification date is retained, and the two can fall in different years. Sector and regulation fields are available; dedicated legal-basis fields are empty. Historical public availability of the export fields is unverified.
 
@@ -45,14 +47,15 @@ uv run --extra temporal python main.py
 
 | File | Job |
 |---|---|
-| `src/prepare_data.py` | Read cases, participant titles and dates |
+| `src/prepare_data.py` | Read merger cases, structured/title participants and dates |
 | `src/names.py` | Split and normalize names |
 | `src/clean_data.py` | Apply case/name cleaning rules |
 | `src/build_network.py` | Build graphs, measures and historical snapshots |
+| `src/build_sector_graph.py` | Export typed graph, sector hierarchy and annual company–sector profiles |
 | `src/feasibility.py` | Count eligible future pairs and coverage |
-| `src/robustness.py` | Compare the main policy with legacy CVC/KKR deletion |
+| `src/robustness.py` | Compare resolved CVC/KKR exclusion with intact identities |
 
-The main cleaner protects `A/S` before splitting titles and keeps CVC/KKR names intact. Ancillary `.AP` cases and cases missing initiation dates are excluded. Asset labels are flagged, not removed. Broad suffix stripping, aliases and asset handling still need identity review. See [the investment-firm check](docs/reviews/cvc_kkr_entity_check.md).
+The main parser protects `A/S`, `NV/SA` and `SA/NV` before splitting participant strings. The cleaner excludes whole identities listed in `config/excluded_participants.csv`, retaining cases and compound names requiring review. Ancillary `.AP` cases and cases missing initiation dates are excluded. Asset labels are flagged, not removed. Broad suffix stripping, aliases and asset handling still need identity review. The earlier investment-firm check records background; the current user-selected exclusion policy is documented in [the preprocessing guide](docs/PREPROCESSING_AND_GRAPH.md).
 
 ## Graphs and models
 
