@@ -1,0 +1,1059 @@
+sector,level,source_descriptions,taxonomy_status
+A,section,,source_prefix_hierarchy_revision_unverified
+A.01,division,"Crop and animal production, hunting and related service activities",source_prefix_hierarchy_revision_unverified
+A.01.1,group,Growing of non-perennial crops,source_prefix_hierarchy_revision_unverified
+A.01.11,class,"Growing of cereals (except rice), leguminous crops and oil seeds",source_prefix_hierarchy_revision_unverified
+A.01.13,class,"Growing of vegetables and melons, roots and tubers",source_prefix_hierarchy_revision_unverified
+A.01.19,class,Growing of other non-perennial crops,source_prefix_hierarchy_revision_unverified
+A.01.2,group,Growing of perennial crops,source_prefix_hierarchy_revision_unverified
+A.01.21,class,Growing of grapes,source_prefix_hierarchy_revision_unverified
+A.01.22,class,Growing of tropical and subtropical fruits,source_prefix_hierarchy_revision_unverified
+A.01.23,class,Growing of citrus fruits,source_prefix_hierarchy_revision_unverified
+A.01.24,class,Growing of pome fruits and stone fruits,source_prefix_hierarchy_revision_unverified
+A.01.25,class,Growing of other tree and bush fruits and nuts,source_prefix_hierarchy_revision_unverified
+A.01.27,class,Growing of beverage crops,source_prefix_hierarchy_revision_unverified
+A.01.28,class,"Growing of spices, aromatic, drug and pharmaceutical crops",source_prefix_hierarchy_revision_unverified
+A.01.3,group,Plant propagation,source_prefix_hierarchy_revision_unverified
+A.01.30,class,Plant propagation,source_prefix_hierarchy_revision_unverified
+A.01.4,group,Animal production,source_prefix_hierarchy_revision_unverified
+A.01.41,class,Raising of dairy cattle,source_prefix_hierarchy_revision_unverified
+A.01.42,class,Raising of other cattle and buffaloes,source_prefix_hierarchy_revision_unverified
+A.01.46,class,Raising of swine/pigs,source_prefix_hierarchy_revision_unverified
+A.01.47,class,Raising of poultry,source_prefix_hierarchy_revision_unverified
+A.01.6,group,Support activities to agriculture and post-harvest crop activities,source_prefix_hierarchy_revision_unverified
+A.01.61,class,Support activities for crop production,source_prefix_hierarchy_revision_unverified
+A.01.62,class,Support activities for animal production,source_prefix_hierarchy_revision_unverified
+A.01.64,class,Seed processing for propagation,source_prefix_hierarchy_revision_unverified
+A.02,division,Forestry and logging,source_prefix_hierarchy_revision_unverified
+A.02.1,group,,source_prefix_hierarchy_revision_unverified
+A.02.10,class,Silviculture and other forestry activities,source_prefix_hierarchy_revision_unverified
+A.03,division,,source_prefix_hierarchy_revision_unverified
+A.03.1,group,,source_prefix_hierarchy_revision_unverified
+A.03.11,class,Marine fishing,source_prefix_hierarchy_revision_unverified
+A.03.2,group,Aquaculture,source_prefix_hierarchy_revision_unverified
+A.03.21,class,Marine aquaculture,source_prefix_hierarchy_revision_unverified
+B,section,,source_prefix_hierarchy_revision_unverified
+B.05,division,Mining of coal and lignite,source_prefix_hierarchy_revision_unverified
+B.05.1,group,Mining of hard coal,source_prefix_hierarchy_revision_unverified
+B.05.10,class,Mining of hard coal,source_prefix_hierarchy_revision_unverified
+B.05.2,group,Mining of lignite,source_prefix_hierarchy_revision_unverified
+B.05.20,class,Mining of lignite,source_prefix_hierarchy_revision_unverified
+B.06,division,Extraction of crude petroleum and natural gas,source_prefix_hierarchy_revision_unverified
+B.06.1,group,Extraction of crude petroleum,source_prefix_hierarchy_revision_unverified
+B.06.10,class,Extraction of crude petroleum,source_prefix_hierarchy_revision_unverified
+B.06.2,group,Extraction of natural gas,source_prefix_hierarchy_revision_unverified
+B.06.20,class,Extraction of natural gas,source_prefix_hierarchy_revision_unverified
+B.07,division,Mining of metal ores,source_prefix_hierarchy_revision_unverified
+B.07.1,group,Mining of iron ores,source_prefix_hierarchy_revision_unverified
+B.07.10,class,Mining of iron ores,source_prefix_hierarchy_revision_unverified
+B.07.2,group,Mining of non-ferrous metal ores,source_prefix_hierarchy_revision_unverified
+B.07.21,class,Mining of uranium and thorium ores,source_prefix_hierarchy_revision_unverified
+B.07.29,class,Mining of other non-ferrous metal ores,source_prefix_hierarchy_revision_unverified
+B.08,division,Other mining and quarrying,source_prefix_hierarchy_revision_unverified
+B.08.1,group,"Quarrying of stone, sand and clay",source_prefix_hierarchy_revision_unverified
+B.08.11,class,"Quarrying of ornamental and building stone, limestone, gypsum, chalk and slate",source_prefix_hierarchy_revision_unverified
+B.08.12,class,Operation of gravel and sand pits; mining of clays and kaolin,source_prefix_hierarchy_revision_unverified
+B.08.9,group,,source_prefix_hierarchy_revision_unverified
+B.08.91,class,Mining of chemical and fertiliser minerals,source_prefix_hierarchy_revision_unverified
+B.08.93,class,Extraction of salt,source_prefix_hierarchy_revision_unverified
+B.08.99,class,Other mining and quarrying n.e.c.,source_prefix_hierarchy_revision_unverified
+B.09,division,Mining support service activities,source_prefix_hierarchy_revision_unverified
+B.09.1,group,Support activities for petroleum and natural gas extraction,source_prefix_hierarchy_revision_unverified
+B.09.10,class,Support activities for petroleum and natural gas extraction,source_prefix_hierarchy_revision_unverified
+B.09.9,group,Support activities for other mining and quarrying,source_prefix_hierarchy_revision_unverified
+C,section,Manufacturing,source_prefix_hierarchy_revision_unverified
+C.10,division,Manufacture of food products,source_prefix_hierarchy_revision_unverified
+C.10.1,group,Processing and preserving of meat and production of meat products,source_prefix_hierarchy_revision_unverified
+C.10.11,class,"Processing and preserving of meat | Processing and preserving of meat, except of poultry meat",source_prefix_hierarchy_revision_unverified
+C.10.12,class,Processing and preserving of poultry meat,source_prefix_hierarchy_revision_unverified
+C.10.13,class,Production of meat and poultry meat products,source_prefix_hierarchy_revision_unverified
+C.10.2,group,"Processing and preserving of fish, crustaceans and molluscs",source_prefix_hierarchy_revision_unverified
+C.10.20,class,"Processing and preserving of fish, crustaceans and molluscs",source_prefix_hierarchy_revision_unverified
+C.10.3,group,Processing and preserving of fruit and vegetables,source_prefix_hierarchy_revision_unverified
+C.10.31,class,Processing and preserving of potatoes,source_prefix_hierarchy_revision_unverified
+C.10.32,class,Manufacture of fruit and vegetable juice,source_prefix_hierarchy_revision_unverified
+C.10.39,class,Other processing and preserving of fruit and vegetables,source_prefix_hierarchy_revision_unverified
+C.10.4,group,Manufacture of vegetable and animal oils and fats,source_prefix_hierarchy_revision_unverified
+C.10.41,class,Manufacture of oils and fats,source_prefix_hierarchy_revision_unverified
+C.10.42,class,Manufacture of margarine and similar edible fats,source_prefix_hierarchy_revision_unverified
+C.10.5,group,Manufacture of dairy products | Manufacture of dairy products and edible ice,source_prefix_hierarchy_revision_unverified
+C.10.51,class,Manufacture of dairy products | Operation of dairies and cheese making,source_prefix_hierarchy_revision_unverified
+C.10.52,class,Manufacture of ice cream,source_prefix_hierarchy_revision_unverified
+C.10.6,group,"Manufacture of grain mill products, starches and starch products",source_prefix_hierarchy_revision_unverified
+C.10.61,class,Manufacture of grain mill products,source_prefix_hierarchy_revision_unverified
+C.10.62,class,Manufacture of starches and starch products,source_prefix_hierarchy_revision_unverified
+C.10.7,group,Manufacture of bakery and farinaceous products,source_prefix_hierarchy_revision_unverified
+C.10.71,class,Manufacture of bread; manufacture of fresh pastry goods and cakes,source_prefix_hierarchy_revision_unverified
+C.10.72,class,Manufacture of rusks and biscuits; manufacture of preserved pastry goods and cakes,source_prefix_hierarchy_revision_unverified
+C.10.73,class,"Manufacture of macaroni, noodles, couscous and similar farinaceous products",source_prefix_hierarchy_revision_unverified
+C.10.8,group,Manufacture of other food products,source_prefix_hierarchy_revision_unverified
+C.10.81,class,Manufacture of sugar,source_prefix_hierarchy_revision_unverified
+C.10.82,class,"Manufacture of cocoa, chocolate and sugar confectionery",source_prefix_hierarchy_revision_unverified
+C.10.83,class,Processing of tea and coffee,source_prefix_hierarchy_revision_unverified
+C.10.84,class,Manufacture of condiments and seasonings,source_prefix_hierarchy_revision_unverified
+C.10.85,class,Manufacture of prepared meals and dishes,source_prefix_hierarchy_revision_unverified
+C.10.86,class,Manufacture of homogenised food preparations and dietetic food,source_prefix_hierarchy_revision_unverified
+C.10.89,class,Manufacture of other food products n.e.c.,source_prefix_hierarchy_revision_unverified
+C.10.9,group,Manufacture of prepared animal feeds,source_prefix_hierarchy_revision_unverified
+C.10.91,class,Manufacture of prepared feeds for farm animals,source_prefix_hierarchy_revision_unverified
+C.10.92,class,Manufacture of prepared pet foods,source_prefix_hierarchy_revision_unverified
+C.11,division,Manufacture of beverages,source_prefix_hierarchy_revision_unverified
+C.11.0,group,Manufacture of beverages,source_prefix_hierarchy_revision_unverified
+C.11.01,class,"Distilling, rectifying and blending of spirits",source_prefix_hierarchy_revision_unverified
+C.11.02,class,Manufacture of wine from grape,source_prefix_hierarchy_revision_unverified
+C.11.03,class,Manufacture of cider and other fruit wines,source_prefix_hierarchy_revision_unverified
+C.11.05,class,Manufacture of beer,source_prefix_hierarchy_revision_unverified
+C.11.06,class,Manufacture of malt,source_prefix_hierarchy_revision_unverified
+C.11.07,class,Manufacture of soft drinks; production of mineral waters and other bottled waters,source_prefix_hierarchy_revision_unverified
+C.12,division,Manufacture of tobacco products,source_prefix_hierarchy_revision_unverified
+C.12.0,group,,source_prefix_hierarchy_revision_unverified
+C.12.00,class,Manufacture of tobacco products,source_prefix_hierarchy_revision_unverified
+C.13,division,Manufacture of textiles,source_prefix_hierarchy_revision_unverified
+C.13.1,group,Preparation and spinning of textile fibres,source_prefix_hierarchy_revision_unverified
+C.13.10,class,Preparation and spinning of textile fibres,source_prefix_hierarchy_revision_unverified
+C.13.2,group,Weaving of textiles,source_prefix_hierarchy_revision_unverified
+C.13.9,group,Manufacture of other textiles,source_prefix_hierarchy_revision_unverified
+C.13.93,class,Manufacture of carpets and rugs,source_prefix_hierarchy_revision_unverified
+C.13.94,class,"Manufacture of cordage, rope, twine and netting",source_prefix_hierarchy_revision_unverified
+C.13.95,class,"Manufacture of non-wovens and articles made from non-wovens, except apparel | Manufacture of non-wovens and non-woven articles",source_prefix_hierarchy_revision_unverified
+C.13.96,class,Manufacture of other technical and industrial textiles,source_prefix_hierarchy_revision_unverified
+C.13.99,class,Manufacture of other textiles n.e.c.,source_prefix_hierarchy_revision_unverified
+C.14,division,Manufacture of wearing apparel,source_prefix_hierarchy_revision_unverified
+C.14.1,group,"Manufacture of wearing apparel, except fur apparel",source_prefix_hierarchy_revision_unverified
+C.14.12,class,Manufacture of workwear,source_prefix_hierarchy_revision_unverified
+C.14.13,class,Manufacture of other outerwear,source_prefix_hierarchy_revision_unverified
+C.14.14,class,Manufacture of underwear,source_prefix_hierarchy_revision_unverified
+C.14.19,class,Manufacture of other wearing apparel and accessories,source_prefix_hierarchy_revision_unverified
+C.14.2,group,,source_prefix_hierarchy_revision_unverified
+C.14.21,class,Manufacture of outerwear,source_prefix_hierarchy_revision_unverified
+C.14.22,class,Manufacture of underwear,source_prefix_hierarchy_revision_unverified
+C.14.23,class,Manufacture of workwear,source_prefix_hierarchy_revision_unverified
+C.14.24,class,Manufacture of leather clothes and fur apparel,source_prefix_hierarchy_revision_unverified
+C.14.29,class,Manufacture of other wearing apparel and accessories n.e.c.,source_prefix_hierarchy_revision_unverified
+C.14.3,group,,source_prefix_hierarchy_revision_unverified
+C.14.39,class,Manufacture of other knitted and crocheted apparel,source_prefix_hierarchy_revision_unverified
+C.15,division,Manufacture of leather and related products | Manufacture of leather and related products of other materials,source_prefix_hierarchy_revision_unverified
+C.15.1,group,"Tanning and dressing of leather; manufacture of luggage, handbags, saddlery and harness; dressing and dyeing of fur",source_prefix_hierarchy_revision_unverified
+C.15.11,class,Tanning and dressing of leather; dressing and dyeing of fur,source_prefix_hierarchy_revision_unverified
+C.15.12,class,"Manufacture of luggage, handbags and the like, saddlery and harness",source_prefix_hierarchy_revision_unverified
+C.15.2,group,Manufacture of footwear,source_prefix_hierarchy_revision_unverified
+C.15.20,class,Manufacture of footwear,source_prefix_hierarchy_revision_unverified
+C.16,division,"Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",source_prefix_hierarchy_revision_unverified
+C.16.1,group,Sawmilling and planing of wood,source_prefix_hierarchy_revision_unverified
+C.16.10,class,Sawmilling and planing of wood,source_prefix_hierarchy_revision_unverified
+C.16.2,group,"Manufacture of products of wood, cork, straw and plaiting materials",source_prefix_hierarchy_revision_unverified
+C.16.21,class,Manufacture of veneer sheets and wood-based panels,source_prefix_hierarchy_revision_unverified
+C.16.23,class,Manufacture of other builders' carpentry and joinery,source_prefix_hierarchy_revision_unverified
+C.16.28,class,"Manufacture of other products of wood and articles of cork, straw and plaiting materials",source_prefix_hierarchy_revision_unverified
+C.16.29,class,"Manufacture of other products of wood; manufacture of articles of cork, straw and plaiting materials",source_prefix_hierarchy_revision_unverified
+C.17,division,Manufacture of paper and paper products,source_prefix_hierarchy_revision_unverified
+C.17.1,group,"Manufacture of pulp, paper and paperboard",source_prefix_hierarchy_revision_unverified
+C.17.11,class,Manufacture of pulp,source_prefix_hierarchy_revision_unverified
+C.17.12,class,Manufacture of paper and paperboard,source_prefix_hierarchy_revision_unverified
+C.17.2,group,Manufacture of articles of paper and paperboard,source_prefix_hierarchy_revision_unverified
+C.17.21,class,"Manufacture of corrugated paper and paperboard and of containers of paper and paperboard | Manufacture of corrugated paper, paperboard and containers of paper and paperboard",source_prefix_hierarchy_revision_unverified
+C.17.22,class,Manufacture of household and sanitary goods and of toilet requisites,source_prefix_hierarchy_revision_unverified
+C.17.23,class,Manufacture of paper stationery,source_prefix_hierarchy_revision_unverified
+C.17.24,class,Manufacture of wallpaper,source_prefix_hierarchy_revision_unverified
+C.17.25,class,Manufacture of other articles of paper and paperboard,source_prefix_hierarchy_revision_unverified
+C.17.29,class,Manufacture of other articles of paper and paperboard,source_prefix_hierarchy_revision_unverified
+C.18,division,Printing and reproduction of recorded media,source_prefix_hierarchy_revision_unverified
+C.18.1,group,Printing and service activities related to printing,source_prefix_hierarchy_revision_unverified
+C.18.11,class,Printing of newspapers,source_prefix_hierarchy_revision_unverified
+C.18.12,class,Other printing,source_prefix_hierarchy_revision_unverified
+C.18.13,class,Pre-press and pre-media services,source_prefix_hierarchy_revision_unverified
+C.18.14,class,Binding and related services,source_prefix_hierarchy_revision_unverified
+C.18.2,group,Reproduction of recorded media,source_prefix_hierarchy_revision_unverified
+C.19,division,Manufacture of coke and refined petroleum products,source_prefix_hierarchy_revision_unverified
+C.19.1,group,Manufacture of coke oven products,source_prefix_hierarchy_revision_unverified
+C.19.10,class,Manufacture of coke oven products,source_prefix_hierarchy_revision_unverified
+C.19.2,group,Manufacture of refined petroleum products | Manufacture of refined petroleum products and fossil fuel products,source_prefix_hierarchy_revision_unverified
+C.19.20,class,Manufacture of refined petroleum products | Manufacture of refined petroleum products and fossil fuel products,source_prefix_hierarchy_revision_unverified
+C.20,division,Manufacture of chemicals and chemical products,source_prefix_hierarchy_revision_unverified
+C.20.1,group,"Manufacture of basic chemicals, fertilisers and nitrogen compounds, plastics and synthetic rubber in primary forms",source_prefix_hierarchy_revision_unverified
+C.20.11,class,Manufacture of industrial gases,source_prefix_hierarchy_revision_unverified
+C.20.12,class,Manufacture of dyes and pigments,source_prefix_hierarchy_revision_unverified
+C.20.13,class,Manufacture of other inorganic basic chemicals,source_prefix_hierarchy_revision_unverified
+C.20.14,class,Manufacture of other organic basic chemicals,source_prefix_hierarchy_revision_unverified
+C.20.15,class,Manufacture of fertilisers and nitrogen compounds,source_prefix_hierarchy_revision_unverified
+C.20.16,class,Manufacture of plastics in primary forms,source_prefix_hierarchy_revision_unverified
+C.20.17,class,Manufacture of synthetic rubber in primary forms,source_prefix_hierarchy_revision_unverified
+C.20.2,group,"Manufacture of pesticides and other agrochemical products | Manufacture of pesticides, disinfectants and other agrochemical products",source_prefix_hierarchy_revision_unverified
+C.20.20,class,Manufacture of pesticides and other agrochemical products,source_prefix_hierarchy_revision_unverified
+C.20.3,group,"Manufacture of paints, varnishes and similar coatings, printing ink and mastics",source_prefix_hierarchy_revision_unverified
+C.20.30,class,"Manufacture of paints, varnishes and similar coatings, printing ink and mastics",source_prefix_hierarchy_revision_unverified
+C.20.4,group,"Manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet preparations | Manufacture of washing, cleaning and polishing preparations",source_prefix_hierarchy_revision_unverified
+C.20.41,class,"Manufacture of soap and detergents, cleaning and polishing preparations",source_prefix_hierarchy_revision_unverified
+C.20.42,class,Manufacture of perfumes and toilet preparations,source_prefix_hierarchy_revision_unverified
+C.20.5,group,Manufacture of other chemical products,source_prefix_hierarchy_revision_unverified
+C.20.51,class,Manufacture of explosives,source_prefix_hierarchy_revision_unverified
+C.20.52,class,Manufacture of glues,source_prefix_hierarchy_revision_unverified
+C.20.53,class,Manufacture of essential oils,source_prefix_hierarchy_revision_unverified
+C.20.59,class,Manufacture of other chemical products n.e.c.,source_prefix_hierarchy_revision_unverified
+C.20.6,group,Manufacture of man-made fibres,source_prefix_hierarchy_revision_unverified
+C.20.60,class,Manufacture of man-made fibres,source_prefix_hierarchy_revision_unverified
+C.21,division,Manufacture of basic pharmaceutical products and pharmaceutical preparations,source_prefix_hierarchy_revision_unverified
+C.21.1,group,Manufacture of basic pharmaceutical products,source_prefix_hierarchy_revision_unverified
+C.21.10,class,Manufacture of basic pharmaceutical products,source_prefix_hierarchy_revision_unverified
+C.21.2,group,Manufacture of pharmaceutical preparations,source_prefix_hierarchy_revision_unverified
+C.21.20,class,Manufacture of pharmaceutical preparations,source_prefix_hierarchy_revision_unverified
+C.22,division,Manufacture of rubber and plastic products,source_prefix_hierarchy_revision_unverified
+C.22.1,group,Manufacture of rubber products,source_prefix_hierarchy_revision_unverified
+C.22.11,class,"Manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres | Manufacture, retreading and rebuilding of rubber tyres and manufacture of tubes",source_prefix_hierarchy_revision_unverified
+C.22.19,class,Manufacture of other rubber products,source_prefix_hierarchy_revision_unverified
+C.22.2,group,Manufacture of plastic products,source_prefix_hierarchy_revision_unverified
+C.22.21,class,"Manufacture of plastic plates, sheets, tubes and profiles",source_prefix_hierarchy_revision_unverified
+C.22.22,class,Manufacture of plastic packing goods,source_prefix_hierarchy_revision_unverified
+C.22.23,class,Manufacture of builders’ ware of plastic | Manufacture of doors and windows of plastic,source_prefix_hierarchy_revision_unverified
+C.22.29,class,Manufacture of other plastic products,source_prefix_hierarchy_revision_unverified
+C.23,division,Manufacture of other non-metallic mineral products,source_prefix_hierarchy_revision_unverified
+C.23.1,group,Manufacture of glass and glass products,source_prefix_hierarchy_revision_unverified
+C.23.11,class,Manufacture of flat glass,source_prefix_hierarchy_revision_unverified
+C.23.12,class,Shaping and processing of flat glass,source_prefix_hierarchy_revision_unverified
+C.23.13,class,Manufacture of hollow glass,source_prefix_hierarchy_revision_unverified
+C.23.14,class,Manufacture of glass fibres,source_prefix_hierarchy_revision_unverified
+C.23.15,class,"Manufacture and processing of other glass, including technical glassware",source_prefix_hierarchy_revision_unverified
+C.23.19,class,"Manufacture and processing of other glass, including technical glassware",source_prefix_hierarchy_revision_unverified
+C.23.2,group,Manufacture of refractory products,source_prefix_hierarchy_revision_unverified
+C.23.20,class,Manufacture of refractory products,source_prefix_hierarchy_revision_unverified
+C.23.3,group,Manufacture of clay building materials,source_prefix_hierarchy_revision_unverified
+C.23.32,class,"Manufacture of bricks, tiles and construction products, in baked clay",source_prefix_hierarchy_revision_unverified
+C.23.4,group,Manufacture of other porcelain and ceramic products,source_prefix_hierarchy_revision_unverified
+C.23.41,class,Manufacture of ceramic household and ornamental articles,source_prefix_hierarchy_revision_unverified
+C.23.42,class,Manufacture of ceramic sanitary fixtures,source_prefix_hierarchy_revision_unverified
+C.23.43,class,Manufacture of ceramic insulators and insulating fittings,source_prefix_hierarchy_revision_unverified
+C.23.44,class,Manufacture of other technical ceramic products,source_prefix_hierarchy_revision_unverified
+C.23.49,class,Manufacture of other ceramic products,source_prefix_hierarchy_revision_unverified
+C.23.5,group,"Manufacture of cement, lime and plaster",source_prefix_hierarchy_revision_unverified
+C.23.51,class,Manufacture of cement,source_prefix_hierarchy_revision_unverified
+C.23.52,class,Manufacture of lime and plaster,source_prefix_hierarchy_revision_unverified
+C.23.6,group,"Manufacture of articles of concrete, cement and plaster",source_prefix_hierarchy_revision_unverified
+C.23.61,class,Manufacture of concrete products for construction purposes,source_prefix_hierarchy_revision_unverified
+C.23.62,class,Manufacture of plaster products for construction purposes,source_prefix_hierarchy_revision_unverified
+C.23.63,class,Manufacture of ready-mixed concrete,source_prefix_hierarchy_revision_unverified
+C.23.64,class,Manufacture of mortars,source_prefix_hierarchy_revision_unverified
+C.23.66,class,"Manufacture of other articles of concrete, cement and plaster",source_prefix_hierarchy_revision_unverified
+C.23.69,class,"Manufacture of other articles of concrete, plaster and cement",source_prefix_hierarchy_revision_unverified
+C.23.7,group,"Cutting, shaping and finishing of stone",source_prefix_hierarchy_revision_unverified
+C.23.70,class,"Cutting, shaping and finishing of stone",source_prefix_hierarchy_revision_unverified
+C.23.9,group,Manufacture of abrasive products and non-metallic mineral products n.e.c.,source_prefix_hierarchy_revision_unverified
+C.23.91,class,Production of abrasive products,source_prefix_hierarchy_revision_unverified
+C.23.99,class,Manufacture of other non-metallic mineral products n.e.c.,source_prefix_hierarchy_revision_unverified
+C.24,division,Manufacture of basic metals,source_prefix_hierarchy_revision_unverified
+C.24.1,group,Manufacture of basic iron and steel and of ferro-alloys,source_prefix_hierarchy_revision_unverified
+C.24.10,class,Manufacture of basic iron and steel and of ferro-alloys,source_prefix_hierarchy_revision_unverified
+C.24.2,group,"Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",source_prefix_hierarchy_revision_unverified
+C.24.20,class,"Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",source_prefix_hierarchy_revision_unverified
+C.24.3,group,Manufacture of other products of first processing of steel,source_prefix_hierarchy_revision_unverified
+C.24.31,class,Cold drawing of bars,source_prefix_hierarchy_revision_unverified
+C.24.32,class,Cold rolling of narrow strip,source_prefix_hierarchy_revision_unverified
+C.24.34,class,Cold drawing of wire,source_prefix_hierarchy_revision_unverified
+C.24.4,group,Manufacture of basic precious and other non-ferrous metals,source_prefix_hierarchy_revision_unverified
+C.24.41,class,Precious metals production,source_prefix_hierarchy_revision_unverified
+C.24.42,class,Aluminium production,source_prefix_hierarchy_revision_unverified
+C.24.43,class,"Lead, zinc and tin production",source_prefix_hierarchy_revision_unverified
+C.24.44,class,Copper production,source_prefix_hierarchy_revision_unverified
+C.24.45,class,Other non-ferrous metal production,source_prefix_hierarchy_revision_unverified
+C.24.46,class,Processing of nuclear fuel,source_prefix_hierarchy_revision_unverified
+C.24.5,group,Casting of metals,source_prefix_hierarchy_revision_unverified
+C.24.51,class,Casting of iron,source_prefix_hierarchy_revision_unverified
+C.24.52,class,Casting of steel,source_prefix_hierarchy_revision_unverified
+C.24.53,class,Casting of light metals,source_prefix_hierarchy_revision_unverified
+C.24.54,class,Casting of other non-ferrous metals,source_prefix_hierarchy_revision_unverified
+C.25,division,"Manufacture of fabricated metal products, except machinery and equipment",source_prefix_hierarchy_revision_unverified
+C.25.1,group,Manufacture of structural metal products,source_prefix_hierarchy_revision_unverified
+C.25.11,class,Manufacture of metal structures and parts of structures,source_prefix_hierarchy_revision_unverified
+C.25.12,class,Manufacture of doors and windows of metal,source_prefix_hierarchy_revision_unverified
+C.25.2,group,"Manufacture of tanks, reservoirs and containers of metal",source_prefix_hierarchy_revision_unverified
+C.25.21,class,"Manufacture of central heating radiators and boilers | Manufacture of central heating radiators, steam generators and boilers",source_prefix_hierarchy_revision_unverified
+C.25.29,class,"Manufacture of other tanks, reservoirs and containers of metal",source_prefix_hierarchy_revision_unverified
+C.25.3,group,"Manufacture of steam generators, except central heating hot water boilers | Manufacture of weapons and ammunition",source_prefix_hierarchy_revision_unverified
+C.25.30,class,"Manufacture of steam generators, except central heating hot water boilers | Manufacture of weapons and ammunition",source_prefix_hierarchy_revision_unverified
+C.25.4,group,Manufacture of weapons and ammunition,source_prefix_hierarchy_revision_unverified
+C.25.40,class,Manufacture of weapons and ammunition,source_prefix_hierarchy_revision_unverified
+C.25.5,group,"Forging, pressing, stamping and roll-forming of metal; powder metallurgy | Treatment and coating of metals; machining",source_prefix_hierarchy_revision_unverified
+C.25.50,class,"Forging, pressing, stamping and roll-forming of metal; powder metallurgy",source_prefix_hierarchy_revision_unverified
+C.25.6,group,"Manufacture of cutlery, tools and general hardware | Treatment and coating of metals; machining",source_prefix_hierarchy_revision_unverified
+C.25.61,class,Treatment and coating of metals,source_prefix_hierarchy_revision_unverified
+C.25.62,class,Machining,source_prefix_hierarchy_revision_unverified
+C.25.7,group,"Manufacture of cutlery, tools and general hardware",source_prefix_hierarchy_revision_unverified
+C.25.72,class,Manufacture of locks and hinges,source_prefix_hierarchy_revision_unverified
+C.25.73,class,Manufacture of tools,source_prefix_hierarchy_revision_unverified
+C.25.9,group,Manufacture of other fabricated metal products,source_prefix_hierarchy_revision_unverified
+C.25.91,class,Manufacture of steel drums and similar containers,source_prefix_hierarchy_revision_unverified
+C.25.92,class,Manufacture of light metal packaging,source_prefix_hierarchy_revision_unverified
+C.25.93,class,"Manufacture of wire products, chain and springs",source_prefix_hierarchy_revision_unverified
+C.25.94,class,Manufacture of fasteners and screw machine products,source_prefix_hierarchy_revision_unverified
+C.25.99,class,Manufacture of other fabricated metal products n.e.c.,source_prefix_hierarchy_revision_unverified
+C.26,division,"Manufacture of computer, electronic and optical products",source_prefix_hierarchy_revision_unverified
+C.26.1,group,Manufacture of electronic components and boards,source_prefix_hierarchy_revision_unverified
+C.26.11,class,Manufacture of electronic components,source_prefix_hierarchy_revision_unverified
+C.26.2,group,Manufacture of computers and peripheral equipment,source_prefix_hierarchy_revision_unverified
+C.26.20,class,Manufacture of computers and peripheral equipment,source_prefix_hierarchy_revision_unverified
+C.26.3,group,Manufacture of communication equipment,source_prefix_hierarchy_revision_unverified
+C.26.30,class,Manufacture of communication equipment,source_prefix_hierarchy_revision_unverified
+C.26.4,group,Manufacture of consumer electronics,source_prefix_hierarchy_revision_unverified
+C.26.40,class,Manufacture of consumer electronics,source_prefix_hierarchy_revision_unverified
+C.26.5,group,"Manufacture of measuring testing instruments, clocks and watches",source_prefix_hierarchy_revision_unverified
+C.26.51,class,"Manufacture of instruments and appliances for measuring, testing and navigation",source_prefix_hierarchy_revision_unverified
+C.26.52,class,Manufacture of watches and clocks,source_prefix_hierarchy_revision_unverified
+C.26.6,group,"Manufacture of irradiation, electromedical and electrotherapeutic equipment",source_prefix_hierarchy_revision_unverified
+C.26.60,class,"Manufacture of irradiation, electromedical and electrotherapeutic equipment",source_prefix_hierarchy_revision_unverified
+C.26.7,group,Manufacture of optical instruments and photographic equipment,source_prefix_hierarchy_revision_unverified
+C.26.70,class,"Manufacture of optical instruments and photographic equipment | Manufacture of optical instruments, magnetic and optical media and photographic equipment",source_prefix_hierarchy_revision_unverified
+C.26.8,group,,source_prefix_hierarchy_revision_unverified
+C.26.80,class,Manufacture of magnetic and optical media,source_prefix_hierarchy_revision_unverified
+C.27,division,Manufacture of electrical equipment,source_prefix_hierarchy_revision_unverified
+C.27.1,group,"Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus",source_prefix_hierarchy_revision_unverified
+C.27.11,class,"Manufacture of electric motors, generators and transformers",source_prefix_hierarchy_revision_unverified
+C.27.12,class,Manufacture of electricity distribution and control apparatus,source_prefix_hierarchy_revision_unverified
+C.27.2,group,Manufacture of batteries and accumulators,source_prefix_hierarchy_revision_unverified
+C.27.20,class,Manufacture of batteries and accumulators,source_prefix_hierarchy_revision_unverified
+C.27.3,group,Manufacture of wiring and wiring devices,source_prefix_hierarchy_revision_unverified
+C.27.31,class,Manufacture of fibre optic cables,source_prefix_hierarchy_revision_unverified
+C.27.32,class,Manufacture of other electronic and electric wires and cables,source_prefix_hierarchy_revision_unverified
+C.27.4,group,Manufacture of electric lighting equipment | Manufacture of lighting equipment,source_prefix_hierarchy_revision_unverified
+C.27.40,class,Manufacture of electric lighting equipment,source_prefix_hierarchy_revision_unverified
+C.27.5,group,Manufacture of domestic appliances,source_prefix_hierarchy_revision_unverified
+C.27.51,class,Manufacture of electric domestic appliances,source_prefix_hierarchy_revision_unverified
+C.27.52,class,Manufacture of non-electric domestic appliances,source_prefix_hierarchy_revision_unverified
+C.27.9,group,Manufacture of other electrical equipment,source_prefix_hierarchy_revision_unverified
+C.27.90,class,Manufacture of other electrical equipment,source_prefix_hierarchy_revision_unverified
+C.28,division,Manufacture of machinery and equipment n.e.c.,source_prefix_hierarchy_revision_unverified
+C.28.1,group,Manufacture of general-purpose machinery,source_prefix_hierarchy_revision_unverified
+C.28.11,class,"Manufacture of engines and turbines, except aircraft, vehicle and cycle engines",source_prefix_hierarchy_revision_unverified
+C.28.12,class,Manufacture of fluid power equipment,source_prefix_hierarchy_revision_unverified
+C.28.13,class,Manufacture of other pumps and compressors,source_prefix_hierarchy_revision_unverified
+C.28.14,class,Manufacture of other taps and valves,source_prefix_hierarchy_revision_unverified
+C.28.15,class,"Manufacture of bearings, gears, gearing and driving elements",source_prefix_hierarchy_revision_unverified
+C.28.2,group,Manufacture of other general-purpose machinery,source_prefix_hierarchy_revision_unverified
+C.28.21,class,"Manufacture of ovens, furnaces and furnace burners | Manufacture of ovens, furnaces and permanent household heating equipment",source_prefix_hierarchy_revision_unverified
+C.28.22,class,Manufacture of lifting and handling equipment,source_prefix_hierarchy_revision_unverified
+C.28.23,class,Manufacture of office machinery and equipment (except computers and peripheral equipment),source_prefix_hierarchy_revision_unverified
+C.28.24,class,Manufacture of power-driven hand tools,source_prefix_hierarchy_revision_unverified
+C.28.25,class,Manufacture of non-domestic air conditioning equipment | Manufacture of non-domestic cooling and ventilation equipment,source_prefix_hierarchy_revision_unverified
+C.28.29,class,Manufacture of other general-purpose machinery n.e.c.,source_prefix_hierarchy_revision_unverified
+C.28.3,group,Manufacture of agricultural and forestry machinery,source_prefix_hierarchy_revision_unverified
+C.28.30,class,Manufacture of agricultural and forestry machinery,source_prefix_hierarchy_revision_unverified
+C.28.4,group,Manufacture of metal forming machinery and machine tools,source_prefix_hierarchy_revision_unverified
+C.28.41,class,Manufacture of metal forming machinery | Manufacture of metal forming machinery and machine tools for metal work,source_prefix_hierarchy_revision_unverified
+C.28.42,class,Manufacture of other machine tools,source_prefix_hierarchy_revision_unverified
+C.28.49,class,Manufacture of other machine tools,source_prefix_hierarchy_revision_unverified
+C.28.9,group,Manufacture of other special-purpose machinery,source_prefix_hierarchy_revision_unverified
+C.28.91,class,Manufacture of machinery for metallurgy,source_prefix_hierarchy_revision_unverified
+C.28.92,class,"Manufacture of machinery for mining, quarrying and construction",source_prefix_hierarchy_revision_unverified
+C.28.93,class,"Manufacture of machinery for food, beverage and tobacco processing",source_prefix_hierarchy_revision_unverified
+C.28.94,class,"Manufacture of machinery for textile, apparel and leather production",source_prefix_hierarchy_revision_unverified
+C.28.95,class,Manufacture of machinery for paper and paperboard production,source_prefix_hierarchy_revision_unverified
+C.28.96,class,Manufacture of plastics and rubber machinery,source_prefix_hierarchy_revision_unverified
+C.28.99,class,Manufacture of other special-purpose machinery n.e.c.,source_prefix_hierarchy_revision_unverified
+C.29,division,"Manufacture of motor vehicles, trailers and semi-trailers",source_prefix_hierarchy_revision_unverified
+C.29.1,group,Manufacture of motor vehicles,source_prefix_hierarchy_revision_unverified
+C.29.10,class,Manufacture of motor vehicles,source_prefix_hierarchy_revision_unverified
+C.29.2,group,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers | Manufacture of bodies and coachwork for motor vehicles; manufacture of trailers and semi-trailers,source_prefix_hierarchy_revision_unverified
+C.29.20,class,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers | Manufacture of bodies and coachwork for motor vehicles; manufacture of trailers and semi-trailers,source_prefix_hierarchy_revision_unverified
+C.29.3,group,Manufacture of motor vehicle parts and accessories | Manufacture of parts and accessories for motor vehicles,source_prefix_hierarchy_revision_unverified
+C.29.31,class,Manufacture of electrical and electronic equipment for motor vehicles,source_prefix_hierarchy_revision_unverified
+C.29.32,class,Manufacture of other parts and accessories for motor vehicles,source_prefix_hierarchy_revision_unverified
+C.30,division,Manufacture of other transport equipment,source_prefix_hierarchy_revision_unverified
+C.30.1,group,Building of ships and boats,source_prefix_hierarchy_revision_unverified
+C.30.11,class,Building of civilian ships and floating structures | Building of ships and floating structures,source_prefix_hierarchy_revision_unverified
+C.30.12,class,Building of pleasure and sporting boats,source_prefix_hierarchy_revision_unverified
+C.30.13,class,Building of military ships and vessels,source_prefix_hierarchy_revision_unverified
+C.30.2,group,Manufacture of railway locomotives and rolling stock,source_prefix_hierarchy_revision_unverified
+C.30.20,class,Manufacture of railway locomotives and rolling stock,source_prefix_hierarchy_revision_unverified
+C.30.3,group,Manufacture of air and spacecraft and related machinery,source_prefix_hierarchy_revision_unverified
+C.30.30,class,Manufacture of air and spacecraft and related machinery,source_prefix_hierarchy_revision_unverified
+C.30.4,group,,source_prefix_hierarchy_revision_unverified
+C.30.40,class,Manufacture of military fighting vehicles,source_prefix_hierarchy_revision_unverified
+C.30.9,group,Manufacture of transport equipment n.e.c.,source_prefix_hierarchy_revision_unverified
+C.30.91,class,Manufacture of motorcycles,source_prefix_hierarchy_revision_unverified
+C.30.92,class,Manufacture of bicycles and invalid carriages,source_prefix_hierarchy_revision_unverified
+C.30.99,class,Manufacture of other transport equipment n.e.c.,source_prefix_hierarchy_revision_unverified
+C.31,division,Manufacture of furniture,source_prefix_hierarchy_revision_unverified
+C.31.0,group,Manufacture of furniture,source_prefix_hierarchy_revision_unverified
+C.31.01,class,Manufacture of office and shop furniture,source_prefix_hierarchy_revision_unverified
+C.31.02,class,Manufacture of kitchen furniture,source_prefix_hierarchy_revision_unverified
+C.31.03,class,Manufacture of mattresses,source_prefix_hierarchy_revision_unverified
+C.31.09,class,Manufacture of other furniture,source_prefix_hierarchy_revision_unverified
+C.32,division,Other manufacturing,source_prefix_hierarchy_revision_unverified
+C.32.1,group,"Manufacture of jewellery, bijouterie and related articles",source_prefix_hierarchy_revision_unverified
+C.32.12,class,Manufacture of jewellery and related articles,source_prefix_hierarchy_revision_unverified
+C.32.2,group,Manufacture of musical instruments,source_prefix_hierarchy_revision_unverified
+C.32.3,group,Manufacture of sports goods,source_prefix_hierarchy_revision_unverified
+C.32.30,class,Manufacture of sports goods,source_prefix_hierarchy_revision_unverified
+C.32.4,group,Manufacture of games and toys,source_prefix_hierarchy_revision_unverified
+C.32.40,class,Manufacture of games and toys,source_prefix_hierarchy_revision_unverified
+C.32.5,group,Manufacture of medical and dental instruments and supplies,source_prefix_hierarchy_revision_unverified
+C.32.50,class,Manufacture of medical and dental instruments and supplies,source_prefix_hierarchy_revision_unverified
+C.32.9,group,Manufacturing n.e.c.,source_prefix_hierarchy_revision_unverified
+C.32.91,class,Manufacture of brooms and brushes,source_prefix_hierarchy_revision_unverified
+C.32.99,class,Other manufacturing n.e.c.,source_prefix_hierarchy_revision_unverified
+C.33,division,"Repair and installation of machinery and equipment | Repair, maintenance and installation of machinery and equipment",source_prefix_hierarchy_revision_unverified
+C.33.1,group,"Repair of fabricated metal products, machinery and equipment",source_prefix_hierarchy_revision_unverified
+C.33.11,class,Repair and maintenance of fabricated metal products,source_prefix_hierarchy_revision_unverified
+C.33.12,class,Repair and maintenance of machinery | Repair of machinery,source_prefix_hierarchy_revision_unverified
+C.33.13,class,Repair of electronic and optical equipment,source_prefix_hierarchy_revision_unverified
+C.33.14,class,Repair and maintenance of electrical equipment | Repair of electrical equipment,source_prefix_hierarchy_revision_unverified
+C.33.15,class,Repair and maintenance of civilian ships and boats | Repair and maintenance of ships and boats,source_prefix_hierarchy_revision_unverified
+C.33.16,class,Repair and maintenance of aircraft and spacecraft | Repair and maintenance of civilian air and spacecraft,source_prefix_hierarchy_revision_unverified
+C.33.17,class,Repair and maintenance of other civilian transport equipment | Repair and maintenance of other transport equipment,source_prefix_hierarchy_revision_unverified
+C.33.18,class,"Repair and maintenance of military fighting vehicles, ships, boats, air and spacecraft",source_prefix_hierarchy_revision_unverified
+C.33.19,class,Repair and maintenance of other equipment | Repair of other equipment,source_prefix_hierarchy_revision_unverified
+C.33.2,group,Installation of industrial machinery and equipment,source_prefix_hierarchy_revision_unverified
+C.33.20,class,Installation of industrial machinery and equipment,source_prefix_hierarchy_revision_unverified
+D,section,,source_prefix_hierarchy_revision_unverified
+D.35,division,"Electricity, gas, steam and air conditioning supply",source_prefix_hierarchy_revision_unverified
+D.35.1,group,"Electric power generation, transmission and distribution",source_prefix_hierarchy_revision_unverified
+D.35.11,class,Production of electricity | Production of electricity from non-renewable sources,source_prefix_hierarchy_revision_unverified
+D.35.12,class,Production of electricity from renewable sources | Transmission of electricity,source_prefix_hierarchy_revision_unverified
+D.35.13,class,Distribution of electricity | Transmission of electricity,source_prefix_hierarchy_revision_unverified
+D.35.14,class,Distribution of electricity | Trade of electricity,source_prefix_hierarchy_revision_unverified
+D.35.15,class,Trade of electricity,source_prefix_hierarchy_revision_unverified
+D.35.16,class,Storage of electricity,source_prefix_hierarchy_revision_unverified
+D.35.2,group,"Manufacture of gas, and distribution of gaseous fuels through mains | Manufacture of gas; distribution of gaseous fuels through mains",source_prefix_hierarchy_revision_unverified
+D.35.21,class,Manufacture of gas,source_prefix_hierarchy_revision_unverified
+D.35.22,class,Distribution of gaseous fuels through mains,source_prefix_hierarchy_revision_unverified
+D.35.23,class,Trade of gas through mains,source_prefix_hierarchy_revision_unverified
+D.35.3,group,Steam and air conditioning supply,source_prefix_hierarchy_revision_unverified
+D.35.30,class,Steam and air conditioning supply,source_prefix_hierarchy_revision_unverified
+D.35.4,group,,source_prefix_hierarchy_revision_unverified
+D.35.40,class,Activities of brokers and agents for electric power and natural gas,source_prefix_hierarchy_revision_unverified
+E,section,Water supply; sewerage; waste managment and remediation activities,source_prefix_hierarchy_revision_unverified
+E.36,division,"Water collection, treatment and supply",source_prefix_hierarchy_revision_unverified
+E.36.0,group,"Water collection, treatment and supply",source_prefix_hierarchy_revision_unverified
+E.36.00,class,"Water collection, treatment and supply",source_prefix_hierarchy_revision_unverified
+E.37,division,Sewerage,source_prefix_hierarchy_revision_unverified
+E.37.0,group,Sewerage,source_prefix_hierarchy_revision_unverified
+E.37.00,class,Sewerage,source_prefix_hierarchy_revision_unverified
+E.38,division,"Waste collection, recovery and disposal activities | Waste collection, treatment and disposal activities; materials recovery",source_prefix_hierarchy_revision_unverified
+E.38.1,group,Waste collection,source_prefix_hierarchy_revision_unverified
+E.38.11,class,Collection of non-hazardous waste,source_prefix_hierarchy_revision_unverified
+E.38.12,class,Collection of hazardous waste,source_prefix_hierarchy_revision_unverified
+E.38.2,group,Waste recovery | Waste treatment and disposal,source_prefix_hierarchy_revision_unverified
+E.38.21,class,Materials recovery | Treatment and disposal of non-hazardous waste,source_prefix_hierarchy_revision_unverified
+E.38.22,class,Energy recovery | Treatment and disposal of hazardous waste,source_prefix_hierarchy_revision_unverified
+E.38.23,class,Other waste recovery,source_prefix_hierarchy_revision_unverified
+E.38.3,group,Materials recovery,source_prefix_hierarchy_revision_unverified
+E.38.32,class,Landfilling or permanent storage | Recovery of sorted materials,source_prefix_hierarchy_revision_unverified
+E.39,division,Remediation activities and other waste management service activities | Remediation activities and other waste management services,source_prefix_hierarchy_revision_unverified
+E.39.0,group,Remediation activities and other waste management services,source_prefix_hierarchy_revision_unverified
+E.39.00,class,Remediation activities and other waste management services,source_prefix_hierarchy_revision_unverified
+F,section,Construction,source_prefix_hierarchy_revision_unverified
+F.41,division,Construction of buildings | Construction of residential and non-residential buildings,source_prefix_hierarchy_revision_unverified
+F.41.0,group,Construction of residential and non-residential buildings,source_prefix_hierarchy_revision_unverified
+F.41.00,class,Construction of residential and non-residential buildings,source_prefix_hierarchy_revision_unverified
+F.41.1,group,Development of building projects,source_prefix_hierarchy_revision_unverified
+F.41.10,class,Development of building projects,source_prefix_hierarchy_revision_unverified
+F.41.2,group,Construction of residential and non-residential buildings,source_prefix_hierarchy_revision_unverified
+F.41.20,class,Construction of residential and non-residential buildings,source_prefix_hierarchy_revision_unverified
+F.42,division,Civil engineering,source_prefix_hierarchy_revision_unverified
+F.42.1,group,Construction of roads and railways,source_prefix_hierarchy_revision_unverified
+F.42.11,class,Construction of roads and motorways,source_prefix_hierarchy_revision_unverified
+F.42.12,class,Construction of railways and underground railways,source_prefix_hierarchy_revision_unverified
+F.42.13,class,Construction of bridges and tunnels,source_prefix_hierarchy_revision_unverified
+F.42.2,group,Construction of utility projects,source_prefix_hierarchy_revision_unverified
+F.42.21,class,Construction of utility projects for fluids,source_prefix_hierarchy_revision_unverified
+F.42.22,class,Construction of utility projects for electricity and telecommunications,source_prefix_hierarchy_revision_unverified
+F.42.9,group,Construction of other civil engineering projects,source_prefix_hierarchy_revision_unverified
+F.42.91,class,Construction of water projects,source_prefix_hierarchy_revision_unverified
+F.42.99,class,Construction of other civil engineering projects n.e.c.,source_prefix_hierarchy_revision_unverified
+F.43,division,Specialised construction activities,source_prefix_hierarchy_revision_unverified
+F.43.1,group,Demolition and site preparation,source_prefix_hierarchy_revision_unverified
+F.43.12,class,Site preparation,source_prefix_hierarchy_revision_unverified
+F.43.13,class,Test drilling and boring,source_prefix_hierarchy_revision_unverified
+F.43.2,group,"Electrical, plumbing and other construction installation activities",source_prefix_hierarchy_revision_unverified
+F.43.21,class,Electrical installation,source_prefix_hierarchy_revision_unverified
+F.43.22,class,"Plumbing, heat and air-conditioning installation",source_prefix_hierarchy_revision_unverified
+F.43.24,class,Other construction installation,source_prefix_hierarchy_revision_unverified
+F.43.29,class,Other construction installation,source_prefix_hierarchy_revision_unverified
+F.43.3,group,Building completion and finishing,source_prefix_hierarchy_revision_unverified
+F.43.33,class,Floor and wall covering,source_prefix_hierarchy_revision_unverified
+F.43.39,class,Other building completion and finishing,source_prefix_hierarchy_revision_unverified
+F.43.5,group,Specialised construction activities in civil engineering,source_prefix_hierarchy_revision_unverified
+F.43.9,group,Other specialised construction activities,source_prefix_hierarchy_revision_unverified
+F.43.91,class,Roofing activities,source_prefix_hierarchy_revision_unverified
+F.43.99,class,Other specialised construction activities n.e.c.,source_prefix_hierarchy_revision_unverified
+G,section,Wholesale and retail trade; repair of motor vehicles and motorcycles,source_prefix_hierarchy_revision_unverified
+G.45,division,Wholesale and retail trade and repair of motor vehicles and motorcycles,source_prefix_hierarchy_revision_unverified
+G.45.1,group,Sale of motor vehicles,source_prefix_hierarchy_revision_unverified
+G.45.11,class,Sale of cars and light motor vehicles,source_prefix_hierarchy_revision_unverified
+G.45.19,class,Sale of other motor vehicles,source_prefix_hierarchy_revision_unverified
+G.45.2,group,Maintenance and repair of motor vehicles,source_prefix_hierarchy_revision_unverified
+G.45.20,class,Maintenance and repair of motor vehicles,source_prefix_hierarchy_revision_unverified
+G.45.3,group,Sale of motor vehicle parts and accessories,source_prefix_hierarchy_revision_unverified
+G.45.31,class,Wholesale trade of motor vehicle parts and accessories,source_prefix_hierarchy_revision_unverified
+G.45.32,class,Retail trade of motor vehicle parts and accessories,source_prefix_hierarchy_revision_unverified
+G.45.4,group,"Sale, maintenance and repair of motorcycles and related parts and accessories",source_prefix_hierarchy_revision_unverified
+G.46,division,"Wholesale trade | Wholesale trade, except of motor vehicles and motorcycles",source_prefix_hierarchy_revision_unverified
+G.46.1,group,Wholesale on a fee or contract basis,source_prefix_hierarchy_revision_unverified
+G.46.11,class,"Agents involved in the sale of agricultural raw materials, live animals, textile raw materials and semi-finished goods",source_prefix_hierarchy_revision_unverified
+G.46.12,class,"Activities of agents involved in the wholesale of fuels, ores, metals and industrial chemicals | Agents involved in the sale of fuels, ores, metals and industrial chemicals",source_prefix_hierarchy_revision_unverified
+G.46.13,class,Agents involved in the sale of timber and building materials,source_prefix_hierarchy_revision_unverified
+G.46.14,class,"Agents involved in the sale of machinery, industrial equipment, ships and aircraft",source_prefix_hierarchy_revision_unverified
+G.46.15,class,"Agents involved in the sale of furniture, household goods, hardware and ironmongery",source_prefix_hierarchy_revision_unverified
+G.46.16,class,"Agents involved in the sale of textiles, clothing, fur, footwear and leather goods",source_prefix_hierarchy_revision_unverified
+G.46.18,class,Agents specialised in the sale of other particular products,source_prefix_hierarchy_revision_unverified
+G.46.2,group,Wholesale of agricultural raw materials and live animals,source_prefix_hierarchy_revision_unverified
+G.46.21,class,"Wholesale of grain, unmanufactured tobacco, seeds and animal feeds",source_prefix_hierarchy_revision_unverified
+G.46.22,class,Wholesale of flowers and plants,source_prefix_hierarchy_revision_unverified
+G.46.23,class,Wholesale of live animals,source_prefix_hierarchy_revision_unverified
+G.46.24,class,"Wholesale of hides, skins and leather",source_prefix_hierarchy_revision_unverified
+G.46.3,group,"Wholesale of food, beverages and tobacco",source_prefix_hierarchy_revision_unverified
+G.46.31,class,Wholesale of fruit and vegetables,source_prefix_hierarchy_revision_unverified
+G.46.32,class,"Wholesale of meat and meat products | Wholesale of meat, meat products, fish and fish products",source_prefix_hierarchy_revision_unverified
+G.46.33,class,"Wholesale of dairy products, eggs and edible oils and fats",source_prefix_hierarchy_revision_unverified
+G.46.34,class,Wholesale of beverages,source_prefix_hierarchy_revision_unverified
+G.46.35,class,Wholesale of tobacco products,source_prefix_hierarchy_revision_unverified
+G.46.36,class,Wholesale of sugar and chocolate and sugar confectionery,source_prefix_hierarchy_revision_unverified
+G.46.37,class,"Wholesale of coffee, tea, cocoa and spices",source_prefix_hierarchy_revision_unverified
+G.46.38,class,"Wholesale of other food | Wholesale of other food, including fish, crustaceans and molluscs",source_prefix_hierarchy_revision_unverified
+G.46.39,class,"Non-specialised wholesale of food, beverages and tobacco",source_prefix_hierarchy_revision_unverified
+G.46.4,group,Wholesale of household goods,source_prefix_hierarchy_revision_unverified
+G.46.41,class,Wholesale of textiles,source_prefix_hierarchy_revision_unverified
+G.46.42,class,Wholesale of clothing and footwear,source_prefix_hierarchy_revision_unverified
+G.46.43,class,Wholesale of electrical household appliances,source_prefix_hierarchy_revision_unverified
+G.46.44,class,Wholesale of china and glassware and cleaning materials,source_prefix_hierarchy_revision_unverified
+G.46.45,class,Wholesale of perfume and cosmetics,source_prefix_hierarchy_revision_unverified
+G.46.46,class,Wholesale of pharmaceutical and medical goods | Wholesale of pharmaceutical goods,source_prefix_hierarchy_revision_unverified
+G.46.47,class,"Wholesale of furniture, carpets and lighting equipment | Wholesale of household, office and shop furniture, carpets and lighting equipment",source_prefix_hierarchy_revision_unverified
+G.46.48,class,Wholesale of watches and jewellery,source_prefix_hierarchy_revision_unverified
+G.46.49,class,Wholesale of other household goods,source_prefix_hierarchy_revision_unverified
+G.46.5,group,Wholesale of information and communication equipment,source_prefix_hierarchy_revision_unverified
+G.46.50,class,Wholesale of information and communication equipment,source_prefix_hierarchy_revision_unverified
+G.46.51,class,"Wholesale of computers, computer peripheral equipment and software",source_prefix_hierarchy_revision_unverified
+G.46.52,class,Wholesale of electronic and telecommunications equipment and parts,source_prefix_hierarchy_revision_unverified
+G.46.6,group,"Wholesale of other machinery, equipment and supplies",source_prefix_hierarchy_revision_unverified
+G.46.61,class,"Wholesale of agricultural machinery, equipment and supplies",source_prefix_hierarchy_revision_unverified
+G.46.62,class,Wholesale of machine tools,source_prefix_hierarchy_revision_unverified
+G.46.63,class,"Wholesale of mining, construction and civil engineering machinery",source_prefix_hierarchy_revision_unverified
+G.46.64,class,Wholesale of machinery for the textile industry and of sewing and knitting machines | Wholesale of other machinery and equipment,source_prefix_hierarchy_revision_unverified
+G.46.65,class,Wholesale of office furniture,source_prefix_hierarchy_revision_unverified
+G.46.66,class,Wholesale of other office machinery and equipment,source_prefix_hierarchy_revision_unverified
+G.46.69,class,Wholesale of other machinery and equipment,source_prefix_hierarchy_revision_unverified
+G.46.7,group,"Other specialised wholesale | Wholesale of motor vehicles, motorcycles and related parts and accessories",source_prefix_hierarchy_revision_unverified
+G.46.71,class,"Wholesale of motor vehicles | Wholesale of solid, liquid and gaseous fuels and related products",source_prefix_hierarchy_revision_unverified
+G.46.72,class,Wholesale of metals and metal ores | Wholesale of motor vehicle parts and accessories,source_prefix_hierarchy_revision_unverified
+G.46.73,class,"Wholesale of wood, construction materials and sanitary equipment",source_prefix_hierarchy_revision_unverified
+G.46.74,class,"Wholesale of hardware, plumbing and heating equipment and supplies",source_prefix_hierarchy_revision_unverified
+G.46.75,class,Wholesale of chemical products,source_prefix_hierarchy_revision_unverified
+G.46.76,class,Wholesale of other intermediate products,source_prefix_hierarchy_revision_unverified
+G.46.77,class,Wholesale of waste and scrap,source_prefix_hierarchy_revision_unverified
+G.46.8,group,,source_prefix_hierarchy_revision_unverified
+G.46.81,class,"Wholesale of solid, liquid and gaseous fuels and related products",source_prefix_hierarchy_revision_unverified
+G.46.82,class,Wholesale of metals and metal ores,source_prefix_hierarchy_revision_unverified
+G.46.83,class,"Wholesale of wood, construction materials and sanitary equipment",source_prefix_hierarchy_revision_unverified
+G.46.84,class,"Wholesale of hardware, plumbing and heating equipment and supplies",source_prefix_hierarchy_revision_unverified
+G.46.85,class,Wholesale of chemical products,source_prefix_hierarchy_revision_unverified
+G.46.86,class,Wholesale of other intermediate products,source_prefix_hierarchy_revision_unverified
+G.46.87,class,Wholesale of waste and scrap,source_prefix_hierarchy_revision_unverified
+G.46.9,group,Non-specialised wholesale trade,source_prefix_hierarchy_revision_unverified
+G.46.90,class,Non-specialised wholesale trade,source_prefix_hierarchy_revision_unverified
+G.47,division,"Retail trade, except of motor vehicles and motorcycles",source_prefix_hierarchy_revision_unverified
+G.47.1,group,Non-specialised retail sale | Retail sale in non-specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.11,class,"Non-specialised retail sale of predominately food, beverages or tobacco | Retail sale in non-specialised stores with food, beverages or tobacco predominating",source_prefix_hierarchy_revision_unverified
+G.47.12,class,Other non-specialised retail sale,source_prefix_hierarchy_revision_unverified
+G.47.19,class,Other retail sale in non-specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.2,group,"Retail sale of food, beverages and tobacco | Retail sale of food, beverages and tobacco in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.21,class,Retail sale of fruit and vegetables in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.22,class,Retail sale of meat and meat products in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.24,class,"Retail sale of bread, cakes, flour confectionery and sugar confectionery in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.25,class,Retail sale of beverages in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.29,class,Other retail sale of food in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.3,group,Retail sale of automotive fuel | Retail sale of automotive fuel in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.30,class,Retail sale of automotive fuel | Retail sale of automotive fuel in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.4,group,Retail sale of information and communication equipment in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.40,class,Retail sale of information and communication equipment,source_prefix_hierarchy_revision_unverified
+G.47.41,class,"Retail sale of computers, peripheral units and software in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.42,class,Retail sale of telecommunications equipment in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.43,class,Retail sale of audio and video equipment in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.5,group,Retail sale of other household equipment | Retail sale of other household equipment in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.51,class,Retail sale of textiles in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.52,class,"Retail sale of hardware, paints and glass in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.53,class,"Retail sale of carpets, rugs, wall and floor coverings in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.54,class,Retail sale of electrical household appliances | Retail sale of electrical household appliances in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.55,class,"Retail sale of furniture, lighting equipment, tableware and other household goods",source_prefix_hierarchy_revision_unverified
+G.47.59,class,"Retail sale of furniture, lighting equipment and other household articles in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.6,group,Retail sale of cultural and recreation goods | Retail sale of cultural and recreation goods in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.61,class,Retail sale of books in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.62,class,Retail sale of newspapers and stationery in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.63,class,Retail sale of music and video recordings in specialised stores | Retail sale of sporting equipment,source_prefix_hierarchy_revision_unverified
+G.47.64,class,Retail sale of sporting equipment in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.65,class,Retail sale of games and toys in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.7,group,"Retail sale of other goods in specialised stores | Retail sale of other goods, except motor vehicles and motorcycles",source_prefix_hierarchy_revision_unverified
+G.47.71,class,Retail sale of clothing | Retail sale of clothing in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.72,class,Retail sale of footwear and leather goods | Retail sale of footwear and leather goods in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.73,class,Dispensing chemist in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.74,class,Retail sale of medical and orthopaedic goods in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.75,class,Retail sale of cosmetic and toilet articles | Retail sale of cosmetic and toilet articles in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.76,class,"Retail sale of flowers, plants, seeds, fertilisers, pet animals and pet food in specialised stores",source_prefix_hierarchy_revision_unverified
+G.47.77,class,Retail sale of watches and jewellery | Retail sale of watches and jewellery in specialised stores,source_prefix_hierarchy_revision_unverified
+G.47.78,class,Other retail sale of new goods in specialised stores | Retail sale of other new goods,source_prefix_hierarchy_revision_unverified
+G.47.79,class,Retail sale of second-hand goods in stores,source_prefix_hierarchy_revision_unverified
+G.47.8,group,,source_prefix_hierarchy_revision_unverified
+G.47.81,class,Retail sale of motor vehicles,source_prefix_hierarchy_revision_unverified
+G.47.82,class,"Retail sale of motor vehicle parts and accessories | Retail sale via stalls and markets of textiles, clothing and footwear",source_prefix_hierarchy_revision_unverified
+G.47.9,group,"Intermediation service activities for retail sale | Retail trade not in stores, stalls or markets",source_prefix_hierarchy_revision_unverified
+G.47.91,class,Intermediation service activities for non-specialised retail sale | Retail sale via mail order houses or via Internet,source_prefix_hierarchy_revision_unverified
+G.47.92,class,Intermediation service activities for specialised retail sale,source_prefix_hierarchy_revision_unverified
+G.47.99,class,"Other retail sale not in stores, stalls or markets",source_prefix_hierarchy_revision_unverified
+H,section,Transporting and storage,source_prefix_hierarchy_revision_unverified
+H.49,division,Land transport and transport via pipelines,source_prefix_hierarchy_revision_unverified
+H.49.1,group,"Passenger rail transport | Passenger rail transport, interurban",source_prefix_hierarchy_revision_unverified
+H.49.10,class,"Passenger rail transport, interurban",source_prefix_hierarchy_revision_unverified
+H.49.2,group,Freight rail transport,source_prefix_hierarchy_revision_unverified
+H.49.20,class,Freight rail transport,source_prefix_hierarchy_revision_unverified
+H.49.3,group,Other passenger land transport,source_prefix_hierarchy_revision_unverified
+H.49.31,class,Urban and suburban passenger land transport,source_prefix_hierarchy_revision_unverified
+H.49.32,class,Taxi operation,source_prefix_hierarchy_revision_unverified
+H.49.39,class,Other passenger land transport n.e.c.,source_prefix_hierarchy_revision_unverified
+H.49.4,group,Freight transport by road and removal services,source_prefix_hierarchy_revision_unverified
+H.49.41,class,Freight transport by road,source_prefix_hierarchy_revision_unverified
+H.49.42,class,Removal services,source_prefix_hierarchy_revision_unverified
+H.49.5,group,Transport via pipeline,source_prefix_hierarchy_revision_unverified
+H.49.50,class,Transport via pipeline,source_prefix_hierarchy_revision_unverified
+H.50,division,Water transport,source_prefix_hierarchy_revision_unverified
+H.50.1,group,Sea and coastal passenger water transport,source_prefix_hierarchy_revision_unverified
+H.50.10,class,Sea and coastal passenger water transport,source_prefix_hierarchy_revision_unverified
+H.50.2,group,Sea and coastal freight water transport,source_prefix_hierarchy_revision_unverified
+H.50.20,class,Sea and coastal freight water transport,source_prefix_hierarchy_revision_unverified
+H.50.3,group,Inland passenger water transport,source_prefix_hierarchy_revision_unverified
+H.50.30,class,Inland passenger water transport,source_prefix_hierarchy_revision_unverified
+H.50.4,group,Inland freight water transport,source_prefix_hierarchy_revision_unverified
+H.50.40,class,Inland freight water transport,source_prefix_hierarchy_revision_unverified
+H.51,division,Air transport,source_prefix_hierarchy_revision_unverified
+H.51.1,group,Passenger air transport,source_prefix_hierarchy_revision_unverified
+H.51.10,class,Passenger air transport,source_prefix_hierarchy_revision_unverified
+H.51.2,group,Freight air transport and space transport,source_prefix_hierarchy_revision_unverified
+H.51.21,class,Freight air transport,source_prefix_hierarchy_revision_unverified
+H.51.22,class,Space transport,source_prefix_hierarchy_revision_unverified
+H.52,division,"Warehousing and support activities for transportation | Warehousing, storage and support activities for transportation",source_prefix_hierarchy_revision_unverified
+H.52.1,group,Warehousing and storage,source_prefix_hierarchy_revision_unverified
+H.52.10,class,Warehousing and storage,source_prefix_hierarchy_revision_unverified
+H.52.2,group,Support activities for transportation,source_prefix_hierarchy_revision_unverified
+H.52.21,class,Service activities incidental to land transportation,source_prefix_hierarchy_revision_unverified
+H.52.22,class,Service activities incidental to water transportation,source_prefix_hierarchy_revision_unverified
+H.52.23,class,Service activities incidental to air transportation,source_prefix_hierarchy_revision_unverified
+H.52.24,class,Cargo handling,source_prefix_hierarchy_revision_unverified
+H.52.26,class,Other support activities for transportation,source_prefix_hierarchy_revision_unverified
+H.52.29,class,Other transportation support activities,source_prefix_hierarchy_revision_unverified
+H.53,division,Postal and courier activities,source_prefix_hierarchy_revision_unverified
+H.53.1,group,Postal activities under universal service obligation,source_prefix_hierarchy_revision_unverified
+H.53.10,class,Postal activities under universal service obligation,source_prefix_hierarchy_revision_unverified
+H.53.2,group,Other postal and courier activities,source_prefix_hierarchy_revision_unverified
+H.53.20,class,Other postal and courier activities,source_prefix_hierarchy_revision_unverified
+I,section,Accommodation and food service activities,source_prefix_hierarchy_revision_unverified
+I.55,division,Accommodation,source_prefix_hierarchy_revision_unverified
+I.55.1,group,Hotels and similar accommodation,source_prefix_hierarchy_revision_unverified
+I.55.10,class,Hotels and similar accommodation,source_prefix_hierarchy_revision_unverified
+I.55.2,group,Holiday and other short-stay accommodation,source_prefix_hierarchy_revision_unverified
+I.55.20,class,Holiday and other short-stay accommodation,source_prefix_hierarchy_revision_unverified
+I.55.3,group,"Camping grounds, recreational vehicle parks and trailer parks",source_prefix_hierarchy_revision_unverified
+I.55.9,group,Other accommodation,source_prefix_hierarchy_revision_unverified
+I.55.90,class,Other accommodation,source_prefix_hierarchy_revision_unverified
+I.56,division,Food and beverage service activities,source_prefix_hierarchy_revision_unverified
+I.56.1,group,Restaurants and mobile food service activities,source_prefix_hierarchy_revision_unverified
+I.56.10,class,Restaurants and mobile food service activities,source_prefix_hierarchy_revision_unverified
+I.56.2,group,"Event catering and other food service activities | Event catering, contract catering service activities and other food service activities",source_prefix_hierarchy_revision_unverified
+I.56.21,class,Event catering activities,source_prefix_hierarchy_revision_unverified
+I.56.22,class,Contract catering service activities and other food service activities,source_prefix_hierarchy_revision_unverified
+I.56.29,class,Other food service activities,source_prefix_hierarchy_revision_unverified
+I.56.3,group,Beverage serving activities,source_prefix_hierarchy_revision_unverified
+I.56.30,class,Beverage serving activities,source_prefix_hierarchy_revision_unverified
+J,section,Information and communication,source_prefix_hierarchy_revision_unverified
+J.58,division,Publishing activities,source_prefix_hierarchy_revision_unverified
+J.58.1,group,"Publishing of books, periodicals and other publishing activities",source_prefix_hierarchy_revision_unverified
+J.58.11,class,Book publishing,source_prefix_hierarchy_revision_unverified
+J.58.12,class,Publishing of directories and mailing lists,source_prefix_hierarchy_revision_unverified
+J.58.13,class,Publishing of newspapers,source_prefix_hierarchy_revision_unverified
+J.58.14,class,Publishing of journals and periodicals,source_prefix_hierarchy_revision_unverified
+J.58.19,class,Other publishing activities,source_prefix_hierarchy_revision_unverified
+J.58.2,group,Software publishing,source_prefix_hierarchy_revision_unverified
+J.58.21,class,Publishing of computer games | Publishing of video games,source_prefix_hierarchy_revision_unverified
+J.58.29,class,Other software publishing,source_prefix_hierarchy_revision_unverified
+J.59,division,"Motion picture, video and television programme production, sound recording and music publishing activities",source_prefix_hierarchy_revision_unverified
+J.59.1,group,"Motion picture, video and television programme activities",source_prefix_hierarchy_revision_unverified
+J.59.11,class,"Motion picture, video and television programme production activities",source_prefix_hierarchy_revision_unverified
+J.59.12,class,"Motion picture, video and television programme post-production activities",source_prefix_hierarchy_revision_unverified
+J.59.13,class,"Motion picture and video distribution activities | Motion picture, video and television programme distribution activities",source_prefix_hierarchy_revision_unverified
+J.59.14,class,Motion picture projection activities,source_prefix_hierarchy_revision_unverified
+J.59.2,group,Sound recording and music publishing activities,source_prefix_hierarchy_revision_unverified
+J.59.20,class,Sound recording and music publishing activities,source_prefix_hierarchy_revision_unverified
+J.60,division,Programming and broadcasting activities,source_prefix_hierarchy_revision_unverified
+J.60.1,group,Radio broadcasting,source_prefix_hierarchy_revision_unverified
+J.60.10,class,Radio broadcasting,source_prefix_hierarchy_revision_unverified
+J.60.2,group,"Television programming and broadcasting activities | Television programming, broadcasting and video distribution activities",source_prefix_hierarchy_revision_unverified
+J.60.20,class,"Television programming and broadcasting activities | Television programming, broadcasting and video distribution activities",source_prefix_hierarchy_revision_unverified
+J.60.3,group,News agency and other content distribution activities,source_prefix_hierarchy_revision_unverified
+J.61,division,Telecommunications,source_prefix_hierarchy_revision_unverified
+J.61.1,group,Wired telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.61.10,class,Wired telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.61.2,group,Wireless telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.61.20,class,Wireless telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.61.3,group,Satellite telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.61.9,group,Other telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.61.90,class,Other telecommunications activities,source_prefix_hierarchy_revision_unverified
+J.62,division,"Computer programming, consultancy and related activities",source_prefix_hierarchy_revision_unverified
+J.62.0,group,"Computer programming, consultancy and related activities",source_prefix_hierarchy_revision_unverified
+J.62.01,class,Computer programming activities,source_prefix_hierarchy_revision_unverified
+J.62.02,class,Computer consultancy activities,source_prefix_hierarchy_revision_unverified
+J.62.03,class,Computer facilities management activities,source_prefix_hierarchy_revision_unverified
+J.62.09,class,Other information technology and computer service activities,source_prefix_hierarchy_revision_unverified
+J.63,division,Information service activities,source_prefix_hierarchy_revision_unverified
+J.63.1,group,"Data processing, hosting and related activities; web portals",source_prefix_hierarchy_revision_unverified
+J.63.11,class,"Data processing, hosting and related activities",source_prefix_hierarchy_revision_unverified
+J.63.12,class,Web portals,source_prefix_hierarchy_revision_unverified
+J.63.9,group,Other information service activities,source_prefix_hierarchy_revision_unverified
+J.63.91,class,News agency activities,source_prefix_hierarchy_revision_unverified
+J.63.99,class,Other information service activities n.e.c.,source_prefix_hierarchy_revision_unverified
+K,section,Financial and insurance activities,source_prefix_hierarchy_revision_unverified
+K.61,division,Telecommunication,source_prefix_hierarchy_revision_unverified
+K.61.1,group,"Wired, wireless, and satellite telecommunication activities",source_prefix_hierarchy_revision_unverified
+K.61.10,class,"Wired, wireless, and satellite telecommunication activities",source_prefix_hierarchy_revision_unverified
+K.61.2,group,Telecommunication reselling activities and intermediation service activities for telecommunication,source_prefix_hierarchy_revision_unverified
+K.61.9,group,Other telecommunication activities,source_prefix_hierarchy_revision_unverified
+K.61.90,class,Other telecommunication activities,source_prefix_hierarchy_revision_unverified
+K.62,division,"Computer programming, consultancy and related activities",source_prefix_hierarchy_revision_unverified
+K.62.1,group,Computer programming activities,source_prefix_hierarchy_revision_unverified
+K.62.10,class,Computer programming activities,source_prefix_hierarchy_revision_unverified
+K.62.2,group,Computer consultancy and computer facilities management activities,source_prefix_hierarchy_revision_unverified
+K.62.20,class,Computer consultancy and computer facilities management activities,source_prefix_hierarchy_revision_unverified
+K.62.9,group,Other information technology and computer service activities,source_prefix_hierarchy_revision_unverified
+K.62.90,class,Other information technology and computer service activities,source_prefix_hierarchy_revision_unverified
+K.63,division,"Computing infrastructure, data processing, hosting and other information service activities",source_prefix_hierarchy_revision_unverified
+K.63.1,group,"Computing infrastructure, data processing, hosting and related activities",source_prefix_hierarchy_revision_unverified
+K.63.10,class,"Computing infrastructure, data processing, hosting and related activities",source_prefix_hierarchy_revision_unverified
+K.63.9,group,,source_prefix_hierarchy_revision_unverified
+K.63.92,class,Other information service activities,source_prefix_hierarchy_revision_unverified
+K.64,division,"Financial service activities, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+K.64.1,group,Monetary intermediation,source_prefix_hierarchy_revision_unverified
+K.64.11,class,Central banking,source_prefix_hierarchy_revision_unverified
+K.64.19,class,Other monetary intermediation,source_prefix_hierarchy_revision_unverified
+K.64.2,group,Activities of holding companies,source_prefix_hierarchy_revision_unverified
+K.64.20,class,Activities of holding companies,source_prefix_hierarchy_revision_unverified
+K.64.3,group,"Trusts, funds and similar financial entities",source_prefix_hierarchy_revision_unverified
+K.64.30,class,"Trusts, funds and similar financial entities",source_prefix_hierarchy_revision_unverified
+K.64.9,group,"Other financial service activities, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+K.64.91,class,Financial leasing,source_prefix_hierarchy_revision_unverified
+K.64.92,class,Other credit granting,source_prefix_hierarchy_revision_unverified
+K.64.99,class,"Other financial service activities, except insurance and pension funding n.e.c.",source_prefix_hierarchy_revision_unverified
+K.65,division,"Insurance, reinsurance and pension funding, except compulsory social security",source_prefix_hierarchy_revision_unverified
+K.65.1,group,Insurance,source_prefix_hierarchy_revision_unverified
+K.65.11,class,Life insurance,source_prefix_hierarchy_revision_unverified
+K.65.12,class,Non-life insurance,source_prefix_hierarchy_revision_unverified
+K.65.2,group,Reinsurance,source_prefix_hierarchy_revision_unverified
+K.65.20,class,Reinsurance,source_prefix_hierarchy_revision_unverified
+K.65.3,group,Pension funding,source_prefix_hierarchy_revision_unverified
+K.65.30,class,Pension funding,source_prefix_hierarchy_revision_unverified
+K.66,division,Activities auxiliary to financial services and insurance activities,source_prefix_hierarchy_revision_unverified
+K.66.1,group,"Activities auxiliary to financial services, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+K.66.11,class,Administration of financial markets,source_prefix_hierarchy_revision_unverified
+K.66.12,class,Security and commodity contracts brokerage,source_prefix_hierarchy_revision_unverified
+K.66.19,class,"Other activities auxiliary to financial services, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+K.66.2,group,Activities auxiliary to insurance and pension funding,source_prefix_hierarchy_revision_unverified
+K.66.21,class,Risk and damage evaluation,source_prefix_hierarchy_revision_unverified
+K.66.22,class,Activities of insurance agents and brokers,source_prefix_hierarchy_revision_unverified
+K.66.29,class,Other activities auxiliary to insurance and pension funding,source_prefix_hierarchy_revision_unverified
+K.66.3,group,Fund management activities,source_prefix_hierarchy_revision_unverified
+K.66.30,class,Fund management activities,source_prefix_hierarchy_revision_unverified
+L,section,Real estate activities,source_prefix_hierarchy_revision_unverified
+L.64,division,"Financial service activities, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+L.64.1,group,,source_prefix_hierarchy_revision_unverified
+L.64.19,class,Other monetary intermediation,source_prefix_hierarchy_revision_unverified
+L.64.2,group,Activities of holding companies and financing conduits,source_prefix_hierarchy_revision_unverified
+L.64.21,class,Activities of holding companies,source_prefix_hierarchy_revision_unverified
+L.64.3,group,"Activities of trusts, funds and similar financial entities",source_prefix_hierarchy_revision_unverified
+L.64.9,group,"Other financial service activities, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+L.64.91,class,Financial leasing,source_prefix_hierarchy_revision_unverified
+L.64.92,class,Other credit granting,source_prefix_hierarchy_revision_unverified
+L.64.99,class,"Other financial service activities, except insurance and pension funding n.e.c.",source_prefix_hierarchy_revision_unverified
+L.65,division,"Insurance, reinsurance and pension funding, except compulsory social security",source_prefix_hierarchy_revision_unverified
+L.65.1,group,Insurance,source_prefix_hierarchy_revision_unverified
+L.65.11,class,Life insurance,source_prefix_hierarchy_revision_unverified
+L.65.12,class,Non-life insurance,source_prefix_hierarchy_revision_unverified
+L.65.2,group,Reinsurance,source_prefix_hierarchy_revision_unverified
+L.65.20,class,Reinsurance,source_prefix_hierarchy_revision_unverified
+L.65.3,group,,source_prefix_hierarchy_revision_unverified
+L.65.30,class,Pension funding,source_prefix_hierarchy_revision_unverified
+L.66,division,Activities auxiliary to financial services and insurance activities,source_prefix_hierarchy_revision_unverified
+L.66.1,group,"Activities auxiliary to financial services, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+L.66.19,class,"Other activities auxiliary to financial services, except insurance and pension funding",source_prefix_hierarchy_revision_unverified
+L.66.2,group,Activities auxiliary to insurance and pension funding,source_prefix_hierarchy_revision_unverified
+L.66.22,class,Activities of insurance agents and brokers,source_prefix_hierarchy_revision_unverified
+L.66.29,class,Activities auxiliary to insurance and pension funding n.e.c.,source_prefix_hierarchy_revision_unverified
+L.66.3,group,Fund management activities,source_prefix_hierarchy_revision_unverified
+L.66.30,class,Fund management activities,source_prefix_hierarchy_revision_unverified
+L.68,division,Real estate activities,source_prefix_hierarchy_revision_unverified
+L.68.1,group,Buying and selling of own real estate,source_prefix_hierarchy_revision_unverified
+L.68.10,class,Buying and selling of own real estate,source_prefix_hierarchy_revision_unverified
+L.68.2,group,Rental and operating of own or leased real estate,source_prefix_hierarchy_revision_unverified
+L.68.20,class,Rental and operating of own or leased real estate,source_prefix_hierarchy_revision_unverified
+L.68.3,group,Real estate activities on a fee or contract basis,source_prefix_hierarchy_revision_unverified
+L.68.31,class,Real estate agencies,source_prefix_hierarchy_revision_unverified
+L.68.32,class,Management of real estate on a fee or contract basis,source_prefix_hierarchy_revision_unverified
+M,section,,source_prefix_hierarchy_revision_unverified
+M.68,division,Real estate activities,source_prefix_hierarchy_revision_unverified
+M.68.1,group,Real estate activities with own property and development of building projects,source_prefix_hierarchy_revision_unverified
+M.68.11,class,Buying and selling of own real estate,source_prefix_hierarchy_revision_unverified
+M.68.12,class,Development of building projects,source_prefix_hierarchy_revision_unverified
+M.68.2,group,Rental and operating of own or leased real estate,source_prefix_hierarchy_revision_unverified
+M.68.20,class,Rental and operating of own or leased real estate,source_prefix_hierarchy_revision_unverified
+M.68.3,group,Real estate activities on a fee or contract basis,source_prefix_hierarchy_revision_unverified
+M.68.32,class,Other real estate activities on a fee or contract basis,source_prefix_hierarchy_revision_unverified
+M.69,division,Legal and accounting activities,source_prefix_hierarchy_revision_unverified
+M.69.1,group,Legal activities,source_prefix_hierarchy_revision_unverified
+M.69.10,class,Legal activities,source_prefix_hierarchy_revision_unverified
+M.69.2,group,"Accounting, bookkeeping and auditing activities; tax consultancy",source_prefix_hierarchy_revision_unverified
+M.69.20,class,"Accounting, bookkeeping and auditing activities; tax consultancy",source_prefix_hierarchy_revision_unverified
+M.70,division,Activities of head offices; management consultancy activities,source_prefix_hierarchy_revision_unverified
+M.70.1,group,Activities of head offices,source_prefix_hierarchy_revision_unverified
+M.70.10,class,Activities of head offices,source_prefix_hierarchy_revision_unverified
+M.70.2,group,Management consultancy activities,source_prefix_hierarchy_revision_unverified
+M.70.21,class,Public relations and communication activities,source_prefix_hierarchy_revision_unverified
+M.70.22,class,Business and other management consultancy activities,source_prefix_hierarchy_revision_unverified
+M.71,division,Architectural and engineering activities; technical testing and analysis,source_prefix_hierarchy_revision_unverified
+M.71.1,group,Architectural and engineering activities and related technical consultancy,source_prefix_hierarchy_revision_unverified
+M.71.12,class,Engineering activities and related technical consultancy,source_prefix_hierarchy_revision_unverified
+M.71.2,group,Technical testing and analysis,source_prefix_hierarchy_revision_unverified
+M.71.20,class,Technical testing and analysis,source_prefix_hierarchy_revision_unverified
+M.72,division,Scientific research and development,source_prefix_hierarchy_revision_unverified
+M.72.1,group,Research and experimental development on natural sciences and engineering,source_prefix_hierarchy_revision_unverified
+M.72.11,class,Research and experimental development on biotechnology,source_prefix_hierarchy_revision_unverified
+M.72.19,class,Other research and experimental development on natural sciences and engineering,source_prefix_hierarchy_revision_unverified
+M.73,division,Advertising and market research,source_prefix_hierarchy_revision_unverified
+M.73.1,group,Advertising,source_prefix_hierarchy_revision_unverified
+M.73.11,class,Advertising agencies,source_prefix_hierarchy_revision_unverified
+M.73.12,class,Media representation,source_prefix_hierarchy_revision_unverified
+M.73.2,group,Market research and public opinion polling,source_prefix_hierarchy_revision_unverified
+M.73.20,class,Market research and public opinion polling,source_prefix_hierarchy_revision_unverified
+M.74,division,"Other professional, scientific and technical activities",source_prefix_hierarchy_revision_unverified
+M.74.1,group,,source_prefix_hierarchy_revision_unverified
+M.74.10,class,Specialised design activities,source_prefix_hierarchy_revision_unverified
+M.74.2,group,Photographic activities,source_prefix_hierarchy_revision_unverified
+M.74.20,class,Photographic activities,source_prefix_hierarchy_revision_unverified
+M.74.9,group,"Other professional, scientific and technical activities n.e.c.",source_prefix_hierarchy_revision_unverified
+M.74.90,class,"Other professional, scientific and technical activities n.e.c.",source_prefix_hierarchy_revision_unverified
+M.75,division,Veterinary activities,source_prefix_hierarchy_revision_unverified
+M.75.0,group,Veterinary activities,source_prefix_hierarchy_revision_unverified
+M.75.00,class,Veterinary activities,source_prefix_hierarchy_revision_unverified
+N,section,Administrative and support service activities,source_prefix_hierarchy_revision_unverified
+N.69,division,,source_prefix_hierarchy_revision_unverified
+N.69.2,group,"Accounting, bookkeeping and auditing activities; tax consultancy",source_prefix_hierarchy_revision_unverified
+N.70,division,Activities of head offices and management consultancy,source_prefix_hierarchy_revision_unverified
+N.70.2,group,Business and other management consultancy activities,source_prefix_hierarchy_revision_unverified
+N.70.20,class,Business and other management consultancy activities,source_prefix_hierarchy_revision_unverified
+N.71,division,Architectural and engineering activities; technical testing and analysis,source_prefix_hierarchy_revision_unverified
+N.71.1,group,Architectural and engineering activities and related technical consultancy,source_prefix_hierarchy_revision_unverified
+N.71.12,class,Engineering activities and related technical consultancy,source_prefix_hierarchy_revision_unverified
+N.71.2,group,,source_prefix_hierarchy_revision_unverified
+N.71.20,class,Technical testing and analysis,source_prefix_hierarchy_revision_unverified
+N.72,division,,source_prefix_hierarchy_revision_unverified
+N.72.1,group,Research and experimental development on natural sciences and engineering,source_prefix_hierarchy_revision_unverified
+N.72.10,class,Research and experimental development on natural sciences and engineering,source_prefix_hierarchy_revision_unverified
+N.73,division,,source_prefix_hierarchy_revision_unverified
+N.73.1,group,Advertising,source_prefix_hierarchy_revision_unverified
+N.73.2,group,Market research and public opinion polling,source_prefix_hierarchy_revision_unverified
+N.73.3,group,Public relations and communication activities,source_prefix_hierarchy_revision_unverified
+N.77,division,Rental and leasing activities,source_prefix_hierarchy_revision_unverified
+N.77.1,group,Rental and leasing of motor vehicles,source_prefix_hierarchy_revision_unverified
+N.77.11,class,Rental and leasing of cars and light motor vehicles,source_prefix_hierarchy_revision_unverified
+N.77.12,class,Rental and leasing of trucks,source_prefix_hierarchy_revision_unverified
+N.77.2,group,Rental and leasing of personal and household goods,source_prefix_hierarchy_revision_unverified
+N.77.21,class,Rental and leasing of recreational and sports goods,source_prefix_hierarchy_revision_unverified
+N.77.29,class,Rental and leasing of other personal and household goods,source_prefix_hierarchy_revision_unverified
+N.77.3,group,"Rental and leasing of other machinery, equipment and tangible goods",source_prefix_hierarchy_revision_unverified
+N.77.32,class,Rental and leasing of construction and civil engineering machinery and equipment,source_prefix_hierarchy_revision_unverified
+N.77.34,class,Rental and leasing of water transport equipment,source_prefix_hierarchy_revision_unverified
+N.77.35,class,Rental and leasing of air transport equipment,source_prefix_hierarchy_revision_unverified
+N.77.39,class,"Rental and leasing of other machinery, equipment and tangible goods n.e.c.",source_prefix_hierarchy_revision_unverified
+N.77.4,group,"Leasing of intellectual property and similar products, except copyrighted works",source_prefix_hierarchy_revision_unverified
+N.78,division,Employment activities,source_prefix_hierarchy_revision_unverified
+N.78.1,group,Activities of employment placement agencies,source_prefix_hierarchy_revision_unverified
+N.78.10,class,Activities of employment placement agencies,source_prefix_hierarchy_revision_unverified
+N.78.2,group,Temporary employment agency activities,source_prefix_hierarchy_revision_unverified
+N.78.20,class,Temporary employment agency activities,source_prefix_hierarchy_revision_unverified
+N.78.3,group,Other human resources provision,source_prefix_hierarchy_revision_unverified
+N.78.30,class,Other human resources provision,source_prefix_hierarchy_revision_unverified
+N.79,division,"Travel agency, tour operator and other reservation service and related activities",source_prefix_hierarchy_revision_unverified
+N.79.1,group,Travel agency and tour operator activities,source_prefix_hierarchy_revision_unverified
+N.79.11,class,Travel agency activities,source_prefix_hierarchy_revision_unverified
+N.79.12,class,Tour operator activities,source_prefix_hierarchy_revision_unverified
+N.79.9,group,,source_prefix_hierarchy_revision_unverified
+N.79.90,class,Other reservation service and related activities,source_prefix_hierarchy_revision_unverified
+N.80,division,Security and investigation activities,source_prefix_hierarchy_revision_unverified
+N.80.1,group,Private security activities,source_prefix_hierarchy_revision_unverified
+N.80.2,group,Security systems service activities,source_prefix_hierarchy_revision_unverified
+N.80.20,class,Security systems service activities,source_prefix_hierarchy_revision_unverified
+N.81,division,Services to buildings and landscape activities,source_prefix_hierarchy_revision_unverified
+N.81.1,group,Combined facilities support activities,source_prefix_hierarchy_revision_unverified
+N.81.10,class,Combined facilities support activities,source_prefix_hierarchy_revision_unverified
+N.81.2,group,Cleaning activities,source_prefix_hierarchy_revision_unverified
+N.81.21,class,General cleaning of buildings,source_prefix_hierarchy_revision_unverified
+N.81.22,class,Other building and industrial cleaning activities,source_prefix_hierarchy_revision_unverified
+N.81.29,class,Other cleaning activities,source_prefix_hierarchy_revision_unverified
+N.81.3,group,Landscape service activities,source_prefix_hierarchy_revision_unverified
+N.82,division,"Office administrative, office support and other business support activities",source_prefix_hierarchy_revision_unverified
+N.82.1,group,,source_prefix_hierarchy_revision_unverified
+N.82.19,class,"Photocopying, document preparation and other specialised office support activities",source_prefix_hierarchy_revision_unverified
+N.82.2,group,Activities of call centres,source_prefix_hierarchy_revision_unverified
+N.82.20,class,Activities of call centres,source_prefix_hierarchy_revision_unverified
+N.82.3,group,Organisation of conventions and trade shows,source_prefix_hierarchy_revision_unverified
+N.82.9,group,Business support service activities n.e.c.,source_prefix_hierarchy_revision_unverified
+N.82.91,class,Activities of collection agencies and credit bureaus,source_prefix_hierarchy_revision_unverified
+N.82.92,class,Packaging activities,source_prefix_hierarchy_revision_unverified
+N.82.99,class,Other business support service activities n.e.c.,source_prefix_hierarchy_revision_unverified
+O,section,,source_prefix_hierarchy_revision_unverified
+O.77,division,Rental and leasing activities,source_prefix_hierarchy_revision_unverified
+O.77.1,group,Rental and leasing of motor vehicles,source_prefix_hierarchy_revision_unverified
+O.77.11,class,Rental and leasing of cars and light motor vehicles,source_prefix_hierarchy_revision_unverified
+O.77.12,class,Rental and leasing of trucks,source_prefix_hierarchy_revision_unverified
+O.77.3,group,"Rental and leasing of other machinery, equipment and tangible goods",source_prefix_hierarchy_revision_unverified
+O.77.32,class,Rental and leasing of construction and civil engineering machinery and equipment,source_prefix_hierarchy_revision_unverified
+O.77.34,class,Rental and leasing of water transport equipment,source_prefix_hierarchy_revision_unverified
+O.77.35,class,Rental and leasing of air transport equipment,source_prefix_hierarchy_revision_unverified
+O.77.39,class,"Rental and leasing of other machinery, equipment and tangible goods n.e.c.",source_prefix_hierarchy_revision_unverified
+O.78,division,,source_prefix_hierarchy_revision_unverified
+O.78.1,group,,source_prefix_hierarchy_revision_unverified
+O.78.10,class,Activities of employment placement agencies,source_prefix_hierarchy_revision_unverified
+O.78.2,group,,source_prefix_hierarchy_revision_unverified
+O.78.20,class,Temporary employment agency activities and other human resource provisions,source_prefix_hierarchy_revision_unverified
+O.79,division,,source_prefix_hierarchy_revision_unverified
+O.79.9,group,Other reservation service and related activities,source_prefix_hierarchy_revision_unverified
+O.79.90,class,Other reservation service and related activities,source_prefix_hierarchy_revision_unverified
+O.80,division,Investigation and security activities,source_prefix_hierarchy_revision_unverified
+O.80.0,group,,source_prefix_hierarchy_revision_unverified
+O.80.09,class,Security activities n.e.c.,source_prefix_hierarchy_revision_unverified
+O.81,division,Services to buildings and landscape activities,source_prefix_hierarchy_revision_unverified
+O.81.1,group,Combined facilities support activities,source_prefix_hierarchy_revision_unverified
+O.81.10,class,Combined facilities support activities,source_prefix_hierarchy_revision_unverified
+O.81.2,group,Cleaning activities,source_prefix_hierarchy_revision_unverified
+O.82,division,,source_prefix_hierarchy_revision_unverified
+O.82.1,group,Office administrative and support activities,source_prefix_hierarchy_revision_unverified
+O.82.3,group,,source_prefix_hierarchy_revision_unverified
+O.82.30,class,Organisation of conventions and trade shows,source_prefix_hierarchy_revision_unverified
+O.82.9,group,Business support service activities n.e.c.,source_prefix_hierarchy_revision_unverified
+O.82.92,class,Packaging activities,source_prefix_hierarchy_revision_unverified
+O.82.99,class,Other business support service activities n.e.c.,source_prefix_hierarchy_revision_unverified
+O.84,division,Public administration and defence; compulsory social security,source_prefix_hierarchy_revision_unverified
+O.84.1,group,,source_prefix_hierarchy_revision_unverified
+O.84.12,class,"Regulation of the activities of providing health care, education, cultural services and other social services, excluding social security",source_prefix_hierarchy_revision_unverified
+O.84.13,class,Regulation of and contribution to more efficient operation of businesses,source_prefix_hierarchy_revision_unverified
+O.84.2,group,Provision of services to the community as a whole,source_prefix_hierarchy_revision_unverified
+O.84.22,class,Defence activities,source_prefix_hierarchy_revision_unverified
+O.84.25,class,Fire service activities,source_prefix_hierarchy_revision_unverified
+P,section,,source_prefix_hierarchy_revision_unverified
+P.84,division,,source_prefix_hierarchy_revision_unverified
+P.84.2,group,,source_prefix_hierarchy_revision_unverified
+P.84.22,class,Defence activities,source_prefix_hierarchy_revision_unverified
+P.85,division,Education,source_prefix_hierarchy_revision_unverified
+P.85.1,group,Pre-primary education,source_prefix_hierarchy_revision_unverified
+P.85.2,group,Primary education,source_prefix_hierarchy_revision_unverified
+P.85.20,class,Primary education,source_prefix_hierarchy_revision_unverified
+P.85.3,group,Secondary education,source_prefix_hierarchy_revision_unverified
+P.85.4,group,Higher education,source_prefix_hierarchy_revision_unverified
+P.85.41,class,Post-secondary non-tertiary education,source_prefix_hierarchy_revision_unverified
+P.85.42,class,Tertiary education,source_prefix_hierarchy_revision_unverified
+P.85.5,group,,source_prefix_hierarchy_revision_unverified
+P.85.51,class,Sports and recreation education,source_prefix_hierarchy_revision_unverified
+P.85.59,class,Other education n.e.c.,source_prefix_hierarchy_revision_unverified
+P.85.6,group,Educational support activities,source_prefix_hierarchy_revision_unverified
+Q,section,,source_prefix_hierarchy_revision_unverified
+Q.85,division,,source_prefix_hierarchy_revision_unverified
+Q.85.3,group,,source_prefix_hierarchy_revision_unverified
+Q.85.31,class,General secondary education,source_prefix_hierarchy_revision_unverified
+Q.85.4,group,,source_prefix_hierarchy_revision_unverified
+Q.85.40,class,Tertiary education,source_prefix_hierarchy_revision_unverified
+Q.85.6,group,,source_prefix_hierarchy_revision_unverified
+Q.85.69,class,Educational support activities n.e.c.,source_prefix_hierarchy_revision_unverified
+Q.86,division,Human health activities,source_prefix_hierarchy_revision_unverified
+Q.86.1,group,Hospital activities,source_prefix_hierarchy_revision_unverified
+Q.86.10,class,Hospital activities,source_prefix_hierarchy_revision_unverified
+Q.86.2,group,,source_prefix_hierarchy_revision_unverified
+Q.86.21,class,General medical practice activities,source_prefix_hierarchy_revision_unverified
+Q.86.22,class,Specialist medical practice activities,source_prefix_hierarchy_revision_unverified
+Q.86.23,class,Dental practice activities,source_prefix_hierarchy_revision_unverified
+Q.86.9,group,Other human health activities,source_prefix_hierarchy_revision_unverified
+Q.86.90,class,Other human health activities,source_prefix_hierarchy_revision_unverified
+Q.87,division,Residential care activities,source_prefix_hierarchy_revision_unverified
+Q.87.1,group,Residential nursing care activities,source_prefix_hierarchy_revision_unverified
+Q.87.10,class,Residential nursing care activities,source_prefix_hierarchy_revision_unverified
+Q.87.2,group,"Residential care activities for mental retardation, mental health and substance abuse",source_prefix_hierarchy_revision_unverified
+Q.87.20,class,"Residential care activities for mental retardation, mental health and substance abuse",source_prefix_hierarchy_revision_unverified
+Q.87.3,group,Residential care activities for the elderly and disabled,source_prefix_hierarchy_revision_unverified
+Q.87.30,class,Residential care activities for the elderly and disabled,source_prefix_hierarchy_revision_unverified
+Q.87.9,group,Other residential care activities,source_prefix_hierarchy_revision_unverified
+Q.87.90,class,Other residential care activities,source_prefix_hierarchy_revision_unverified
+Q.88,division,,source_prefix_hierarchy_revision_unverified
+Q.88.9,group,,source_prefix_hierarchy_revision_unverified
+Q.88.91,class,Child day-care activities,source_prefix_hierarchy_revision_unverified
+R,section,,source_prefix_hierarchy_revision_unverified
+R.86,division,Human health activities,source_prefix_hierarchy_revision_unverified
+R.86.1,group,Hospital activities,source_prefix_hierarchy_revision_unverified
+R.86.10,class,Hospital activities,source_prefix_hierarchy_revision_unverified
+R.86.2,group,,source_prefix_hierarchy_revision_unverified
+R.86.21,class,General medical practice activities,source_prefix_hierarchy_revision_unverified
+R.86.22,class,Medical specialists activities,source_prefix_hierarchy_revision_unverified
+R.86.23,class,Dental practice care activities,source_prefix_hierarchy_revision_unverified
+R.86.9,group,Other human health activities,source_prefix_hierarchy_revision_unverified
+R.86.91,class,Diagnostic imaging services and medical laboratory activities,source_prefix_hierarchy_revision_unverified
+R.87,division,,source_prefix_hierarchy_revision_unverified
+R.87.1,group,Residential nursing care activities,source_prefix_hierarchy_revision_unverified
+R.87.10,class,Residential nursing care activities,source_prefix_hierarchy_revision_unverified
+R.87.2,group,Residential care activities for persons living with or having a diagnosis of a mental illness or substance abuse,source_prefix_hierarchy_revision_unverified
+R.87.3,group,Residential care activities for older persons or persons with physical disabilities,source_prefix_hierarchy_revision_unverified
+R.87.9,group,Other residential care activities,source_prefix_hierarchy_revision_unverified
+R.88,division,,source_prefix_hierarchy_revision_unverified
+R.88.9,group,,source_prefix_hierarchy_revision_unverified
+R.88.91,class,Child day-care activities,source_prefix_hierarchy_revision_unverified
+R.90,division,"Creative, arts and entertainment activities",source_prefix_hierarchy_revision_unverified
+R.90.0,group,"Creative, arts and entertainment activities",source_prefix_hierarchy_revision_unverified
+R.90.02,class,Support activities to performing arts,source_prefix_hierarchy_revision_unverified
+R.90.04,class,Operation of arts facilities,source_prefix_hierarchy_revision_unverified
+R.92,division,Gambling and betting activities,source_prefix_hierarchy_revision_unverified
+R.92.0,group,Gambling and betting activities,source_prefix_hierarchy_revision_unverified
+R.92.00,class,Gambling and betting activities,source_prefix_hierarchy_revision_unverified
+R.93,division,Sports activities and amusement and recreation activities,source_prefix_hierarchy_revision_unverified
+R.93.1,group,,source_prefix_hierarchy_revision_unverified
+R.93.11,class,Operation of sports facilities,source_prefix_hierarchy_revision_unverified
+R.93.12,class,Activities of sports clubs,source_prefix_hierarchy_revision_unverified
+R.93.13,class,Fitness facilities,source_prefix_hierarchy_revision_unverified
+R.93.19,class,Other sports activities,source_prefix_hierarchy_revision_unverified
+R.93.2,group,Amusement and recreation activities,source_prefix_hierarchy_revision_unverified
+R.93.21,class,Activities of amusement parks and theme parks,source_prefix_hierarchy_revision_unverified
+R.93.29,class,Other amusement and recreation activities,source_prefix_hierarchy_revision_unverified
+S,section,,source_prefix_hierarchy_revision_unverified
+S.90,division,Arts creation and performing arts activities,source_prefix_hierarchy_revision_unverified
+S.90.3,group,Support activities to arts creation and performing arts,source_prefix_hierarchy_revision_unverified
+S.92,division,,source_prefix_hierarchy_revision_unverified
+S.92.0,group,Gambling and betting activities,source_prefix_hierarchy_revision_unverified
+S.93,division,,source_prefix_hierarchy_revision_unverified
+S.93.1,group,,source_prefix_hierarchy_revision_unverified
+S.93.11,class,Operation of sports facilities,source_prefix_hierarchy_revision_unverified
+S.93.19,class,Sports activities n.e.c.,source_prefix_hierarchy_revision_unverified
+S.93.2,group,,source_prefix_hierarchy_revision_unverified
+S.93.29,class,Amusement and recreation activities n.e.c.,source_prefix_hierarchy_revision_unverified
+S.95,division,Repair of computers and personal and household goods,source_prefix_hierarchy_revision_unverified
+S.95.1,group,Repair of computers and communication equipment,source_prefix_hierarchy_revision_unverified
+S.95.11,class,Repair of computers and peripheral equipment,source_prefix_hierarchy_revision_unverified
+S.95.12,class,Repair of communication equipment,source_prefix_hierarchy_revision_unverified
+S.95.2,group,Repair of personal and household goods,source_prefix_hierarchy_revision_unverified
+S.95.23,class,Repair of footwear and leather goods,source_prefix_hierarchy_revision_unverified
+S.95.25,class,"Repair of watches, clocks and jewellery",source_prefix_hierarchy_revision_unverified
+S.95.29,class,Repair of other personal and household goods,source_prefix_hierarchy_revision_unverified
+S.96,division,Other personal service activities,source_prefix_hierarchy_revision_unverified
+S.96.0,group,Other personal service activities,source_prefix_hierarchy_revision_unverified
+S.96.01,class,Washing and (dry-)cleaning of textile and fur products,source_prefix_hierarchy_revision_unverified
+S.96.03,class,Funeral and related activities,source_prefix_hierarchy_revision_unverified
+S.96.04,class,Physical well-being activities,source_prefix_hierarchy_revision_unverified
+S.96.09,class,Other personal service activities n.e.c.,source_prefix_hierarchy_revision_unverified
+T,section,,source_prefix_hierarchy_revision_unverified
+T.95,division,,source_prefix_hierarchy_revision_unverified
+T.95.1,group,,source_prefix_hierarchy_revision_unverified
+T.95.10,class,Repair and maintenance of computers and communication equipment,source_prefix_hierarchy_revision_unverified
+T.95.3,group,,source_prefix_hierarchy_revision_unverified
+T.95.31,class,Repair and maintenance of motor vehicles,source_prefix_hierarchy_revision_unverified
+T.96,division,,source_prefix_hierarchy_revision_unverified
+T.96.1,group,Washing and cleaning of textile and fur products,source_prefix_hierarchy_revision_unverified
+T.97,division,Activities of households as employers of domestic personnel,source_prefix_hierarchy_revision_unverified
+T.97.0,group,,source_prefix_hierarchy_revision_unverified
+T.97.00,class,Activities of households as employers of domestic personnel,source_prefix_hierarchy_revision_unverified

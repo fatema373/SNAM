@@ -1,0 +1,27 @@
+{
+  "cases": 10169,
+  "companies": 14878,
+  "participant_sources": {
+    "caseCompanies": 6202,
+    "title_fallback": 3967
+  },
+  "exclusion_records": 297,
+  "tests_passed": 33,
+  "exports": [
+    {
+      "folder": "data/processed/sector_expansion",
+      "nodes": 26107,
+      "edges": 144611,
+      "profile_rows": 1252119,
+      "checks": "source fingerprints, strict cutoff, unique profiles passed"
+    },
+    {
+      "folder": "data/processed/sector_expansion/target_2025",
+      "nodes": 24618,
+      "edges": 133210,
+      "profile_rows": 83636,
+      "checks": "source fingerprints, strict cutoff, unique profiles passed"
+    }
+  ],
+  "models_retrained": false
+}

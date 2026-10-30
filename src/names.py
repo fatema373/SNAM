@@ -1,4 +1,4 @@
-"""Company name parsing and normalisation for EC merger case titles.
+"""Company parsing and normalisation for structured metadata and merger titles.
 
 Case titles look like "ABB / BILFINGER / MVV ENERGIE / JV". We split on "/",
 normalise each part and drop placeholders that do not name a company.
@@ -34,7 +34,7 @@ _TRAILING_JV = re.compile(r"^JV\s+|\s+JV$")
 _INITIALS = re.compile(r"\b(?:[A-Z] )+[A-Z]\b")  # "A P MOLLER" -> "AP MOLLER"
 # A/S is a legal suffix, so its internal slash is not a participant separator.
 # Match the suffix only at the end of a title part; leave ordinary slashes alone.
-_SLASH_LEGAL_SUFFIX = re.compile(r"(?<=\s)A/S(?=\s*(?:/|$))", re.IGNORECASE)
+_SLASH_LEGAL_SUFFIX = re.compile(r"(?<=\s)(?:A/S|NV/SA|SA/NV)(?=\s*(?:/|$))", re.IGNORECASE)
 
 # Typographic quotes and dashes -> ASCII, so "SOTHEBY’S" matches "SOTHEBY'S".
 _TYPOGRAPHIC = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-"})
@@ -96,13 +96,36 @@ def parse_title(title: str, aliases: dict[str, str] | None = None) -> list[str]:
     """
     aliases = aliases or {}
     names = []
-    title = _SLASH_LEGAL_SUFFIX.sub("AS", strip_parens(title))
+    title = _SLASH_LEGAL_SUFFIX.sub(lambda m: 'AS' if m[0].upper() == 'A/S' else 'NV',
+                                    strip_parens(title))
     for part in title.split("/"):
         name = normalise(part)
         name = aliases.get(name, name)
         if name and name not in names:
             names.append(name)
     return names
+
+
+def parse_participants(meta: dict, title: str, aliases: dict[str, str] | None = None) -> tuple[list[str], str, list[str]]:
+    """Prefer structured entries; fall back only to titles with participant separators.
+
+    EC entries sometimes contain several slash-separated participants. Keep each
+    original entry for audit, then apply the same formatting/identity rules to
+    both sources. A nonempty structured field is authoritative even if cleaning
+    subsequently removes its placeholders.
+    """
+    raw = meta.get('caseCompanies') or []
+    if isinstance(raw, str):
+        raw = [raw]
+    entries = [value for value in raw if isinstance(value, str) and value.strip()
+               and value.strip().lower() not in {'null', 'nan'}]
+    if entries:
+        names = [name for entry in entries for name in parse_title(entry.strip(), aliases)]
+        return list(dict.fromkeys(names)), 'caseCompanies', entries
+    protected_title = _SLASH_LEGAL_SUFFIX.sub('LEGALFORM', strip_parens(title))
+    if '/' in protected_title:
+        return parse_title(title.strip(), aliases), 'title_fallback', []
+    return [], 'unavailable', []
 
 
 def spelling_key(name: str) -> str:

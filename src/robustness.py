@@ -1,8 +1,7 @@
-"""Step 4: sensitivity check against the legacy CVC/KKR token-deletion rule.
+"""Step 4: compare intact participant identities with resolved CVC/KKR exclusion.
 
-CVC and KKR are investment firms. The main analysis keeps their participant names intact.
-The legacy rule rewrites names as well as dropping CVC/KKR-only labels, so this is a
-comparison of preprocessing rules, not a clean exclusion of resolved investment firms.
+The main analysis excludes whole canonical identities from the explicit review list.
+Neither side deletes tokens inside compound names or removes the associated cases.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes results/tables/robustness_cvc_kkr.csv          (key numbers, both networks)
@@ -88,8 +87,8 @@ def main():
     aliases = pd.read_csv(clean_data.ALIASES).set_index("variant")["canonical"].to_dict()
 
     results, cleaned = {}, {}
-    for label, remove in [("intact participant names (main)", False),
-                          ("legacy R8 token deletion (sensitivity)", True)]:
+    for label, remove in [("intact participants (comparison)", False),
+                          ("resolved CVC/KKR exclusion (main)", True)]:
         cases, _, _ = clean_data.clean_cases(raw, aliases, remove_cvc_kkr=remove)
         edges, pairs, nodes = clean_data.build_tables(cases)
         results[label] = key_numbers(pairs, nodes, edges)
@@ -112,16 +111,16 @@ def main():
     table.to_csv(TABLES / "robustness_cvc_kkr.csv")
     single.to_csv(TABLES / "r8_single_company_cases.csv", index=False)
     report = "\n".join([
-        "# Sensitivity to the legacy CVC/KKR preprocessing rule",
+        "# Sensitivity to resolved CVC/KKR exclusion",
         "",
-        "The main analysis preserves CVC/KKR participant names. The legacy comparison drops CVC/KKR-only",
-        "labels and deletes these tokens inside other names. This changes identities; it is not a resolved-entity exclusion.",
+        "The main analysis excludes only whole canonical identities listed in config/excluded_participants.csv.",
+        "The comparison retains them. Neither rule rewrites compound names or drops their cases.",
         "Structural measures use 1990-2026 (2026 partial); prediction counts start in 1991 with 1990 as history.",
         f"Average path from {PATH_SOURCES} sampled sources and betweenness from {BETWEENNESS_SAMPLE}, seed {SEED}.",
         "",
         table.to_markdown(),
         "",
-        f"Under legacy R8, {len(single)} cases are left with a single participant "
+        f"Under resolved exclusion, {len(single)} cases are left with a single participant "
         "(listed in results/tables/r8_single_company_cases.csv).",
         "",
     ])

@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from names import load_aliases, parse_title, spelling_variants
+from names import load_aliases, parse_participants, spelling_variants
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_JSON = ROOT / "data" / "raw" / "case-data-M.json"
@@ -87,19 +87,23 @@ def load_cases(aliases: dict[str, str]) -> tuple[pd.DataFrame, dict[str, str]]:
             continue
         meta = record["metadata"]
         title = first(meta, "caseTitle") or ""
+        companies, participant_source, companies_raw = parse_participants(meta, title, aliases)
         types = parse_decisions(record)
         outcome, outcome_date = classify_outcome(types)
         rows.append({
             "case_id": case_id,
             "case_num": int(case_id.split(".")[1]),
             "title": title,
-            "companies": parse_title(title, aliases),
+            "companies": companies,
+            "companies_raw": companies_raw,
+            "participant_source": participant_source,
             "notification_date": first(meta, "caseNotificationDate"),
             "initiation_date": first(meta, "caseInitiationDate"),
             "last_decision_date": first(meta, "caseLastDecisionDate"),
             "simplified": first(meta, "caseSimplifiedProcedure"),
             "regulation": first(meta, "caseRegulation"),
             "sectors": parse_sectors(meta),
+            "sector_labels_raw": [json.loads(s).get('label', '') for s in meta.get('caseSectors') or []],
             "decision_types": sorted(types),
             "outcome": outcome,
             "outcome_date": outcome_date,  # when the outcome became known (leakage guard)
@@ -141,6 +145,9 @@ def write_report(cases: pd.DataFrame, edges: pd.DataFrame, variants: dict[str, s
         "",
         "## Cases and graph",
         f"- Merger (M.) cases in export: {len(cases):,}",
+        f"- Participant sources: {cases['participant_source'].value_counts().to_dict()}",
+        "- Prefer caseCompanies; use slash-separated titles only when company metadata is empty.",
+        "- Original structured names and source sector labels are retained for audit.",
         f"- Date: {DATE_COLUMN}; cases without one (dropped from edges): {cases['date'].isna().sum():,}",
         f"- Cases with 0 / 1 / 2+ parsed companies: "
         f"{(cases['n_companies'] == 0).sum():,} / {(cases['n_companies'] == 1).sum():,} / "

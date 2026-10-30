@@ -1,5 +1,4 @@
 case_id,before,after,rule
-M.604,['ALBACOM'],"['ALBACOM', 'BT', 'BNL']",R3 manual
 (all cases),DANSK SUPERMARKET,DANSK SUPERMARKED,R4 manual alias
 (all cases),ZUERICH,ZURICH,R4 manual alias
 (all cases),VALOUREC,VALLOUREC,R4 manual alias
@@ -7,8 +6,14 @@ M.604,['ALBACOM'],"['ALBACOM', 'BT', 'BNL']",R3 manual
 (all cases),AMERIC HOME PRODUCTS,AMERICAN HOME PRODUCTS,R4 manual alias
 (all cases),CABLE + WIRELESS,CABLE & WIRELESS,R5 spelling variant
 (all cases),MERILL LYNCH,MERRILL LYNCH,R4 manual alias
+(all cases),BOC°,BOC,R5 spelling variant
 (all cases),ELF AQUITAINE°,ELF AQUITAINE,R5 spelling variant
+(all cases),AGA°,AGA,R5 spelling variant
+(all cases),SPRINT°,SPRINT,R5 spelling variant
+(all cases),DYNO°,DYNO,R5 spelling variant
+(all cases),NOVARTIS°,NOVARTIS,R5 spelling variant
 (all cases),KOHLBERG KRAVIS & ROBERTS,KOHLBERG KRAVIS ROBERTS,R4 manual alias
+(all cases),BOPP + REUTHER,BOPP & REUTHER,R5 spelling variant
 (all cases),PHILLIP MORRIS,PHILIP MORRIS,R4 manual alias
 (all cases),BANCO COMMERCIAL PORTUGUES,BANCO COMERCIAL PORTUGUES,R4 manual alias
 (all cases),VIAG INTERCOM,VIAG INTERKOM,R4 manual alias
@@ -42,22 +47,323 @@ M.604,['ALBACOM'],"['ALBACOM', 'BT', 'BNL']",R3 manual
 (all cases),KEMNA BAU ANDRAE,KEMNA BAU ANDREAE,R4 manual alias
 (all cases),BERTELSMAN,BERTELSMANN,R4 manual alias
 (all cases),KUEHNE + NAGEL DRINKFLOW LOGISTICS,KUEHNE + NAGEL DRINKSFLOW LOGISTICS,R4 manual alias
-(all cases),AP MOELLER-MAERSK,AP MOLLER MAERSK,R4 manual alias
+(all cases),AP MOELLER-MAERSK,AP MOLLER-MAERSK,R4 manual alias
 (all cases),DAEWOO SHIPBUILDING MARINE ENGINEERING,DAEWOO SHIPBUILDING & MARINE ENGINEERING,R4 manual alias
 (all cases),GROUP CREDIT AGRICOLE,GROUPE CREDIT AGRICOLE,R4 manual alias
 (all cases),RAFFEISENBANK INTERNATIONAL,RAIFFEISEN BANK INTERNATIONAL,R4 manual alias
 (all cases),INDUSTRIENS PENSIONFORSIKRING,INDUSTRIENS PENSIONSFORSIKRING,R4 manual alias
+M.517,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.1139,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1206,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1280,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.1319,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1437,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1349,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.1488,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1539,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1728,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.1728,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1765,KKR ASSOCIATES,(removed),R8 resolved CVC/KKR exclusion
+M.1755,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1840,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.1869,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.1876,KOHLBERG KRAVIS ROBERTS,(removed),R8 resolved CVC/KKR exclusion
+M.2184,KOHLBERG KRAVIS ROBERTS,(removed),R8 resolved CVC/KKR exclusion
+M.2248,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2240,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2391,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2187,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2465,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2787,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2847,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2932,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2930,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.2948,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.2956,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3034,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3057,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3142,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3160,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3259,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3278,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3331,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3437,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3454,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3526,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3517,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3532,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3549,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3563,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3564,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3638,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3705,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.3702,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3704,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3782,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3801,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3840,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3886,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3900,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3874,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3939,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3937,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.3961,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4022,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4040,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4118,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4118,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4066,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4216,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4361,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4449,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4397,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4478,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4529,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.4529,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4547,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4643,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4666,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4674,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4830,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4821,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4808,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4836,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4696,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.4850,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.4896,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.5026,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.5176,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5243,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5523,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5533,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.5687,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5708,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.5677,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5806,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.5801,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.5878,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5871,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.5814,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5891,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.5973,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6012,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6018,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6053,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6103,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6247,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6231,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6299,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6295,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6331,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6354,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6536,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6610,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6688,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6752,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6738,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6852,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6919,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6930,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6939,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.6906,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.6955,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7040,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7028,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7073,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7133,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7256,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7249,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7280,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7286,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.7321,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.7386,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7319,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7457,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7463,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7624,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7660,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7614,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.7690,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7699,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7723,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7751,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.7751,CVC CAPITAL PARTNERS SICAV-FIS,(removed),R8 resolved CVC/KKR exclusion
+M.7671,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7773,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7825,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7760,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7900,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.7907,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.7929,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.7914,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8022,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8107,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8108,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8051,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8184,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8272,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8317,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8325,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8349,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8353,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8369,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8352,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8417,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8427,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8428,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8454,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8462,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8531,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8542,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8561,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8573,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8593,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8620,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8640,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8655,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8675,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8706,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8715,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.8763,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8802,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.8975,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.8998,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9009,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9011,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9044,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.9059,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.9072,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9114,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9159,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.9200,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9218,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.9243,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9267,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9273,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.9431,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9463,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9519,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9520,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.9533,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9610,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.9748,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9833,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9864,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9895,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9899,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9906,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.9960,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10012,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10111,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10112,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10164,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10190,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10210,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10215,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10235,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10247,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10301,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10313,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10323,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10332,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10339,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10362,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10427,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10455,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10459,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10482,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10492,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10556,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10569,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10578,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10592,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10596,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10634,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10635,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10654,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10717,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10751,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10765,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10768,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10804,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10828,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10829,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.10846,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10851,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10878,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10904,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.10943,CVC CAPITAL PARTNERS,(removed),R8 resolved CVC/KKR exclusion
+M.10991,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11000,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11020,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11063,CVC CAPITAL,(removed),R8 resolved CVC/KKR exclusion
+M.11196,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11243,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11270,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11271,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11277,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11297,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11315,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11386,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11412,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11425,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11441,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11454,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11505,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11530,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11542,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11554,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11576,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11579,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11590,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11609,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11613,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11614,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11636,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11641,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11646,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11688,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11703,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11716,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11728,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11735,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11763,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11885,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11943,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11982,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.11985,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11986,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.11998,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12017,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12018,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12117,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12139,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.12191,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12191,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.12194,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12276,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.12315,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12328,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12363,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.12365,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.12382,CVC,(removed),R8 resolved CVC/KKR exclusion
+M.12427,KKR,(removed),R8 resolved CVC/KKR exclusion
+M.12479,CVC,(removed),R8 resolved CVC/KKR exclusion
 M.3484,JVCO,JVCO [M.3484],R7 generic placeholder
 M.4322,PORTFOLIO HOTELS,PORTFOLIO HOTELS [M.4322],R7 generic placeholder
 M.4660,PORTFOLIO HOTELS,PORTFOLIO HOTELS [M.4660],R7 generic placeholder
 M.4906,REAL ESTATE PORTFOLIO,REAL ESTATE PORTFOLIO [M.4906],R7 generic placeholder
 M.5221,HOLDCO,HOLDCO [M.5221],R7 generic placeholder
 M.5359,SPV,SPV [M.5359],R7 generic placeholder
+M.5498,BIDCO,BIDCO [M.5498],R7 generic placeholder
 M.5646,BIDCO,BIDCO [M.5646],R7 generic placeholder
 M.5688,COMPANIES,COMPANIES [M.5688],R7 generic placeholder
 M.5874,PORTFOLIO HOTELS,PORTFOLIO HOTELS [M.5874],R7 generic placeholder
+M.6330,REAL ESTATE PORTFOLIO,REAL ESTATE PORTFOLIO [M.6330],R7 generic placeholder
+M.6595,REAL ESTATE,REAL ESTATE [M.6595],R7 generic placeholder
 M.6955,BIDCO,BIDCO [M.6955],R7 generic placeholder
 M.7372,REAL ESTATE PORTFOLIO,REAL ESTATE PORTFOLIO [M.7372],R7 generic placeholder
+M.7372,PORTFOLIO,PORTFOLIO [M.7372],R7 generic placeholder
 M.7705,HOTEL PORTFOLIO,HOTEL PORTFOLIO [M.7705],R7 generic placeholder
 M.7791,PROPERTY PORTFOLIO,PROPERTY PORTFOLIO [M.7791],R7 generic placeholder
 M.7795,REAL ESTATE,REAL ESTATE [M.7795],R7 generic placeholder
