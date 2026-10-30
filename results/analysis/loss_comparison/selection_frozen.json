@@ -1,0 +1,7 @@
+{
+  "selected": {
+    "focal": "focal_a0.25_g1",
+    "weighted_ce": "weighted_ce_w1"
+  },
+  "rule": "validation hits100, hits500, hits1000, listed order"
+}

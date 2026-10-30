@@ -1,0 +1,128 @@
+{
+  "input_hash": "44802fd1a4148d440962703ad1033e6a6a4f93cc9ec6786ec1647111eba5c0fa",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "negative_ratio": 20,
+  "l2": 1e-05,
+  "settings": [
+    {
+      "name": "weighted_ce_w1",
+      "family": "weighted_ce",
+      "a_pos": 1.0,
+      "a_neg": 1.0,
+      "gamma": 0.0
+    },
+    {
+      "name": "weighted_ce_w5",
+      "family": "weighted_ce",
+      "a_pos": 5.0,
+      "a_neg": 1.0,
+      "gamma": 0.0
+    },
+    {
+      "name": "weighted_ce_w20",
+      "family": "weighted_ce",
+      "a_pos": 20.0,
+      "a_neg": 1.0,
+      "gamma": 0.0
+    },
+    {
+      "name": "weighted_ce_w50",
+      "family": "weighted_ce",
+      "a_pos": 50.0,
+      "a_neg": 1.0,
+      "gamma": 0.0
+    },
+    {
+      "name": "focal_a0.25_g1",
+      "family": "focal",
+      "a_pos": 0.25,
+      "a_neg": 0.75,
+      "gamma": 1.0
+    },
+    {
+      "name": "focal_a0.25_g2",
+      "family": "focal",
+      "a_pos": 0.25,
+      "a_neg": 0.75,
+      "gamma": 2.0
+    },
+    {
+      "name": "focal_a0.25_g5",
+      "family": "focal",
+      "a_pos": 0.25,
+      "a_neg": 0.75,
+      "gamma": 5.0
+    },
+    {
+      "name": "focal_a0.5_g1",
+      "family": "focal",
+      "a_pos": 0.5,
+      "a_neg": 0.5,
+      "gamma": 1.0
+    },
+    {
+      "name": "focal_a0.5_g2",
+      "family": "focal",
+      "a_pos": 0.5,
+      "a_neg": 0.5,
+      "gamma": 2.0
+    },
+    {
+      "name": "focal_a0.5_g5",
+      "family": "focal",
+      "a_pos": 0.5,
+      "a_neg": 0.5,
+      "gamma": 5.0
+    },
+    {
+      "name": "focal_a0.75_g1",
+      "family": "focal",
+      "a_pos": 0.75,
+      "a_neg": 0.25,
+      "gamma": 1.0
+    },
+    {
+      "name": "focal_a0.75_g2",
+      "family": "focal",
+      "a_pos": 0.75,
+      "a_neg": 0.25,
+      "gamma": 2.0
+    },
+    {
+      "name": "focal_a0.75_g5",
+      "family": "focal",
+      "a_pos": 0.75,
+      "a_neg": 0.25,
+      "gamma": 5.0
+    }
+  ],
+  "selected": {
+    "focal": "focal_a0.25_g1",
+    "weighted_ce": "weighted_ce_w1"
+  },
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ],
+  "elapsed_seconds": 708.5304107666016
+}
