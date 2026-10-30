@@ -1,0 +1,7 @@
+company_a,company_b,fusion_score,votes,observed,repeated,phase,year,models,method,rank,case_ids
+PSPIB,SEGRO,0.0491803278688524,3,True,True,test,2025,pair_memory+pair_mlp+shared_3yr,rrf,1,M.11917
+CINVEN,CVC,0.0471834376504573,3,True,True,test,2025,pair_memory+pair_mlp+shared_3yr,rrf,2,M.12191
+NBIM,PLD,0.039805132005893,3,True,True,test,2025,pair_memory+pair_mlp+shared_3yr,rrf,9,M.12084
+HPS,MDP,0.0325369075369075,3,True,True,test,2025,pair_memory+pair_mlp+shared_3yr,rrf,27,M.11869
+CVC,KKR,0.0225430597771023,2,True,True,test,2025,pair_memory+pair_mlp+shared_3yr,rrf,49,M.12191
+CINVEN,KKR,0.0169540229885057,2,True,True,test,2025,pair_memory+pair_mlp+shared_3yr,rrf,84,M.12191

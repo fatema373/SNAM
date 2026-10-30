@@ -1,0 +1,15 @@
+{
+  "selected": {
+    "any_occurrence": "tkatz",
+    "first_time": "sector_logistic"
+  },
+  "training": [
+    2010,
+    2019
+  ],
+  "validation": [
+    2020,
+    2022
+  ],
+  "selection": "mean full/broad AP, then top100 hits, then method name"
+}

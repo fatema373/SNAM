@@ -1,8 +1,8 @@
-"""Step 4: robustness check. Do the main results depend on removing CVC and KKR?
+"""Step 4: sensitivity check against the legacy CVC/KKR token-deletion rule.
 
-CVC and KKR are two of the biggest private-equity hubs. The main analysis removes them (rule R8,
-team decision); this step reruns the cleaning with R8 switched off, so they stay, and compares the
-key numbers of both networks.
+CVC and KKR are investment firms. The main analysis keeps their participant names intact.
+The legacy rule rewrites names as well as dropping CVC/KKR-only labels, so this is a
+comparison of preprocessing rules, not a clean exclusion of resolved investment firms.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes results/tables/robustness_cvc_kkr.csv          (key numbers, both networks)
@@ -73,11 +73,13 @@ def key_numbers(pairs: pd.DataFrame, nodes: pd.DataFrame, edges: pd.DataFrame) -
         "communities (Louvain)": len(groups),
         "modularity": round(q, 3),
         "top 3 brokers (betweenness)": ", ".join(btw.sort_values(ascending=False, kind="stable").index[:3]),
-        "coverage of new pairs 2015-2025": round(feas["pooled coverage 2015-2025"], 3),
-        "positives in 2025": feas["positives in 2025 (final test year)"],
-        "positives sharing a neighbour": round(feas["pooled common-neighbour share 2015-2025"], 3),
-        "positives in the same component": round(feas["pooled same-component share 2015-2025"], 3),
-        "positives involving a hub": round(feas[f"pooled hub share (>= {feasibility.HUB_CASES} prior cases) 2015-2025"], 3),
+        "coverage of new pairs 1991-2026 (2026 partial)": round(feas["pooled coverage, all available target years"], 3),
+        "coverage of new pairs 1991-2025 (complete years)": round(feas["pooled coverage, all complete target years"], 3),
+        "positives in 2025": feas["positives in 2025 (complete year)"],
+        "positives in 2026 (partial)": feas["positives in 2026 (partial year)"],
+        "positives sharing a neighbour (1991-2026)": round(feas["pooled common-neighbour share, all available target years"], 3),
+        "positives in the same component (1991-2026)": round(feas["pooled same-component share, all available target years"], 3),
+        "positives involving a hub (1991-2026)": round(feas[f"pooled hub share (>= {feasibility.HUB_CASES} prior cases), all available target years"], 3),
     }
 
 
@@ -86,7 +88,8 @@ def main():
     aliases = pd.read_csv(clean_data.ALIASES).set_index("variant")["canonical"].to_dict()
 
     results, cleaned = {}, {}
-    for label, remove in [("without CVC and KKR (main)", True), ("with CVC and KKR", False)]:
+    for label, remove in [("intact participant names (main)", False),
+                          ("legacy R8 token deletion (sensitivity)", True)]:
         cases, _, _ = clean_data.clean_cases(raw, aliases, remove_cvc_kkr=remove)
         edges, pairs, nodes = clean_data.build_tables(cases)
         results[label] = key_numbers(pairs, nodes, edges)
@@ -109,15 +112,16 @@ def main():
     table.to_csv(TABLES / "robustness_cvc_kkr.csv")
     single.to_csv(TABLES / "r8_single_company_cases.csv", index=False)
     report = "\n".join([
-        "# Robustness check: with and without CVC and KKR",
+        "# Sensitivity to the legacy CVC/KKR preprocessing rule",
         "",
-        "The main analysis removes CVC and KKR (rule R8): a company named only CVC or KKR leaves every",
-        "case, and the word is deleted from other names. The comparison keeps them; same cleaning otherwise.",
+        "The main analysis preserves CVC/KKR participant names. The legacy comparison drops CVC/KKR-only",
+        "labels and deletes these tokens inside other names. This changes identities; it is not a resolved-entity exclusion.",
+        "Structural measures use 1990-2026 (2026 partial); prediction counts start in 1991 with 1990 as history.",
         f"Average path from {PATH_SOURCES} sampled sources and betweenness from {BETWEENNESS_SAMPLE}, seed {SEED}.",
         "",
         table.to_markdown(),
         "",
-        f"Without CVC and KKR, {len(single)} cases are left with a single company "
+        f"Under legacy R8, {len(single)} cases are left with a single participant "
         "(listed in results/tables/r8_single_company_cases.csv).",
         "",
     ])

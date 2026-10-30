@@ -1,0 +1,4 @@
+task,previously_linked,predictions,hits
+any_occurrence,False,4,0
+any_occurrence,True,296,21
+first_time,False,300,3

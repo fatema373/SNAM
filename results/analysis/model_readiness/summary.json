@@ -1,0 +1,28 @@
+{
+  "complete_cases": 9979,
+  "complete_participants": 13833,
+  "all_cases": 10169,
+  "all_participants": 14072,
+  "all_unique_pairs": 20146,
+  "complete_unique_pairs": 19664,
+  "one_case_participants": 10718,
+  "two_plus_case_participants": 3115,
+  "five_plus_case_participants": 690,
+  "ten_plus_case_participants": 233,
+  "one_case_share": 0.7748138509361672,
+  "max_participants_per_case": 9,
+  "single_participant_cases": 55,
+  "three_plus_participant_cases": 3653,
+  "total_pair_case_instances": 20666,
+  "top_one_percent_case_count": 100,
+  "top_one_percent_pair_instance_share": 0.06842156198587052,
+  "node_types": {
+    "firm": 13652,
+    "asset": 420
+  },
+  "source_sha256": {
+    "cases_clean.parquet": "1501290fe9d5a84aebaa3b7e1d818ec632722e72da6628e9e4245a791812c030",
+    "case_company_edges_clean.parquet": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951",
+    "company_nodes_clean.parquet": "d6fe247d9367074e826d6b59a31ccb7b1da1d9e2886aed958e3db51d54fcd936"
+  }
+}

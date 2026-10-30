@@ -21,14 +21,15 @@ before analysing it):
       ("ABN-AMRO" = "ABN AMRO", "THYSSEN KRUPP" = "THYSSENKRUPP").
   R6  Flag (not drop) carve-out targets such as "CERTAIN ASSETS OF PFIZER" or
       "ABB HIGH VOLTAGE CABLE BUSINESS" as node_type = "asset". They are real
-      participants but, by construction, can never appear in a second case.
+      participants; repeated asset labels require identity review.
   R7  Make generic placeholders case-specific: "HOTEL PORTFOLIO", "REAL ESTATE",
       "BIDCO" ... name a different object in every case, so one shared node would
       create false links between unrelated deals.
-  R8  Remove CVC and KKR (team decision; REMOVE_CVC_KKR = True). A name that is only
+  R8  Legacy comparison only (REMOVE_CVC_KKR = False in the main run). A name that is only
       "CVC" or "KKR" is taken out of every case; in any other name the word is deleted
       ("CVC CAPITAL PARTNERS" -> "CAPITAL PARTNERS", "PERMIRA-KKR" -> "PERMIRA"). "CVCI" is
-      a different word. src/robustness.py compares with the network that keeps them.
+      a different word. This rewrites identities and is NOT recommended cleaning.
+      src/robustness.py retains it only to show the effect of the earlier rule.
 
 Reads  data/processed/cases.parquet, config/cleaning_aliases.csv
 Writes data/processed/cases_clean.parquet
@@ -77,8 +78,9 @@ GENERIC_WORDS = {
 KEEP_AS_FIRM = {"REAL"}  # "REAL" hypermarkets (Metro group) is a real firm
 
 # R8: the words CVC and KKR (not inside another word such as "CVCI").
-# On for the main analysis (team decision); src/robustness.py runs the pipeline both ways.
-REMOVE_CVC_KKR = True
+# Preserve investment-firm names in the main analysis. Token deletion is retained
+# only as an explicitly selected legacy sensitivity comparison, not entity resolution.
+REMOVE_CVC_KKR = False
 CVC_KKR = re.compile(r"(?<![A-Z0-9&])(?:CVC|KKR)(?![A-Z0-9])")
 
 

@@ -1,0 +1,129 @@
+{
+  "input_sha256": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951",
+  "selected": {
+    "any_occurrence": "uniform_C001",
+    "first_time": "uniform_C1"
+  },
+  "rank_threshold_K": {
+    "first_time": 250,
+    "any_occurrence": 250
+  },
+  "configs": [
+    [
+      "uniform_C1",
+      "uniform",
+      1.0
+    ],
+    [
+      "uniform_C001",
+      "uniform",
+      0.01
+    ],
+    [
+      "mixed_C1",
+      "mixed",
+      1.0
+    ],
+    [
+      "mixed_C001",
+      "mixed",
+      0.01
+    ]
+  ],
+  "selection": "mean full-candidate validation AP, then top100 hits, then smaller C",
+  "initial_training_targets": [
+    1991,
+    2019
+  ],
+  "validation_targets": [
+    2020,
+    2022
+  ],
+  "in_sample_diagnostic_targets": [
+    2018,
+    2019
+  ],
+  "refit_targets": [
+    1991,
+    2022
+  ],
+  "test_targets": [
+    2023,
+    2025
+  ],
+  "seed": 42,
+  "features": [
+    "log_min_cases",
+    "log_max_cases",
+    "log_min_recent5_cases",
+    "log_max_recent5_cases",
+    "log_min_degree",
+    "log_max_degree",
+    "log_min_gap",
+    "log_max_gap",
+    "log_common_neighbors",
+    "log_pair_cases",
+    "pair_recency"
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "coefficients": {
+    "first_time:uniform_C1": {
+      "coef": [
+        1.290952388918307,
+        0.3556043286733759,
+        -0.04764060770216348,
+        0.574714810925752,
+        0.6801562263885145,
+        0.6271728387107296,
+        -0.4694284880408749,
+        -0.7132858518250029,
+        2.899318034146137,
+        0.0,
+        0.0
+      ],
+      "intercept": -5.261101125812607
+    },
+    "any_occurrence:uniform_C1": {
+      "coef": [
+        1.320559772825155,
+        0.33912091358481394,
+        0.03705492212246482,
+        0.6119359279907077,
+        0.612360282379937,
+        0.5868937370075835,
+        -0.4076351614016863,
+        -0.7070395182451064,
+        2.3190440711284,
+        4.780759310617012,
+        1.3761200798356914
+      ],
+      "intercept": -5.491905010048672
+    },
+    "any_occurrence:uniform_C001": {
+      "coef": [
+        1.2683862739302891,
+        0.38233886313066073,
+        0.16793843553361268,
+        0.6130097060641705,
+        0.622827903970836,
+        0.5397849674165554,
+        -0.373973769063384,
+        -0.6154535524770045,
+        2.2671680427429184,
+        4.467746051069621,
+        1.687787658951961
+      ],
+      "intercept": -5.690477612157154
+    }
+  },
+  "imported_simple_baselines": {
+    "source": "results/analysis/initial_temporal_model",
+    "input_sha256": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951",
+    "original_logistic_metrics_reproduced": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "selected": {
+    "models": "pair_memory+pair_mlp+shared_3yr",
+    "method": "rrf"
+  },
+  "depth": 1000,
+  "rule": "validation hits100, hits500, fewer components, RRF/Borda/vote order, alphabetical models"
+}

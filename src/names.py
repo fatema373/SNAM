@@ -32,6 +32,9 @@ _PAREN = re.compile(r"\([^)]*\)?")          # "(II)", "(SEE ECSC.1336)", unclose
 _BALANCED_PAREN = re.compile(r"\([^()]*\)")  # innermost "(...)", removed repeatedly for nesting
 _TRAILING_JV = re.compile(r"^JV\s+|\s+JV$")
 _INITIALS = re.compile(r"\b(?:[A-Z] )+[A-Z]\b")  # "A P MOLLER" -> "AP MOLLER"
+# A/S is a legal suffix, so its internal slash is not a participant separator.
+# Match the suffix only at the end of a title part; leave ordinary slashes alone.
+_SLASH_LEGAL_SUFFIX = re.compile(r"(?<=\s)A/S(?=\s*(?:/|$))", re.IGNORECASE)
 
 # Typographic quotes and dashes -> ASCII, so "SOTHEBY’S" matches "SOTHEBY'S".
 _TYPOGRAPHIC = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-"})
@@ -89,10 +92,12 @@ def parse_title(title: str, aliases: dict[str, str] | None = None) -> list[str]:
     """Split a case title into distinct canonical company names, in title order.
 
     Parentheticals go before the split: "DEKRA (IV/35271)" would otherwise yield "35271)".
+    Protect A/S as AS before splitting; normalise() then strips the legal suffix.
     """
     aliases = aliases or {}
     names = []
-    for part in strip_parens(title).split("/"):
+    title = _SLASH_LEGAL_SUFFIX.sub("AS", strip_parens(title))
+    for part in title.split("/"):
         name = normalise(part)
         name = aliases.get(name, name)
         if name and name not in names:

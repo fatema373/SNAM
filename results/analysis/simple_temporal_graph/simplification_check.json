@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-30",
+  "top100_random_comparisons": 100,
+  "windows": [
+    {
+      "window": 1,
+      "reported_metrics_identical": true,
+      "ranked_pairs_labels_identical": true,
+      "max_retrained_score_difference": 2.1457672119140625e-06,
+      "fixed_checkpoint_graphs_identical": true,
+      "fixed_checkpoint_all_company_states_identical": true,
+      "fixed_checkpoint_2000_pair_scores_identical": true
+    },
+    {
+      "window": 3,
+      "reported_metrics_identical": true,
+      "ranked_pairs_labels_identical": true,
+      "max_retrained_score_difference": 2.86102294921875e-06,
+      "fixed_checkpoint_graphs_identical": true,
+      "fixed_checkpoint_all_company_states_identical": true,
+      "fixed_checkpoint_2000_pair_scores_identical": true
+    }
+  ],
+  "raw_copy_matches_original": true,
+  "case_hash_unchanged": true,
+  "project_update_links_valid": true
+}

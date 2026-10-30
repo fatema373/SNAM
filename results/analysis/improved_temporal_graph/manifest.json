@@ -1,0 +1,80 @@
+{
+  "input_hashes": {
+    "cases_clean.parquet": "1501290fe9d5a84aebaa3b7e1d818ec632722e72da6628e9e4245a791812c030",
+    "case_company_edges_clean.parquet": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951"
+  },
+  "configs": [
+    {
+      "name": "shared_1yr",
+      "encoder": "shared",
+      "window": 1,
+      "pair_features": true,
+      "negatives": "uniform"
+    },
+    {
+      "name": "shared_3yr",
+      "encoder": "shared",
+      "window": 3,
+      "pair_features": true,
+      "negatives": "uniform"
+    },
+    {
+      "name": "relational_1yr",
+      "encoder": "relational",
+      "window": 1,
+      "pair_features": true,
+      "negatives": "uniform"
+    },
+    {
+      "name": "relational_3yr",
+      "encoder": "relational",
+      "window": 3,
+      "pair_features": true,
+      "negatives": "uniform"
+    },
+    {
+      "name": "relational_no_pair",
+      "encoder": "relational",
+      "window": 3,
+      "pair_features": false,
+      "negatives": "uniform"
+    },
+    {
+      "name": "relational_mixed",
+      "encoder": "relational",
+      "window": 3,
+      "pair_features": true,
+      "negatives": "mixed"
+    },
+    {
+      "name": "pair_mlp",
+      "encoder": "pair",
+      "window": 0,
+      "pair_features": true,
+      "negatives": "uniform"
+    }
+  ],
+  "selected_graph": "shared_3yr",
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation": [
+    2020,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test": 2025,
+  "epochs": 25,
+  "hidden": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "negative_ratio": 20,
+  "seed": 42,
+  "feature_policy": "annual graph sequences plus cumulative historical company/pair features; fitting-only scaling",
+  "selection": "validation top100 hits, top500 hits, fewer parameters, shorter window, name",
+  "comparison": "same supervised target years and uniform fitting pairs except explicit mixed-negative variant"
+}

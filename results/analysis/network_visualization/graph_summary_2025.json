@@ -1,0 +1,76 @@
+{
+  "year": 2025,
+  "cases": 9979,
+  "participants": 13833,
+  "links": 19664,
+  "components": 1534,
+  "isolates": 37,
+  "largest_component": 9642,
+  "density": 0.00020554196495024493,
+  "detail_nodes": 197,
+  "detail_edges": 343,
+  "detail_hub": "KKR",
+  "input_sha256": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951",
+  "top_degree": [
+    {
+      "company": "KKR",
+      "degree": 196
+    },
+    {
+      "company": "CVC",
+      "degree": 192
+    },
+    {
+      "company": "GOLDMAN SACHS",
+      "degree": 181
+    },
+    {
+      "company": "ALLIANZ",
+      "degree": 95
+    },
+    {
+      "company": "CINVEN",
+      "degree": 92
+    },
+    {
+      "company": "CPPIB",
+      "degree": 88
+    },
+    {
+      "company": "MITSUBISHI",
+      "degree": 85
+    },
+    {
+      "company": "OTPP",
+      "degree": 82
+    },
+    {
+      "company": "TPG",
+      "degree": 82
+    },
+    {
+      "company": "PERMIRA",
+      "degree": 76
+    },
+    {
+      "company": "CDPQ",
+      "degree": 68
+    },
+    {
+      "company": "BCI",
+      "degree": 50
+    },
+    {
+      "company": "GIP",
+      "degree": 46
+    },
+    {
+      "company": "PAI PARTNERS",
+      "degree": 45
+    },
+    {
+      "company": "TELEFONICA",
+      "degree": 43
+    }
+  ]
+}

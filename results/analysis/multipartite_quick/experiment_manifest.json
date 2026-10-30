@@ -1,0 +1,44 @@
+{
+  "input_sha256": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951",
+  "case_sha256": "1501290fe9d5a84aebaa3b7e1d818ec632722e72da6628e9e4245a791812c030",
+  "windows": [
+    1,
+    3
+  ],
+  "training_targets": [
+    2013,
+    2022
+  ],
+  "test_target": 2025,
+  "C_by_task": {
+    "first_time": 1.0,
+    "any_occurrence": 0.01
+  },
+  "features": [
+    "log_min_cases",
+    "log_max_cases",
+    "log_min_recent5_cases",
+    "log_max_recent5_cases",
+    "log_min_degree",
+    "log_max_degree",
+    "log_min_gap",
+    "log_max_gap",
+    "log_common_neighbors",
+    "log_pair_cases",
+    "pair_recency",
+    "embedding_cosine",
+    "embedding_dot",
+    "embedding_distance_squared",
+    "log_min_embedding_norm",
+    "log_max_embedding_norm",
+    "sector_cosine",
+    "regulation_cosine",
+    "log_shared_sector_codes"
+  ],
+  "seed": 42,
+  "svd_rank_max": 32,
+  "legal_basis": "raw field entirely empty; caseRegulation used as explicit proxy",
+  "section": "economic sector codes",
+  "representation": "four typed partitions; normalized case-attribute incidence SVD plus shared-attribute paths",
+  "evaluation": "all known-pair candidates; first-time excludes all historical links; reused exploratory year"
+}

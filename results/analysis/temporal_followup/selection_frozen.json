@@ -1,0 +1,11 @@
+{
+  "configs": {
+    "any_occurrence": "uniform_C001",
+    "first_time": "uniform_C1"
+  },
+  "rank_threshold_K": {
+    "first_time": 250,
+    "any_occurrence": 250
+  },
+  "selection_uses": "2020-2022 full-candidate validation only"
+}

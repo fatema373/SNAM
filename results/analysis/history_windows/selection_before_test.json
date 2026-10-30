@@ -1,0 +1,7 @@
+{
+  "selected_windows": {
+    "first_time": 10,
+    "any_occurrence": 5
+  },
+  "rule": "mean validation AP, then hits@100, then shorter window"
+}

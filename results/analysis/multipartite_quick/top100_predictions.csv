@@ -1,0 +1,801 @@
+year,window,task,method,rank,company_a,company_b,score,observed_next_year,previously_linked
+2025,1,first_time,company_only,1,KKR,TA ASSOCIATES,13.544581714519403,False,False
+2025,1,first_time,company_only,2,CINVEN,NORDIC CAPITAL,13.510167584960215,False,False
+2025,1,first_time,company_only,3,CD & R,CINVEN,12.880787186161761,False,False
+2025,1,first_time,company_only,4,BLACKSTONE,CD & R,12.194672507583533,False,False
+2025,1,first_time,company_only,5,CVC,OTPP,12.134059517531444,False,False
+2025,1,first_time,company_only,6,CVC,FIREBIRD,11.759110501924148,False,False
+2025,1,first_time,company_only,7,CVC,POLICY EXPERT,11.759110501924148,False,False
+2025,1,first_time,company_only,8,DIF,OCEAN YIELD,11.514668891031796,False,False
+2025,1,first_time,company_only,9,CVC,MACQUARIE,11.210212895977712,False,False
+2025,1,first_time,company_only,10,CD & R,EFMS,10.913833533079316,False,False
+2025,1,first_time,company_only,11,CVC,STONE POINT,10.878947589728261,False,False
+2025,1,first_time,company_only,12,FRANCISCO PARTNERS,MACQUARIE,10.696061375403294,False,False
+2025,1,first_time,company_only,13,MACQUARIE,NOVO,10.696061375403294,False,False
+2025,1,first_time,company_only,14,CVC,TA ASSOCIATES,10.302074563764597,False,False
+2025,1,first_time,company_only,15,CINVEN,EMMA,10.292626917657628,False,False
+2025,1,first_time,company_only,16,CINVEN,HARGREAVES LANSDOWN,10.26009220149443,False,False
+2025,1,first_time,company_only,17,CD & R,NORDIC CAPITAL,10.205890252733823,False,False
+2025,1,first_time,company_only,18,CARLYLE,FRANCISCO PARTNERS,10.169915136824741,False,False
+2025,1,first_time,company_only,19,CARLYLE,NOVO,10.169915136824741,False,False
+2025,1,first_time,company_only,20,ENGIE,TA ASSOCIATES,9.978636381466718,False,False
+2025,1,first_time,company_only,21,BLACKSTONE,ENGIE,9.948926538523496,False,False
+2025,1,first_time,company_only,22,BLACKSTONE,OTPP,9.948926538523496,False,False
+2025,1,first_time,company_only,23,KKR,MACQUARIE,9.926558220629833,False,False
+2025,1,first_time,company_only,24,CD & R,EMMA,9.57396878820154,False,False
+2025,1,first_time,company_only,25,CVC,DIGITALBRIDGE,9.560228540604193,False,False
+2025,1,first_time,company_only,26,APOLLO,KKR,9.450079345803934,False,False
+2025,1,first_time,company_only,27,CINVEN,MACQUARIE,9.368305236583538,False,False
+2025,1,first_time,company_only,28,CD & R,PLATINUM IVY,9.29319262437474,False,False
+2025,1,first_time,company_only,29,CDPQ,NORDIC CAPITAL,9.2045477242421,False,False
+2025,1,first_time,company_only,30,FRANCISCO PARTNERS,NOVO,9.15895372446737,False,False
+2025,1,first_time,company_only,31,APOLLO,CINVEN,9.128699116890392,False,False
+2025,1,first_time,company_only,32,SILVER LAKE,SWISS LIFE,9.049238689474409,False,False
+2025,1,first_time,company_only,33,SWISS LIFE,VANTAGE EMEA,9.049238689474409,False,False
+2025,1,first_time,company_only,34,CVC,MSC,8.96214725409157,False,False
+2025,1,first_time,company_only,35,CVC,SWISS LIFE,8.96214725409157,False,False
+2025,1,first_time,company_only,36,BLACKSTONE,KKR,8.961022246453881,False,False
+2025,1,first_time,company_only,37,APOLLO,MACQUARIE,8.900212110103777,False,False
+2025,1,first_time,company_only,38,ENGIE,OTPP,8.816812149423754,False,False
+2025,1,first_time,company_only,39,CINVEN,TA ASSOCIATES,8.803056263334879,False,False
+2025,1,first_time,company_only,40,ARES,TA ASSOCIATES,8.723524453663535,False,False
+2025,1,first_time,company_only,41,GTCR,TA ASSOCIATES,8.723524453663535,False,False
+2025,1,first_time,company_only,42,ADH,CVC,8.711364740694139,False,False
+2025,1,first_time,company_only,43,ADRILL,CVC,8.711364740694139,False,False
+2025,1,first_time,company_only,44,CVC,EFMS,8.711364740694139,False,False
+2025,1,first_time,company_only,45,BLACKSTONE,CINVEN,8.63964201754034,False,False
+2025,1,first_time,company_only,46,ADVANZ PHARMA,CVC,8.633201620668224,False,False
+2025,1,first_time,company_only,47,AISE,CVC,8.633201620668224,False,False
+2025,1,first_time,company_only,48,CVC,EXCLUSIVE NETWORKS,8.633201620668224,False,False
+2025,1,first_time,company_only,49,CVC,FRESSNAPF,8.633201620668224,False,False
+2025,1,first_time,company_only,50,CVC,MAX MATTHIESSEN,8.633201620668224,False,False
+2025,1,first_time,company_only,51,CVC,R1 RCM,8.633201620668224,False,False
+2025,1,first_time,company_only,52,CVC,TOWERBROOK CAPITAL PARTNERS,8.633201620668224,False,False
+2025,1,first_time,company_only,53,CVC,TRUIST INSURANCE,8.633201620668224,False,False
+2025,1,first_time,company_only,54,TA,TPG,8.625296043933373,False,False
+2025,1,first_time,company_only,55,DIGITALBRIDGE,NBIM,8.620225401499082,False,False
+2025,1,first_time,company_only,56,CARLYLE,KKR,8.584146813762803,False,False
+2025,1,first_time,company_only,57,DBR,WPC,8.556388495369326,False,False
+2025,1,first_time,company_only,58,EMMA,NORDIC CAPITAL,8.527032259935087,False,False
+2025,1,first_time,company_only,59,DIGITALBRIDGE,KKR,8.382590469088019,False,False
+2025,1,first_time,company_only,60,APOLLO,TA ASSOCIATES,8.33496313685512,False,False
+2025,1,first_time,company_only,61,APOLLO,BLACKSTONE,8.305253293911896,False,False
+2025,1,first_time,company_only,62,CINVEN,TPG,8.262766584849262,False,False
+2025,1,first_time,company_only,63,CD & R,MACQUARIE,8.232154957104164,False,False
+2025,1,first_time,company_only,64,APOLLO,CD & R,8.126253240262338,False,False
+2025,1,first_time,company_only,65,ADNOC,CVC,8.079443276161856,False,False
+2025,1,first_time,company_only,66,CVC,UNICREDIT,8.079443276161856,False,False
+2025,1,first_time,company_only,67,CINVEN,DIGITALBRIDGE,8.061210240174475,False,False
+2025,1,first_time,company_only,68,MACQUARIE,TPG,8.034279578062646,False,False
+2025,1,first_time,company_only,69,CVC,EDF,8.003421460348646,False,False
+2025,1,first_time,company_only,70,CVC,FRANCISCO PARTNERS,8.003421460348646,False,False
+2025,1,first_time,company_only,71,CVC,ICG,8.003421460348646,False,False
+2025,1,first_time,company_only,72,CVC,NOVO,8.003421460348646,False,False
+2025,1,first_time,company_only,73,BLACKSTONE,TA ASSOCIATES,7.983237181905331,False,False
+2025,1,first_time,company_only,74,OTPP,PLATINUM IVY,7.956748931020099,False,False
+2025,1,first_time,company_only,75,ALTER DOMUS,CVC,7.871706088361063,False,False
+2025,1,first_time,company_only,76,BARENTZ,CVC,7.871706088361063,False,False
+2025,1,first_time,company_only,77,CVC,IDEALISTA,7.871706088361063,False,False
+2025,1,first_time,company_only,78,CVC,OPELLA,7.871706088361063,False,False
+2025,1,first_time,company_only,79,CVC,VITAMIN WELL COMPANIES,7.871706088361063,False,False
+2025,1,first_time,company_only,80,DIGITALBRIDGE,MACQUARIE,7.83272323338786,False,False
+2025,1,first_time,company_only,81,CD & R,TA ASSOCIATES,7.804237128255773,False,False
+2025,1,first_time,company_only,82,KKR,MSC,7.784509182575396,False,False
+2025,1,first_time,company_only,83,KKR,SWISS LIFE,7.784509182575396,False,False
+2025,1,first_time,company_only,84,APOLLO,DIGITALBRIDGE,7.726821516546032,False,False
+2025,1,first_time,company_only,85,CLEARLAKE,CVC,7.713914295260461,False,False
+2025,1,first_time,company_only,86,CVC,ENGIE,7.713914295260461,False,False
+2025,1,first_time,company_only,87,CVC,TRAFIGURA,7.713914295260461,False,False
+2025,1,first_time,company_only,88,CDPQ,STONE POINT,7.659928631350732,False,False
+2025,1,first_time,company_only,89,CDPQ,VISTA,7.659928631350732,False,False
+2025,1,first_time,company_only,90,EMMA,PLATINUM IVY,7.614334631576002,False,False
+2025,1,first_time,company_only,91,PERMIRA,STONE POINT,7.614334631576002,False,False
+2025,1,first_time,company_only,92,TA ASSOCIATES,TPG,7.606361749214253,False,False
+2025,1,first_time,company_only,93,ARES,ENGIE,7.561700221620571,False,False
+2025,1,first_time,company_only,94,CARLYLE,CD & R,7.544108455393175,False,False
+2025,1,first_time,company_only,95,ADH,KKR,7.5337266691779625,False,False
+2025,1,first_time,company_only,96,ADRILL,KKR,7.5337266691779625,False,False
+2025,1,first_time,company_only,97,EFMS,KKR,7.5337266691779625,False,False
+2025,1,first_time,company_only,98,CARLYLE,TPG,7.5081333394840915,False,False
+2025,1,first_time,company_only,99,CINVEN,MSC,7.463128953661853,False,False
+2025,1,first_time,company_only,100,CINVEN,SWISS LIFE,7.463128953661853,False,False
+2025,1,first_time,multipartite,1,CD & R,CINVEN,18.69921835902066,False,False
+2025,1,first_time,multipartite,2,KKR,TA ASSOCIATES,17.729923893903912,False,False
+2025,1,first_time,multipartite,3,CINVEN,NORDIC CAPITAL,17.701891616060887,False,False
+2025,1,first_time,multipartite,4,CARLYLE,FRANCISCO PARTNERS,17.414975579862244,False,False
+2025,1,first_time,multipartite,5,GTCR,TA ASSOCIATES,17.364601046210428,False,False
+2025,1,first_time,multipartite,6,CVC,TA ASSOCIATES,17.011049819207905,False,False
+2025,1,first_time,multipartite,7,BLACKSTONE,CD & R,16.06749038159873,False,False
+2025,1,first_time,multipartite,8,SILVER LAKE,SWISS LIFE,15.082503763298451,False,False
+2025,1,first_time,multipartite,9,SWISS LIFE,VANTAGE EMEA,15.082503763298451,False,False
+2025,1,first_time,multipartite,10,FRANCISCO PARTNERS,MACQUARIE,14.801930163668356,False,False
+2025,1,first_time,multipartite,11,CARLYLE,INSIGHT PARTNERS,14.622969166172783,False,False
+2025,1,first_time,multipartite,12,CARLYLE,TRICENTIS,14.622969166172783,False,False
+2025,1,first_time,multipartite,13,CVC,FRANCISCO PARTNERS,14.605034036245424,False,False
+2025,1,first_time,multipartite,14,CINVEN,TA ASSOCIATES,14.537240338700911,False,False
+2025,1,first_time,multipartite,15,LGP,TA ASSOCIATES,14.211343172931919,False,False
+2025,1,first_time,multipartite,16,REDSAIL,TA ASSOCIATES,14.211343172931919,False,False
+2025,1,first_time,multipartite,17,BLACKSTONE,ENGIE,14.085315790308254,False,False
+2025,1,first_time,multipartite,18,DIF,OCEAN YIELD,14.002949012783985,False,False
+2025,1,first_time,multipartite,19,CD & R,NORDIC CAPITAL,13.998778542932108,False,False
+2025,1,first_time,multipartite,20,CVC,EURAZEO,13.887887146399322,False,False
+2025,1,first_time,multipartite,21,CARLYLE,NOVO,13.529665201540539,False,False
+2025,1,first_time,multipartite,22,BLACKSTONE,OTPP,13.379626351770618,False,False
+2025,1,first_time,multipartite,23,DBR,WPC,13.224206387823525,False,False
+2025,1,first_time,multipartite,24,CVC,FIREBIRD,13.111055391877931,False,False
+2025,1,first_time,multipartite,25,CVC,POLICY EXPERT,13.111055391877931,False,False
+2025,1,first_time,multipartite,26,CVC,GTCR,13.010588367517112,False,False
+2025,1,first_time,multipartite,27,DIGITALBRIDGE,MACQUARIE,12.800521827370044,False,False
+2025,1,first_time,multipartite,28,TA ASSOCIATES,TPG,12.658167337241593,False,False
+2025,1,first_time,multipartite,29,CVC,DIGITALBRIDGE,12.622565495128264,False,False
+2025,1,first_time,multipartite,30,FRANCISCO PARTNERS,SER,12.588891253399366,False,False
+2025,1,first_time,multipartite,31,CINVEN,MACQUARIE,12.559117701773005,False,False
+2025,1,first_time,multipartite,32,AUSTRALIANSUPER,INFRABRIDGE INVESTORS NILE,12.547412497377884,False,False
+2025,1,first_time,multipartite,33,DIGITALBRIDGE,NBIM,12.528652268072538,False,False
+2025,1,first_time,multipartite,34,BLACKSTONE,EFMS,12.493342131474835,False,False
+2025,1,first_time,multipartite,35,CVC,OTPP,12.473686290232997,False,False
+2025,1,first_time,multipartite,36,AISE,CVC,12.368010570601037,False,False
+2025,1,first_time,multipartite,37,CVC,FRESSNAPF,12.368010570601037,False,False
+2025,1,first_time,multipartite,38,CVC,EXCLUSIVE NETWORKS,12.336273446143469,False,False
+2025,1,first_time,multipartite,39,PLD,SWISS LIFE,12.262491542632532,False,False
+2025,1,first_time,multipartite,40,ROSSTAL ASSET,SWISS LIFE,12.262491542632532,False,False
+2025,1,first_time,multipartite,41,SEHNDE ASSET,SWISS LIFE,12.262491542632532,False,False
+2025,1,first_time,multipartite,42,CINVEN,FRANCISCO PARTNERS,12.252281522449454,False,False
+2025,1,first_time,multipartite,43,MACQUARIE,SWISS LIFE,12.217412186847938,False,False
+2025,1,first_time,multipartite,44,FOXPOST,PACKETA,12.200152899395636,False,False
+2025,1,first_time,multipartite,45,CVC,SWISS LIFE,12.118171003358057,False,False
+2025,1,first_time,multipartite,46,BLACKSTONE,KKR,12.103607493865326,False,False
+2025,1,first_time,multipartite,47,TA,TPG,12.073874380896594,False,False
+2025,1,first_time,multipartite,48,MAILSTEP,PACKETA,11.968984750663008,False,False
+2025,1,first_time,multipartite,49,FOXPOST,MAILSTEP,11.968983953453353,False,False
+2025,1,first_time,multipartite,50,BLACKSTONE,CINVEN,11.92330442546169,False,False
+2025,1,first_time,multipartite,51,GTCR,SER,11.906936779887495,False,False
+2025,1,first_time,multipartite,52,CVC,TIKEHAU CAPITAL,11.900552732515504,False,False
+2025,1,first_time,multipartite,53,SWISS LIFE,TPG,11.81649113621113,False,False
+2025,1,first_time,multipartite,54,CVC,IDEALISTA,11.79471116660612,False,False
+2025,1,first_time,multipartite,55,BLACKSTONE,TA ASSOCIATES,11.761220423547424,False,False
+2025,1,first_time,multipartite,56,GORDON,TUBACEX,11.738779384498308,False,False
+2025,1,first_time,multipartite,57,CINVEN,TPG,11.704409903127445,False,False
+2025,1,first_time,multipartite,58,AUSTRALIANSUPER,NBIM,11.699674212834335,False,False
+2025,1,first_time,multipartite,59,DIGITALBRIDGE,KKR,11.669281033207199,False,False
+2025,1,first_time,multipartite,60,CINVEN,EURAZEO,11.647761110864241,False,False
+2025,1,first_time,multipartite,61,CARLYLE,KKR,11.581778591187998,False,False
+2025,1,first_time,multipartite,62,CORROHEALTH,TA ASSOCIATES,11.558004082742908,False,False
+2025,1,first_time,multipartite,63,PATIENT SQUARE,TA ASSOCIATES,11.558004082742908,False,False
+2025,1,first_time,multipartite,64,CINVEN,DIGITALBRIDGE,11.547419164934965,False,False
+2025,1,first_time,multipartite,65,CVC,MSC,11.520509516806243,False,False
+2025,1,first_time,multipartite,66,CD & R,TA ASSOCIATES,11.452444478086669,False,False
+2025,1,first_time,multipartite,67,ICG,KKR,11.404817422322559,False,False
+2025,1,first_time,multipartite,68,CD & R,EFMS,11.387257414336853,False,False
+2025,1,first_time,multipartite,69,DBUPH,SILVER LAKE,11.38542219908246,False,False
+2025,1,first_time,multipartite,70,DBUPH,VANTAGE EMEA,11.38542219908246,False,False
+2025,1,first_time,multipartite,71,CVC,I-TRACING,11.315316810202026,False,False
+2025,1,first_time,multipartite,72,CVC,OAKLEY CAPITAL,11.315316810202026,False,False
+2025,1,first_time,multipartite,73,CINVEN,HARGREAVES LANSDOWN,11.306719527097846,False,False
+2025,1,first_time,multipartite,74,EQUITIX,SWISS LIFE,11.248458117963686,False,False
+2025,1,first_time,multipartite,75,FREEDOM FIBRE,SWISS LIFE,11.248458117963686,False,False
+2025,1,first_time,multipartite,76,LILACONNECT,SWISS LIFE,11.248458117963686,False,False
+2025,1,first_time,multipartite,77,SWISS LIFE,VX FIBER,11.248458117963686,False,False
+2025,1,first_time,multipartite,78,EURAZEO,TA ASSOCIATES,11.217523419548089,False,False
+2025,1,first_time,multipartite,79,CVC,STONE POINT,11.203926332987473,False,False
+2025,1,first_time,multipartite,80,CINVEN,COMARCH,11.134134023099111,False,False
+2025,1,first_time,multipartite,81,ENGIE,TA ASSOCIATES,11.12731778117027,False,False
+2025,1,first_time,multipartite,82,MACQUARIE,NOVO,11.092048191339654,False,False
+2025,1,first_time,multipartite,83,DEEP WELL SERVICES,TUBACEX,11.065280807361358,False,False
+2025,1,first_time,multipartite,84,EV,TUBACEX,11.065268619522897,False,False
+2025,1,first_time,multipartite,85,CVC,INVESTINDUSTRIAL,11.057100559048557,False,False
+2025,1,first_time,multipartite,86,ADNOC,CVC,10.881934616274016,False,False
+2025,1,first_time,multipartite,87,CARLYLE,EURAZEO,10.817526997933847,False,False
+2025,1,first_time,multipartite,88,GORDON,NTS MIDDLE EAST,10.807465355249633,False,False
+2025,1,first_time,multipartite,89,CVC,MACQUARIE,10.800908626743169,False,False
+2025,1,first_time,multipartite,90,CVC,TRAFIGURA,10.762141020694404,False,False
+2025,1,first_time,multipartite,91,CINVEN,SWISS LIFE,10.757939179000441,False,False
+2025,1,first_time,multipartite,92,RESONETICS,TA ASSOCIATES,10.747968980281243,False,False
+2025,1,first_time,multipartite,93,CINVEN,EMMA,10.71009915460477,False,False
+2025,1,first_time,multipartite,94,CORROHEALTH,GTCR,10.701828578157986,False,False
+2025,1,first_time,multipartite,95,GTCR,PATIENT SQUARE,10.701828578157986,False,False
+2025,1,first_time,multipartite,96,EURAZEO,FRANCISCO PARTNERS,10.687840661117654,False,False
+2025,1,first_time,multipartite,97,DEEP WELL SERVICES,GORDON,10.661861190513893,False,False
+2025,1,first_time,multipartite,98,EV,GORDON,10.661853419983203,False,False
+2025,1,first_time,multipartite,99,CVC,REDSAIL,10.632816746518557,False,False
+2025,1,first_time,multipartite,100,CVC,INSIGHT PARTNERS,10.616507772017357,False,False
+2025,1,any_occurrence,company_only,1,CVC,EMMA,12.33987313182388,False,True
+2025,1,any_occurrence,company_only,2,CINVEN,CVC,12.318677502458808,True,True
+2025,1,any_occurrence,company_only,3,CD & R,CVC,12.072660439130788,False,True
+2025,1,any_occurrence,company_only,4,ADH,ADRILL,10.839103492672123,False,True
+2025,1,any_occurrence,company_only,5,CVC,NORDIC CAPITAL,10.778348306616635,False,True
+2025,1,any_occurrence,company_only,6,MACQUARIE,TA ASSOCIATES,10.436413967817414,False,True
+2025,1,any_occurrence,company_only,7,CVC,PLATINUM IVY,10.330398336444967,False,True
+2025,1,any_occurrence,company_only,8,ENGIE,MACQUARIE,10.243626248189512,False,True
+2025,1,any_occurrence,company_only,9,KKR,NOVO,9.91803694679995,False,True
+2025,1,any_occurrence,company_only,10,DIGITALBRIDGE,SWISS LIFE,9.867335601013147,False,True
+2025,1,any_occurrence,company_only,11,CARLYLE,TA ASSOCIATES,9.780916228602011,False,True
+2025,1,any_occurrence,company_only,12,CVC,HARGREAVES LANSDOWN,9.199693440941989,False,True
+2025,1,any_occurrence,company_only,13,FRANCISCO PARTNERS,TA ASSOCIATES,8.998799763925792,False,True
+2025,1,any_occurrence,company_only,14,NOVO,TA ASSOCIATES,8.998799763925792,False,True
+2025,1,any_occurrence,company_only,15,CVC,EPICOR,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,16,CVC,FIDELIO,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,17,CVC,FOXPOST,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,18,CVC,HEMPEL,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,19,CVC,HEMPEL INVEST,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,20,CVC,MAILSTEP,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,21,CVC,ODEVO,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,22,CVC,PACKETA,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,23,CVC,PARTNER IN PET FOOD,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,24,CVC,PON,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,25,CVC,RESURS,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,26,CVC,URUS,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,27,CVC,WALDAKT,8.981329399616321,False,True
+2025,1,any_occurrence,company_only,28,CD & R,PERMIRA,8.901669922855895,False,True
+2025,1,any_occurrence,company_only,29,BLACKSTONE,CDPQ,8.884285074000601,False,True
+2025,1,any_occurrence,company_only,30,CINVEN,PLATINUM IVY,8.828433381887706,False,True
+2025,1,any_occurrence,company_only,31,COMARCH,CVC,8.768498886714776,False,True
+2025,1,any_occurrence,company_only,32,CVC,MONBAKE,8.768498886714776,False,True
+2025,1,any_occurrence,company_only,33,CVC,WORLD OF TALENTS,8.768498886714776,False,True
+2025,1,any_occurrence,company_only,34,AUSTRALIANSUPER,DIGITALBRIDGE,8.761665879207104,False,True
+2025,1,any_occurrence,company_only,35,NORDIC CAPITAL,OTPP,8.682232911067363,False,True
+2025,1,any_occurrence,company_only,36,EFMS,PERMIRA,8.335237793553627,False,True
+2025,1,any_occurrence,company_only,37,ARES,MACQUARIE,8.270674023206539,False,True
+2025,1,any_occurrence,company_only,38,BLACKSTONE,STONE POINT,8.103544961466156,False,True
+2025,1,any_occurrence,company_only,39,BLACKSTONE,VISTA,8.103544961466156,False,True
+2025,1,any_occurrence,company_only,40,CVC,KKR,8.059662553310512,True,True
+2025,1,any_occurrence,company_only,41,CD & R,STONE POINT,8.052769492127664,False,True
+2025,1,any_occurrence,company_only,42,GA,TPG,8.01916719623341,False,True
+2025,1,any_occurrence,company_only,43,APOLLO,OAKTREE,8.01313416855382,False,True
+2025,1,any_occurrence,company_only,44,CARLYLE,GTCR,7.996639814864913,False,True
+2025,1,any_occurrence,company_only,45,CVC,MACQUARIE,7.992664624419543,False,False
+2025,1,any_occurrence,company_only,46,NBIM,SWISS LIFE,7.896361159913479,False,True
+2025,1,any_occurrence,company_only,47,BAUPOST,KKR,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,48,COTIVITI,KKR,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,49,IMMEDICA,KKR,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,50,IMPILO,KKR,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,51,KKR,MARRIOTT ASSETS,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,52,KKR,METRONET,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,53,KKR,SYLVAN,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,54,KKR,TMUS,7.804659031918877,True,True
+2025,1,any_occurrence,company_only,55,KKR,VERITAS,7.804659031918877,False,True
+2025,1,any_occurrence,company_only,56,ADH,TUBACEX,7.795389103713342,False,True
+2025,1,any_occurrence,company_only,57,ADRILL,TUBACEX,7.795389103713342,False,True
+2025,1,any_occurrence,company_only,58,CINVEN,FIREBIRD,7.697728486384728,False,True
+2025,1,any_occurrence,company_only,59,CINVEN,POLICY EXPERT,7.697728486384728,False,True
+2025,1,any_occurrence,company_only,60,CDPQ,ENGIE,7.659153173012756,False,True
+2025,1,any_occurrence,company_only,61,CDPQ,OTPP,7.659153173012756,False,True
+2025,1,any_occurrence,company_only,62,ENCAVIS,KKR,7.591828519017332,False,True
+2025,1,any_occurrence,company_only,63,KKR,NEXEYE,7.591828519017332,False,True
+2025,1,any_occurrence,company_only,64,KKR,SUPERSTRUCT,7.591828519017332,False,True
+2025,1,any_occurrence,company_only,65,CLEARLAKE,FRANCISCO PARTNERS,7.588015765173926,False,True
+2025,1,any_occurrence,company_only,66,AUSTRALIANSUPER,SWISS LIFE,7.580002152032721,False,True
+2025,1,any_occurrence,company_only,67,ABERDEEN,MACQUARIE,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,68,AIP,MACQUARIE,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,69,BYGGFAKTA,MACQUARIE,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,70,CERTAIN DIGI ASSETS IN SPAIN,MACQUARIE,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,71,DATA REALTY,MACQUARIE,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,72,MACQUARIE,PRIME DATA CENTERS,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,73,MACQUARIE,SSCP,7.540919588260122,False,True
+2025,1,any_occurrence,company_only,74,AISE,CINVEN,7.47936444505906,False,True
+2025,1,any_occurrence,company_only,75,CINVEN,FRESSNAPF,7.47936444505906,False,True
+2025,1,any_occurrence,company_only,76,CINVEN,PARTNER IN PET FOOD,7.47936444505906,False,True
+2025,1,any_occurrence,company_only,77,CVC,TA ASSOCIATES,7.458147178589835,False,False
+2025,1,any_occurrence,company_only,78,APOLLO,CVC,7.416170623331496,False,True
+2025,1,any_occurrence,company_only,79,FLS,GEOGAS,7.384113308718025,False,True
+2025,1,any_occurrence,company_only,80,FLS,MARIGOLD,7.384113308718025,False,True
+2025,1,any_occurrence,company_only,81,FLS,NYK,7.384113308718025,False,True
+2025,1,any_occurrence,company_only,82,GEOGAS,MARIGOLD,7.384113308718025,False,True
+2025,1,any_occurrence,company_only,83,GEOGAS,NYK,7.384113308718025,False,True
+2025,1,any_occurrence,company_only,84,MARIGOLD,NYK,7.384113308718025,False,True
+2025,1,any_occurrence,company_only,85,APOLLO,CLESSIDRA,7.375687898585365,False,True
+2025,1,any_occurrence,company_only,86,APOLLO,CPP INVESTMENTS,7.375687898585365,False,True
+2025,1,any_occurrence,company_only,87,APOLLO,HU HOLDING,7.375687898585365,False,True
+2025,1,any_occurrence,company_only,88,APOLLO,HUMAN,7.375687898585365,False,True
+2025,1,any_occurrence,company_only,89,APOLLO,NOVOLEX,7.375687898585365,False,True
+2025,1,any_occurrence,company_only,90,APOLLO,PACTIV,7.375687898585365,False,True
+2025,1,any_occurrence,company_only,91,NORDIC CAPITAL,PLATINUM IVY,7.334691434853092,False,True
+2025,1,any_occurrence,company_only,92,DOW,MACQUARIE,7.3225555469344545,False,True
+2025,1,any_occurrence,company_only,93,DOW INFRACO,MACQUARIE,7.3225555469344545,False,True
+2025,1,any_occurrence,company_only,94,MACQUARIE,MPBV,7.3225555469344545,False,True
+2025,1,any_occurrence,company_only,95,MACQUARIE,TAG SOUTH,7.3225555469344545,False,True
+2025,1,any_occurrence,company_only,96,BLACKSTONE,CVC,7.296416597246978,False,True
+2025,1,any_occurrence,company_only,97,ALTER DOMUS,CINVEN,7.266533932157515,False,True
+2025,1,any_occurrence,company_only,98,BARENTZ,CINVEN,7.266533932157515,False,True
+2025,1,any_occurrence,company_only,99,CINVEN,IDEALISTA,7.266533932157515,False,True
+2025,1,any_occurrence,company_only,100,CINVEN,VITAMIN WELL COMPANIES,7.266533932157515,False,True
+2025,1,any_occurrence,multipartite,1,CVC,EMMA,12.306286114237768,False,True
+2025,1,any_occurrence,multipartite,2,CINVEN,CVC,11.330749409402005,True,True
+2025,1,any_occurrence,multipartite,3,CD & R,CVC,11.194176829412045,False,True
+2025,1,any_occurrence,multipartite,4,CARLYLE,TA ASSOCIATES,10.705207573121093,False,True
+2025,1,any_occurrence,multipartite,5,DIGITALBRIDGE,SWISS LIFE,10.492079991637686,False,True
+2025,1,any_occurrence,multipartite,6,FRANCISCO PARTNERS,TA ASSOCIATES,10.386198670158068,False,True
+2025,1,any_occurrence,multipartite,7,ADH,ADRILL,10.267917956747421,False,True
+2025,1,any_occurrence,multipartite,8,KKR,NOVO,9.98929397046944,False,True
+2025,1,any_occurrence,multipartite,9,MACQUARIE,TA ASSOCIATES,9.981535147663926,False,True
+2025,1,any_occurrence,multipartite,10,CVC,PACKETA,9.963260411459025,False,True
+2025,1,any_occurrence,multipartite,11,CVC,FOXPOST,9.96325787869775,False,True
+2025,1,any_occurrence,multipartite,12,ENGIE,MACQUARIE,9.88221487362631,False,True
+2025,1,any_occurrence,multipartite,13,CVC,NORDIC CAPITAL,9.875363143804769,False,True
+2025,1,any_occurrence,multipartite,14,CARLYLE,GTCR,9.835240632834536,False,True
+2025,1,any_occurrence,multipartite,15,CVC,MAILSTEP,9.81525144575461,False,True
+2025,1,any_occurrence,multipartite,16,CVC,PLATINUM IVY,9.4725443862146,False,True
+2025,1,any_occurrence,multipartite,17,AUSTRALIANSUPER,DIGITALBRIDGE,9.302069538673571,False,True
+2025,1,any_occurrence,multipartite,18,NORDIC CAPITAL,OTPP,9.167688892734898,False,True
+2025,1,any_occurrence,multipartite,19,CVC,TA ASSOCIATES,9.123649362014687,False,False
+2025,1,any_occurrence,multipartite,20,COMARCH,CVC,9.101337477509855,False,True
+2025,1,any_occurrence,multipartite,21,NBIM,SWISS LIFE,9.02350795124272,False,True
+2025,1,any_occurrence,multipartite,22,CVC,WORLD OF TALENTS,9.023010122205648,False,True
+2025,1,any_occurrence,multipartite,23,CVC,KKR,8.940386409088877,True,True
+2025,1,any_occurrence,multipartite,24,CINVEN,IDEALISTA,8.803518545375692,False,True
+2025,1,any_occurrence,multipartite,25,CVC,RESURS,8.626715975761854,False,True
+2025,1,any_occurrence,multipartite,26,CVC,WALDAKT,8.626715975761854,False,True
+2025,1,any_occurrence,multipartite,27,CVC,MONBAKE,8.538404926259197,False,True
+2025,1,any_occurrence,multipartite,28,CARLYLE,CVC,8.523013943298402,False,True
+2025,1,any_occurrence,multipartite,29,CVC,HEMPEL,8.491952769090519,False,True
+2025,1,any_occurrence,multipartite,30,CVC,HEMPEL INVEST,8.491952769090519,False,True
+2025,1,any_occurrence,multipartite,31,GA,TPG,8.475340835050549,False,True
+2025,1,any_occurrence,multipartite,32,CVC,HARGREAVES LANSDOWN,8.45080511422188,False,True
+2025,1,any_occurrence,multipartite,33,AUSTRALIANSUPER,SWISS LIFE,8.393058580411642,False,True
+2025,1,any_occurrence,multipartite,34,KKR,SYLVAN,8.356334015076204,False,True
+2025,1,any_occurrence,multipartite,35,DOW,MACQUARIE,8.284403979114504,False,True
+2025,1,any_occurrence,multipartite,36,DOW INFRACO,MACQUARIE,8.284403979114504,False,True
+2025,1,any_occurrence,multipartite,37,KKR,SUPERSTRUCT,8.278824060311232,False,True
+2025,1,any_occurrence,multipartite,38,BLACKSTONE,VISTA,8.26985752910949,False,True
+2025,1,any_occurrence,multipartite,39,PSPIB,SEGRO,8.244261568391789,True,True
+2025,1,any_occurrence,multipartite,40,ENCAVIS,KKR,8.197390633660108,False,True
+2025,1,any_occurrence,multipartite,41,FLS,GEOGAS,8.185297708772458,False,True
+2025,1,any_occurrence,multipartite,42,FLS,MARIGOLD,8.185297708772458,False,True
+2025,1,any_occurrence,multipartite,43,FLS,NYK,8.185297708772458,False,True
+2025,1,any_occurrence,multipartite,44,GEOGAS,MARIGOLD,8.185297708772458,False,True
+2025,1,any_occurrence,multipartite,45,GEOGAS,NYK,8.185297708772458,False,True
+2025,1,any_occurrence,multipartite,46,MARIGOLD,NYK,8.185297708772458,False,True
+2025,1,any_occurrence,multipartite,47,CVC,EPICOR,8.11760352863561,False,True
+2025,1,any_occurrence,multipartite,48,APOLLO,OAKTREE,8.098633423715038,False,True
+2025,1,any_occurrence,multipartite,49,CVC,PARTNER IN PET FOOD,8.059867137842295,False,True
+2025,1,any_occurrence,multipartite,50,CVC,MACQUARIE,8.056484458170928,False,False
+2025,1,any_occurrence,multipartite,51,BLACKSTONE,WINTHROP TECHNOLOGIES,8.054743796258009,False,True
+2025,1,any_occurrence,multipartite,52,AISE,CINVEN,8.049586225844797,False,True
+2025,1,any_occurrence,multipartite,53,CINVEN,FRESSNAPF,8.049586225844797,False,True
+2025,1,any_occurrence,multipartite,54,ADH,TUBACEX,8.04830842527124,False,True
+2025,1,any_occurrence,multipartite,55,ADRILL,TUBACEX,8.04830842527124,False,True
+2025,1,any_occurrence,multipartite,56,SAGAX,SWISS LIFE,8.024316961304727,False,True
+2025,1,any_occurrence,multipartite,57,CVC,PON,7.991317728311732,False,True
+2025,1,any_occurrence,multipartite,58,CVC,URUS,7.991317728311732,False,True
+2025,1,any_occurrence,multipartite,59,TECHEM,TPG,7.985047278475323,False,True
+2025,1,any_occurrence,multipartite,60,NOVO,TA ASSOCIATES,7.979312558329357,False,True
+2025,1,any_occurrence,multipartite,61,CD & R,STONE POINT,7.971484515968573,False,True
+2025,1,any_occurrence,multipartite,62,CINVEN,TA ASSOCIATES,7.958294801384294,False,False
+2025,1,any_occurrence,multipartite,63,CKA,CKI,7.946423907042607,False,True
+2025,1,any_occurrence,multipartite,64,EFMS,PERMIRA,7.943959255318139,False,True
+2025,1,any_occurrence,multipartite,65,CVC,FIDELIO,7.928927655999459,False,True
+2025,1,any_occurrence,multipartite,66,CVC,ODEVO,7.928927655999459,False,True
+2025,1,any_occurrence,multipartite,67,CLEARLAKE,FRANCISCO PARTNERS,7.885220211172746,False,True
+2025,1,any_occurrence,multipartite,68,BLACKSTONE,STONE POINT,7.88435556772837,False,True
+2025,1,any_occurrence,multipartite,69,BLACKSTONE,CVC,7.883566938135023,False,True
+2025,1,any_occurrence,multipartite,70,APOLLO,PURMO,7.856169533155452,False,True
+2025,1,any_occurrence,multipartite,71,CVC,DIGITALBRIDGE,7.847941036903714,False,False
+2025,1,any_occurrence,multipartite,72,NORDIC CAPITAL,PLATINUM IVY,7.82379260756938,False,True
+2025,1,any_occurrence,multipartite,73,CD & R,PERMIRA,7.808808785200151,False,True
+2025,1,any_occurrence,multipartite,74,CINVEN,VITAMIN WELL COMPANIES,7.805154310946431,False,True
+2025,1,any_occurrence,multipartite,75,BLACKSTONE,CDPQ,7.7755072775154614,False,True
+2025,1,any_occurrence,multipartite,76,CARLYLE,VANTIVE,7.76629694641726,False,True
+2025,1,any_occurrence,multipartite,77,BLACKROCK,HPS,7.7552999835045,False,True
+2025,1,any_occurrence,multipartite,78,ENBRIDGE,ISQ,7.74950325990183,False,True
+2025,1,any_occurrence,multipartite,79,ENBRIDGE,MPLX,7.74950325990183,False,True
+2025,1,any_occurrence,multipartite,80,ISQ,MPLX,7.74950325990183,False,True
+2025,1,any_occurrence,multipartite,81,APOLLO,BARNES,7.74617733525337,False,True
+2025,1,any_occurrence,multipartite,82,CARLYLE,SER,7.72959520875702,False,True
+2025,1,any_occurrence,multipartite,83,HARVEST,TA ASSOCIATES,7.71271387716268,False,True
+2025,1,any_occurrence,multipartite,84,MONTAGU,TA ASSOCIATES,7.71271387716268,False,True
+2025,1,any_occurrence,multipartite,85,DIGITALBRIDGE,INFRABRIDGE INVESTORS NILE,7.694770875165887,False,True
+2025,1,any_occurrence,multipartite,86,MACQUARIE,TAG SOUTH,7.692425776192824,False,True
+2025,1,any_occurrence,multipartite,87,MACQUARIE,MPBV,7.6924157060538025,False,True
+2025,1,any_occurrence,multipartite,88,CINVEN,PARTNER IN PET FOOD,7.690747951602213,False,True
+2025,1,any_occurrence,multipartite,89,CVC,TPG,7.670218230382728,False,True
+2025,1,any_occurrence,multipartite,90,DIGITALBRIDGE,SILVER LAKE,7.648254275493987,False,True
+2025,1,any_occurrence,multipartite,91,DIGITALBRIDGE,VANTAGE EMEA,7.648254275493987,False,True
+2025,1,any_occurrence,multipartite,92,CVC,FRANCISCO PARTNERS,7.630076927311556,False,False
+2025,1,any_occurrence,multipartite,93,SER,TA ASSOCIATES,7.621900593103583,False,True
+2025,1,any_occurrence,multipartite,94,ADH,GORDON,7.589024224205495,False,True
+2025,1,any_occurrence,multipartite,95,ADRILL,GORDON,7.589024224205495,False,True
+2025,1,any_occurrence,multipartite,96,EFMS,OEM INTERNATIONAL,7.5618063186767355,False,True
+2025,1,any_occurrence,multipartite,97,BYGGFAKTA,MACQUARIE,7.559858962952936,False,True
+2025,1,any_occurrence,multipartite,98,MACQUARIE,SSCP,7.559858962952936,False,True
+2025,1,any_occurrence,multipartite,99,CDPQ,OTPP,7.460922435759626,False,True
+2025,1,any_occurrence,multipartite,100,KKR,NEXEYE,7.439502228324542,False,True
+2025,3,first_time,company_only,1,KKR,MACQUARIE,8.314120446117776,False,False
+2025,3,first_time,company_only,2,CVC,OTPP,8.102005652454421,False,False
+2025,3,first_time,company_only,3,MACQUARIE,PAI PARTNERS,7.691991558598379,False,False
+2025,3,first_time,company_only,4,BLACKSTONE,TA ASSOCIATES,7.527886805019975,False,False
+2025,3,first_time,company_only,5,KKR,TA ASSOCIATES,7.423212563766345,False,False
+2025,3,first_time,company_only,6,BROOKFIELD,KKR,7.350737964803159,False,False
+2025,3,first_time,company_only,7,KKR,TOTALENERGIES,7.124127743051863,False,False
+2025,3,first_time,company_only,8,CARLYLE,KKR,7.059485511328198,False,False
+2025,3,first_time,company_only,9,CVC,EDF,7.0593450090254155,False,False
+2025,3,first_time,company_only,10,EDF,MACQUARIE,6.914581359992205,False,False
+2025,3,first_time,company_only,11,DIGITALBRIDGE,MACQUARIE,6.870744688709061,False,False
+2025,3,first_time,company_only,12,KKR,OMERS,6.822900818700207,False,False
+2025,3,first_time,company_only,13,BLACKSTONE,CD & R,6.8057501390521935,False,False
+2025,3,first_time,company_only,14,CVC,MACQUARIE,6.745898194641216,False,False
+2025,3,first_time,company_only,15,KKR,ORANGE,6.659198787808422,False,False
+2025,3,first_time,company_only,16,HG,TA ASSOCIATES,6.632936095538951,False,False
+2025,3,first_time,company_only,17,KKR,LIBERTY GLOBAL,6.605080933538276,False,False
+2025,3,first_time,company_only,18,OTPP,TOTALENERGIES,6.581223998347929,False,False
+2025,3,first_time,company_only,19,CINVEN,NORDIC CAPITAL,6.458450386268446,False,False
+2025,3,first_time,company_only,20,BLACKSTONE,OTPP,6.437725914490887,False,False
+2025,3,first_time,company_only,21,KKR,SSE,6.395752992371546,False,False
+2025,3,first_time,company_only,22,MACQUARIE,VISTA,6.388878331158529,False,False
+2025,3,first_time,company_only,23,KKR,MSC,6.385973032433206,False,False
+2025,3,first_time,company_only,24,BCI,CARLYLE,6.340826392018199,False,False
+2025,3,first_time,company_only,25,BLACKSTONE,KKR,6.289507770263412,False,False
+2025,3,first_time,company_only,26,APOLLO,BLACKSTONE,6.2705807815157275,False,False
+2025,3,first_time,company_only,27,AUSTRALIANSUPER,BLACKSTONE,6.24067632688938,False,False
+2025,3,first_time,company_only,28,KKR,NORDIC CAPITAL,6.234111492389303,False,False
+2025,3,first_time,company_only,29,KKR,PSP,6.202672253828338,False,False
+2025,3,first_time,company_only,30,KKR,MERIDIAM,6.179874019798988,False,False
+2025,3,first_time,company_only,31,BLACKSTONE,PAI PARTNERS,6.172475469668054,False,False
+2025,3,first_time,company_only,32,BLACKSTONE,HG,6.1665334519501345,False,False
+2025,3,first_time,company_only,33,GTCR,MACQUARIE,6.150530821521772,False,False
+2025,3,first_time,company_only,34,CDC,MACQUARIE,6.039704641880092,False,False
+2025,3,first_time,company_only,35,BLACKSTONE,EFMS,6.023393797305149,False,False
+2025,3,first_time,company_only,36,EURAZEO,KKR,5.984140545591849,False,False
+2025,3,first_time,company_only,37,BROOKFIELD,CINVEN,5.980081543648024,False,False
+2025,3,first_time,company_only,38,AUSTRALIANSUPER,MACQUARIE,5.9730344736875045,False,False
+2025,3,first_time,company_only,39,KKR,ORSTED,5.970224946475964,False,False
+2025,3,first_time,company_only,40,ARDIAN,MACQUARIE,5.956622718835471,False,False
+2025,3,first_time,company_only,41,BROOKFIELD,GIP,5.923862733777776,False,False
+2025,3,first_time,company_only,42,MACQUARIE,NOVO,5.900559874724318,False,False
+2025,3,first_time,company_only,43,FRANCISCO PARTNERS,KKR,5.8963823536974065,False,False
+2025,3,first_time,company_only,44,CVC,FRANCISCO PARTNERS,5.878178390782371,False,False
+2025,3,first_time,company_only,45,CVC,TA ASSOCIATES,5.877425260099597,False,False
+2025,3,first_time,company_only,46,CLEARLAKE,MACQUARIE,5.868864526941029,False,False
+2025,3,first_time,company_only,47,BCI,TA ASSOCIATES,5.860355092464683,False,False
+2025,3,first_time,company_only,48,EURAZEO,MACQUARIE,5.821172933643602,False,False
+2025,3,first_time,company_only,49,GIP,TELEFONICA,5.810215601655058,False,False
+2025,3,first_time,company_only,50,BROOKFIELD,CVC,5.80495066113641,False,False
+2025,3,first_time,company_only,51,CINVEN,GIP,5.801751943599929,False,False
+2025,3,first_time,company_only,52,CVC,NYK,5.8001594435170265,False,False
+2025,3,first_time,company_only,53,PAI PARTNERS,TA ASSOCIATES,5.74529914219077,False,False
+2025,3,first_time,company_only,54,FRANCISCO PARTNERS,MACQUARIE,5.7334147417491605,False,False
+2025,3,first_time,company_only,55,TA ASSOCIATES,TPG,5.72498780318846,False,False
+2025,3,first_time,company_only,56,BLACKSTONE,MUBADALA,5.668410644757264,False,False
+2025,3,first_time,company_only,57,BROOKFIELD,MACQUARIE,5.6601870121032,False,False
+2025,3,first_time,company_only,58,CVC,EQT,5.649747197550197,False,False
+2025,3,first_time,company_only,59,CVC,GIP,5.647061102443119,False,False
+2025,3,first_time,company_only,60,MACQUARIE,OAKTREE,5.635309429901485,False,False
+2025,3,first_time,company_only,61,EIM,KKR,5.632499902689945,False,False
+2025,3,first_time,company_only,62,INFRAVIA,KKR,5.632499902689945,False,False
+2025,3,first_time,company_only,63,KKR,SUMITOMO,5.632499902689945,False,False
+2025,3,first_time,company_only,64,KKR,VAUBAN,5.613396650624501,False,False
+2025,3,first_time,company_only,65,CVC,TOTALENERGIES,5.578340439385115,False,False
+2025,3,first_time,company_only,66,EDF,KKR,5.54996563118874,False,False
+2025,3,first_time,company_only,67,CINVEN,MACQUARIE,5.538076221925354,False,False
+2025,3,first_time,company_only,68,APOLLO,KKR,5.531902170576486,False,False
+2025,3,first_time,company_only,69,BCI,CVC,5.530648846087689,False,False
+2025,3,first_time,company_only,70,DIGITALBRIDGE,OTPP,5.527842680752235,False,False
+2025,3,first_time,company_only,71,BROOKFIELD,SWISS LIFE,5.526746090341138,False,False
+2025,3,first_time,company_only,72,GOLDMAN SACHS,TA ASSOCIATES,5.508714449562779,False,False
+2025,3,first_time,company_only,73,DIGITALBRIDGE,KKR,5.5061289599055945,False,False
+2025,3,first_time,company_only,74,GIP,MACQUARIE,5.502297453409908,False,False
+2025,3,first_time,company_only,75,CVC,DIGITALBRIDGE,5.487924996990559,False,False
+2025,3,first_time,company_only,76,CVC,PGGM,5.48397005839041,False,False
+2025,3,first_time,company_only,77,BLACKROCK,BLACKSTONE,5.482547141015148,False,False
+2025,3,first_time,company_only,78,BLACKSTONE,ENGIE,5.482547141015148,False,False
+2025,3,first_time,company_only,79,MACQUARIE,MONTAGU,5.469532290741699,False,False
+2025,3,first_time,company_only,80,BCI,GIP,5.440339496233517,False,False
+2025,3,first_time,company_only,81,OTPP,TPG,5.435199240573142,False,False
+2025,3,first_time,company_only,82,MACQUARIE,TOTALENERGIES,5.433576790351904,False,False
+2025,3,first_time,company_only,83,CVC,PAI PARTNERS,5.415592895813776,False,False
+2025,3,first_time,company_only,84,CVC,FIREBIRD,5.4155793066784215,False,False
+2025,3,first_time,company_only,85,CVC,POLICY EXPERT,5.4155793066784215,False,False
+2025,3,first_time,company_only,86,CVC,HG,5.409650878095857,False,False
+2025,3,first_time,company_only,87,GIP,PAI PARTNERS,5.401288300027159,False,False
+2025,3,first_time,company_only,88,DEUTSCHE TELEKOM,KKR,5.401126044486047,False,False
+2025,3,first_time,company_only,89,KKR,SCOTIA GAS NETWORKS,5.401126044486047,False,False
+2025,3,first_time,company_only,90,CD & R,CINVEN,5.397831450925995,False,False
+2025,3,first_time,company_only,91,DIGITALBRIDGE,GIP,5.397615647136387,False,False
+2025,3,first_time,company_only,92,OMERS,TOTALENERGIES,5.37618864769575,False,False
+2025,3,first_time,company_only,93,CVC,STONE POINT,5.374676207836565,False,False
+2025,3,first_time,company_only,94,APOLLO,MACQUARIE,5.36893455862824,False,False
+2025,3,first_time,company_only,95,BROOKFIELD,CDPQ,5.3606312836363506,False,False
+2025,3,first_time,company_only,96,MACQUARIE,ONEX,5.358309661422644,False,False
+2025,3,first_time,company_only,97,OTPP,VODAFONE,5.352746644687432,False,False
+2025,3,first_time,company_only,98,CARLYLE,HG,5.349835403164939,False,False
+2025,3,first_time,company_only,99,BCI,DIGITALBRIDGE,5.345469456213653,False,False
+2025,3,first_time,company_only,100,KKR,MITSUI,5.3352114008318,False,False
+2025,3,first_time,multipartite,1,KKR,MACQUARIE,17.46631594413165,False,False
+2025,3,first_time,multipartite,2,CVC,TA ASSOCIATES,14.45313437105905,False,False
+2025,3,first_time,multipartite,3,BLACKSTONE,KKR,14.158664863136778,False,False
+2025,3,first_time,multipartite,4,BLACKSTONE,TA ASSOCIATES,14.103536751497053,False,False
+2025,3,first_time,multipartite,5,CVC,MACQUARIE,14.04342985219331,False,False
+2025,3,first_time,multipartite,6,KKR,TOTALENERGIES,13.698347840189445,False,False
+2025,3,first_time,multipartite,7,BROOKFIELD,KKR,13.578835081209352,False,False
+2025,3,first_time,multipartite,8,DIGITALBRIDGE,MACQUARIE,13.172459759829163,False,False
+2025,3,first_time,multipartite,9,GIP,MACQUARIE,13.117445092222738,False,False
+2025,3,first_time,multipartite,10,EDF,MACQUARIE,12.963530947516764,False,False
+2025,3,first_time,multipartite,11,MACQUARIE,TOTALENERGIES,12.875821653670906,False,False
+2025,3,first_time,multipartite,12,HG,TA ASSOCIATES,12.852958459745194,False,False
+2025,3,first_time,multipartite,13,MACQUARIE,SWISS LIFE,12.852453331091805,False,False
+2025,3,first_time,multipartite,14,APOLLO,KKR,12.831926372685642,False,False
+2025,3,first_time,multipartite,15,BLACKSTONE,CINVEN,12.802651434064925,False,False
+2025,3,first_time,multipartite,16,BROOKFIELD,MACQUARIE,12.726928309400456,False,False
+2025,3,first_time,multipartite,17,BLACKSTONE,BROOKFIELD,12.467821736430558,False,False
+2025,3,first_time,multipartite,18,KKR,TA ASSOCIATES,12.454355327915936,False,False
+2025,3,first_time,multipartite,19,CARLYLE,KKR,12.428048881363832,False,False
+2025,3,first_time,multipartite,20,CVC,HG,12.419243813524558,False,False
+2025,3,first_time,multipartite,21,BLACKSTONE,HG,12.367498542679618,False,False
+2025,3,first_time,multipartite,22,BLACKSTONE,OTPP,12.308007774216504,False,False
+2025,3,first_time,multipartite,23,BLACKSTONE,EFMS,12.28565621180094,False,False
+2025,3,first_time,multipartite,24,CVC,OTPP,12.208702344003518,False,False
+2025,3,first_time,multipartite,25,MACQUARIE,OMERS,12.15920633747704,False,False
+2025,3,first_time,multipartite,26,CINVEN,MACQUARIE,12.11391971422057,False,False
+2025,3,first_time,multipartite,27,TA ASSOCIATES,TPG,12.06257721300291,False,False
+2025,3,first_time,multipartite,28,DIGITALBRIDGE,KKR,11.960491149475612,False,False
+2025,3,first_time,multipartite,29,MACQUARIE,TPG,11.813598744116582,False,False
+2025,3,first_time,multipartite,30,HG,MACQUARIE,11.637657441123855,False,False
+2025,3,first_time,multipartite,31,KKR,OMERS,11.6374931370947,False,False
+2025,3,first_time,multipartite,32,EDF,KKR,11.629509205248365,False,False
+2025,3,first_time,multipartite,33,CINVEN,TA ASSOCIATES,11.626256200143263,False,False
+2025,3,first_time,multipartite,34,MACQUARIE,MITSUI,11.614181538903397,False,False
+2025,3,first_time,multipartite,35,KKR,SWISS LIFE,11.602255344344494,False,False
+2025,3,first_time,multipartite,36,BLACKSTONE,CD & R,11.58035391962509,False,False
+2025,3,first_time,multipartite,37,BAIN CAPITAL,BLACKSTONE,11.573975953217701,False,False
+2025,3,first_time,multipartite,38,BCI,GIP,11.569447614684996,False,False
+2025,3,first_time,multipartite,39,MACQUARIE,NBIM,11.540661785980316,False,False
+2025,3,first_time,multipartite,40,MACQUARIE,TELEFONICA,11.523782059248777,False,False
+2025,3,first_time,multipartite,41,BLACKSTONE,TOTALENERGIES,11.467048375835306,False,False
+2025,3,first_time,multipartite,42,GTCR,TA ASSOCIATES,11.31850846360383,False,False
+2025,3,first_time,multipartite,43,CVC,TOTALENERGIES,11.313766378160834,False,False
+2025,3,first_time,multipartite,44,CVC,PAI PARTNERS,11.253766396766249,False,False
+2025,3,first_time,multipartite,45,BROOKFIELD,CINVEN,11.22243385299838,False,False
+2025,3,first_time,multipartite,46,CARLYLE,HG,11.174058422921334,False,False
+2025,3,first_time,multipartite,47,BCI,BLACKSTONE,11.167624443049089,False,False
+2025,3,first_time,multipartite,48,CVC,VISTA,11.164170236184466,False,False
+2025,3,first_time,multipartite,49,DIGITALBRIDGE,EDF,11.107546057862168,False,False
+2025,3,first_time,multipartite,50,OTPP,TOTALENERGIES,11.09592970835612,False,False
+2025,3,first_time,multipartite,51,EDF,SWISS LIFE,11.080666628803845,False,False
+2025,3,first_time,multipartite,52,CDC,MACQUARIE,11.001754880681416,False,False
+2025,3,first_time,multipartite,53,APOLLO,MACQUARIE,10.976979696791002,False,False
+2025,3,first_time,multipartite,54,CVC,GTCR,10.952523315481526,False,False
+2025,3,first_time,multipartite,55,CARLYLE,TPG,10.950006368424937,False,False
+2025,3,first_time,multipartite,56,CINVEN,HG,10.941126525262073,False,False
+2025,3,first_time,multipartite,57,KKR,NORDIC CAPITAL,10.940786809856805,False,False
+2025,3,first_time,multipartite,58,GTCR,MACQUARIE,10.927837094101589,False,False
+2025,3,first_time,multipartite,59,OMERS,TOTALENERGIES,10.920492605205743,False,False
+2025,3,first_time,multipartite,60,CVC,EDF,10.899823430267213,False,False
+2025,3,first_time,multipartite,61,KKR,MITSUI,10.89582511105407,False,False
+2025,3,first_time,multipartite,62,GTCR,KKR,10.794277528087173,False,False
+2025,3,first_time,multipartite,63,CD & R,CINVEN,10.792072707560985,False,False
+2025,3,first_time,multipartite,64,CVC,DIGITALBRIDGE,10.742384056467726,False,False
+2025,3,first_time,multipartite,65,CVC,EFMS,10.721474815343985,False,False
+2025,3,first_time,multipartite,66,PAI PARTNERS,TPG,10.699299728780339,False,False
+2025,3,first_time,multipartite,67,OTPP,TPG,10.568346995011954,False,False
+2025,3,first_time,multipartite,68,MACQUARIE,PAI PARTNERS,10.516879880271059,False,False
+2025,3,first_time,multipartite,69,CVC,WARBURG PINCUS,10.51134497015236,False,False
+2025,3,first_time,multipartite,70,EDF,TPG,10.46061918137414,False,False
+2025,3,first_time,multipartite,71,CARLYLE,PERMIRA,10.446615693681967,False,False
+2025,3,first_time,multipartite,72,BROOKFIELD,TPG,10.42467006209901,False,False
+2025,3,first_time,multipartite,73,PERMIRA,TA ASSOCIATES,10.424346291223666,False,False
+2025,3,first_time,multipartite,74,MACQUARIE,PSPIB,10.421143949871812,False,False
+2025,3,first_time,multipartite,75,BROOKFIELD,CVC,10.417834816198846,False,False
+2025,3,first_time,multipartite,76,BROOKFIELD,TA ASSOCIATES,10.414452489121432,False,False
+2025,3,first_time,multipartite,77,MACQUARIE,VISTA,10.403023803418428,False,False
+2025,3,first_time,multipartite,78,CD & R,HG,10.393341841358334,False,False
+2025,3,first_time,multipartite,79,BROOKFIELD,EDF,10.391996819080118,False,False
+2025,3,first_time,multipartite,80,CVC,MITSUI,10.384795225686348,False,False
+2025,3,first_time,multipartite,81,BLACKSTONE,DIGITALBRIDGE,10.381419066097257,False,False
+2025,3,first_time,multipartite,82,BAIN CAPITAL,BROOKFIELD,10.347325215353303,False,False
+2025,3,first_time,multipartite,83,DIGITALBRIDGE,NBIM,10.341080033475556,False,False
+2025,3,first_time,multipartite,84,TA ASSOCIATES,TOTALENERGIES,10.319649283848406,False,False
+2025,3,first_time,multipartite,85,DIGITALBRIDGE,OTPP,10.318424276149315,False,False
+2025,3,first_time,multipartite,86,MACQUARIE,PERMIRA,10.268550043569427,False,False
+2025,3,first_time,multipartite,87,EFMS,MACQUARIE,10.251172710265132,False,False
+2025,3,first_time,multipartite,88,EURAZEO,KKR,10.250539280427581,False,False
+2025,3,first_time,multipartite,89,BAIN CAPITAL,CVC,10.248977687830028,False,False
+2025,3,first_time,multipartite,90,EDF,OMERS,10.224867562903054,False,False
+2025,3,first_time,multipartite,91,DIF,MACQUARIE,10.220557998986049,False,False
+2025,3,first_time,multipartite,92,APOLLO,CINVEN,10.205673876744266,False,False
+2025,3,first_time,multipartite,93,CD & R,TA ASSOCIATES,10.194663122268258,False,False
+2025,3,first_time,multipartite,94,CD & R,MACQUARIE,10.194607092693653,False,False
+2025,3,first_time,multipartite,95,BROOKFIELD,SWISS LIFE,10.189071086091397,False,False
+2025,3,first_time,multipartite,96,GIP,TELEFONICA,10.161481601664892,False,False
+2025,3,first_time,multipartite,97,APOLLO,BROOKFIELD,10.145565395800231,False,False
+2025,3,first_time,multipartite,98,CINVEN,NORDIC CAPITAL,10.138606194904074,False,False
+2025,3,first_time,multipartite,99,BCI,TOTALENERGIES,10.119848381052842,False,False
+2025,3,first_time,multipartite,100,EQUINOR,MACQUARIE,10.116082945341926,False,False
+2025,3,any_occurrence,company_only,1,BLACKSTONE,VISTA,16.132149007348758,False,True
+2025,3,any_occurrence,company_only,2,BCI,MACQUARIE,15.881568693829697,False,True
+2025,3,any_occurrence,company_only,3,NBIM,PLD,15.50586932916877,True,True
+2025,3,any_occurrence,company_only,4,BLACKSTONE,CDPQ,15.10251930101056,False,True
+2025,3,any_occurrence,company_only,5,ABERDEEN,MACQUARIE,14.788087137183192,False,True
+2025,3,any_occurrence,company_only,6,AIP,MACQUARIE,14.788087137183192,False,True
+2025,3,any_occurrence,company_only,7,CVC,EMMA,14.431118900875509,False,True
+2025,3,any_occurrence,company_only,8,CVC,NORDIC CAPITAL,14.280512491033436,False,True
+2025,3,any_occurrence,company_only,9,AUSTRALIANSUPER,DIGITALBRIDGE,14.23912700213094,False,True
+2025,3,any_occurrence,company_only,10,CVC,PLATINUM IVY,14.04534490877178,False,True
+2025,3,any_occurrence,company_only,11,ENGIE,MACQUARIE,13.797078046716525,False,True
+2025,3,any_occurrence,company_only,12,MACQUARIE,TA ASSOCIATES,13.749752070417559,False,True
+2025,3,any_occurrence,company_only,13,CINVEN,CVC,13.255879321876192,True,True
+2025,3,any_occurrence,company_only,14,ADH,ADRILL,13.17774461198282,False,True
+2025,3,any_occurrence,company_only,15,DIGITALBRIDGE,SWISS LIFE,13.150229467553375,False,True
+2025,3,any_occurrence,company_only,16,NORDIC CAPITAL,OTPP,12.401082338523226,False,True
+2025,3,any_occurrence,company_only,17,CARLYLE,GTCR,12.38958338670877,False,True
+2025,3,any_occurrence,company_only,18,INEOS,SINOPEC,12.2450679221063,False,True
+2025,3,any_occurrence,company_only,19,CD & R,CVC,12.167966196039668,False,True
+2025,3,any_occurrence,company_only,20,ARES,MACQUARIE,12.042070670844037,False,True
+2025,3,any_occurrence,company_only,21,PSPIB,SEGRO,12.03462855068382,True,True
+2025,3,any_occurrence,company_only,22,CARLYLE,TA ASSOCIATES,11.918475472324213,False,True
+2025,3,any_occurrence,company_only,23,DIGITALBRIDGE,SILVER LAKE,11.80957816626134,False,True
+2025,3,any_occurrence,company_only,24,EFMS,HG,11.732440873325489,False,True
+2025,3,any_occurrence,company_only,25,KKR,NOVO,11.598648092281028,False,True
+2025,3,any_occurrence,company_only,26,DIGITALBRIDGE,VANTAGE EMEA,11.465352676791806,False,True
+2025,3,any_occurrence,company_only,27,TA ASSOCIATES,WARBURG PINCUS,11.443859567368714,False,True
+2025,3,any_occurrence,company_only,28,ABERDEEN,AIP,11.383198248183787,False,True
+2025,3,any_occurrence,company_only,29,GIP,KKR,11.180055219387816,False,True
+2025,3,any_occurrence,company_only,30,APOLLO,CPP INVESTMENTS,11.164916593976193,False,True
+2025,3,any_occurrence,company_only,31,CD & R,STONE POINT,11.100345484222077,False,True
+2025,3,any_occurrence,company_only,32,MACQUARIE,ONE,11.063669322209313,False,True
+2025,3,any_occurrence,company_only,33,MACQUARIE,PSP,11.044896827834572,False,True
+2025,3,any_occurrence,company_only,34,EFMS,PERMIRA,10.995419798042407,False,True
+2025,3,any_occurrence,company_only,35,CINVEN,PLATINUM IVY,10.87239562380784,False,True
+2025,3,any_occurrence,company_only,36,DIGITALBRIDGE,EQUITIX,10.837014140744612,False,True
+2025,3,any_occurrence,company_only,37,KKR,TELEFONICA,10.816327238759884,False,True
+2025,3,any_occurrence,company_only,38,FRANCISCO PARTNERS,TA ASSOCIATES,10.810796241045583,False,True
+2025,3,any_occurrence,company_only,39,KKR,OTPP,10.788943167775571,False,True
+2025,3,any_occurrence,company_only,40,KKR,VERITAS,10.747653640968329,False,True
+2025,3,any_occurrence,company_only,41,CVC,HARGREAVES LANSDOWN,10.700441600547157,False,True
+2025,3,any_occurrence,company_only,42,CDPQ,OTPP,10.651061763117472,False,True
+2025,3,any_occurrence,company_only,43,BCI,KKR,10.64526273545563,False,True
+2025,3,any_occurrence,company_only,44,BYGGFAKTA,MACQUARIE,10.579836138532258,False,True
+2025,3,any_occurrence,company_only,45,CERTAIN DIGI ASSETS IN SPAIN,MACQUARIE,10.579836138532258,False,True
+2025,3,any_occurrence,company_only,46,DATA REALTY,MACQUARIE,10.579836138532258,False,True
+2025,3,any_occurrence,company_only,47,MACQUARIE,PRIME DATA CENTERS,10.579836138532258,False,True
+2025,3,any_occurrence,company_only,48,MACQUARIE,SSCP,10.579836138532258,False,True
+2025,3,any_occurrence,company_only,49,KKR,TPG,10.546747900102437,False,True
+2025,3,any_occurrence,company_only,50,KKR,PAI PARTNERS,10.518560317813076,False,True
+2025,3,any_occurrence,company_only,51,GIP,ORSTED,10.508879832276271,False,True
+2025,3,any_occurrence,company_only,52,CARLYLE,MACQUARIE,10.475487374798892,False,True
+2025,3,any_occurrence,company_only,53,BLACKSTONE,MDP,10.41031439682195,False,True
+2025,3,any_occurrence,company_only,54,CLEARLAKE,TA ASSOCIATES,10.404171164508686,False,True
+2025,3,any_occurrence,company_only,55,NOVO,TA ASSOCIATES,10.394676411429316,False,True
+2025,3,any_occurrence,company_only,56,VISTA,WARBURG PINCUS,10.359659451317539,False,True
+2025,3,any_occurrence,company_only,57,FLS,NYK,10.321437410841359,False,True
+2025,3,any_occurrence,company_only,58,GEOGAS,NYK,10.321437410841359,False,True
+2025,3,any_occurrence,company_only,59,MARIGOLD,NYK,10.321437410841359,False,True
+2025,3,any_occurrence,company_only,60,CD & R,PERMIRA,10.295545990343035,False,True
+2025,3,any_occurrence,company_only,61,AUSTRALIANSUPER,VANTAGE EMEA,10.250723573297527,False,True
+2025,3,any_occurrence,company_only,62,NBIM,SWISS LIFE,10.217991227540164,False,True
+2025,3,any_occurrence,company_only,63,ANWEI WIND POWER,MACQUARIE,10.203895896397578,False,True
+2025,3,any_occurrence,company_only,64,CHINFENG WIND POWER,MACQUARIE,10.203895896397578,False,True
+2025,3,any_occurrence,company_only,65,CHUNGWEI WIND POWER,MACQUARIE,10.203895896397578,False,True
+2025,3,any_occurrence,company_only,66,LUWEI WIND POWER,MACQUARIE,10.203895896397578,False,True
+2025,3,any_occurrence,company_only,67,MACQUARIE,TONGWEI WIND POWER,10.203895896397578,False,True
+2025,3,any_occurrence,company_only,68,MACQUARIE,WPD,10.203895896397578,False,True
+2025,3,any_occurrence,company_only,69,AUSTRALIANSUPER,SWISS LIFE,10.193700727349928,False,True
+2025,3,any_occurrence,company_only,70,BLACKSTONE,STONE POINT,10.166058195585366,False,True
+2025,3,any_occurrence,company_only,71,HKSCAN SWEDEN,LANTMANNEN,10.135495983181599,False,True
+2025,3,any_occurrence,company_only,72,KKR,VODAFONE,10.040672740467455,False,True
+2025,3,any_occurrence,company_only,73,DIF,NYK,10.025457098353565,False,True
+2025,3,any_occurrence,company_only,74,MONTAGU,TA ASSOCIATES,9.977363699312043,False,True
+2025,3,any_occurrence,company_only,75,BLACKSTONE,INVENERGY IRH,9.95189167720542,False,True
+2025,3,any_occurrence,company_only,76,BLACKSTONE,INVENERGY RENEWABLES,9.95189167720542,False,True
+2025,3,any_occurrence,company_only,77,BAUPOST,KKR,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,78,COTIVITI,KKR,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,79,IMMEDICA,KKR,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,80,IMPILO,KKR,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,81,KKR,MARRIOTT ASSETS,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,82,KKR,METRONET,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,83,KKR,SYLVAN,9.892157358732666,False,True
+2025,3,any_occurrence,company_only,84,KKR,TMUS,9.892157358732666,True,True
+2025,3,any_occurrence,company_only,85,CVC,EPICOR,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,86,CVC,FIDELIO,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,87,CVC,FOXPOST,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,88,CVC,HEMPEL,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,89,CVC,HEMPEL INVEST,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,90,CVC,MAILSTEP,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,91,CVC,ODEVO,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,92,CVC,PACKETA,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,93,CVC,PARTNER IN PET FOOD,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,94,CVC,PON,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,95,CVC,RESURS,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,96,CVC,URUS,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,97,CVC,WALDAKT,9.869686298732596,False,True
+2025,3,any_occurrence,company_only,98,BLACKSTONE,CARLYLE,9.847542913472056,False,True
+2025,3,any_occurrence,company_only,99,GIP,MERIDIAM,9.783384044370516,False,True
+2025,3,any_occurrence,company_only,100,APOLLO,OAKTREE,9.750069790985524,False,True
+2025,3,any_occurrence,multipartite,1,BCI,MACQUARIE,15.278533780836462,False,True
+2025,3,any_occurrence,multipartite,2,BLACKSTONE,VISTA,14.981922458283172,False,True
+2025,3,any_occurrence,multipartite,3,CVC,NORDIC CAPITAL,13.797153019690567,False,True
+2025,3,any_occurrence,multipartite,4,MACQUARIE,TA ASSOCIATES,13.740721716779781,False,True
+2025,3,any_occurrence,multipartite,5,NBIM,PLD,13.71129108393183,True,True
+2025,3,any_occurrence,multipartite,6,CINVEN,CVC,13.568480249778691,True,True
+2025,3,any_occurrence,multipartite,7,ENGIE,MACQUARIE,13.515685998728141,False,True
+2025,3,any_occurrence,multipartite,8,DIGITALBRIDGE,SWISS LIFE,13.493414946933497,False,True
+2025,3,any_occurrence,multipartite,9,CARLYLE,GTCR,13.48976118898982,False,True
+2025,3,any_occurrence,multipartite,10,AUSTRALIANSUPER,DIGITALBRIDGE,13.129575948080081,False,True
+2025,3,any_occurrence,multipartite,11,CD & R,CVC,13.05833513959588,False,True
+2025,3,any_occurrence,multipartite,12,CVC,EMMA,13.020840933108852,False,True
+2025,3,any_occurrence,multipartite,13,CARLYLE,TA ASSOCIATES,12.778585150325464,False,True
+2025,3,any_occurrence,multipartite,14,CVC,PLATINUM IVY,12.685625384935161,False,True
+2025,3,any_occurrence,multipartite,15,BLACKSTONE,CDPQ,12.569620691903303,False,True
+2025,3,any_occurrence,multipartite,16,ABERDEEN,MACQUARIE,12.456524530689963,False,True
+2025,3,any_occurrence,multipartite,17,AIP,MACQUARIE,12.456524530689963,False,True
+2025,3,any_occurrence,multipartite,18,KKR,OTPP,12.164729082278171,False,True
+2025,3,any_occurrence,multipartite,19,GIP,KKR,12.099232339908637,False,True
+2025,3,any_occurrence,multipartite,20,KKR,TPG,12.0796730958289,False,True
+2025,3,any_occurrence,multipartite,21,ADH,ADRILL,11.988555278047425,False,True
+2025,3,any_occurrence,multipartite,22,BCI,KKR,11.90401950100823,False,True
+2025,3,any_occurrence,multipartite,23,KKR,TELEFONICA,11.835181188086993,False,True
+2025,3,any_occurrence,multipartite,24,NORDIC CAPITAL,OTPP,11.724413652098125,False,True
+2025,3,any_occurrence,multipartite,25,FRANCISCO PARTNERS,TA ASSOCIATES,11.71262336270091,False,True
+2025,3,any_occurrence,multipartite,26,TA ASSOCIATES,WARBURG PINCUS,11.593166929330035,False,True
+2025,3,any_occurrence,multipartite,27,CARLYLE,MACQUARIE,11.547521517698026,False,True
+2025,3,any_occurrence,multipartite,28,KKR,MACQUARIE,11.48331751217233,False,False
+2025,3,any_occurrence,multipartite,29,PSPIB,SEGRO,11.468941280030593,True,True
+2025,3,any_occurrence,multipartite,30,KKR,NOVO,11.379098643072066,False,True
+2025,3,any_occurrence,multipartite,31,NBIM,SWISS LIFE,11.259555461355603,False,True
+2025,3,any_occurrence,multipartite,32,BLACKSTONE,PERMIRA,11.178162218492394,False,True
+2025,3,any_occurrence,multipartite,33,EFMS,HG,11.062214661122535,False,True
+2025,3,any_occurrence,multipartite,34,INEOS,SINOPEC,10.977040056022176,False,True
+2025,3,any_occurrence,multipartite,35,DIGITALBRIDGE,SILVER LAKE,10.955047383133705,False,True
+2025,3,any_occurrence,multipartite,36,KKR,PAI PARTNERS,10.927403619612909,False,True
+2025,3,any_occurrence,multipartite,37,EFMS,PERMIRA,10.85486146771689,False,True
+2025,3,any_occurrence,multipartite,38,ARES,MACQUARIE,10.79807283737086,False,True
+2025,3,any_occurrence,multipartite,39,CDPQ,OTPP,10.774283327583545,False,True
+2025,3,any_occurrence,multipartite,40,BLACKSTONE,CARLYLE,10.73574546502082,False,True
+2025,3,any_occurrence,multipartite,41,DIGITALBRIDGE,VANTAGE EMEA,10.714818361424985,False,True
+2025,3,any_occurrence,multipartite,42,APOLLO,CPP INVESTMENTS,10.68565005818291,False,True
+2025,3,any_occurrence,multipartite,43,BROOKFIELD,OTPP,10.655735440471808,False,True
+2025,3,any_occurrence,multipartite,44,CLEARLAKE,TA ASSOCIATES,10.623949361903726,False,True
+2025,3,any_occurrence,multipartite,45,CD & R,PERMIRA,10.565432322823773,False,True
+2025,3,any_occurrence,multipartite,46,CD & R,STONE POINT,10.381894688075484,False,True
+2025,3,any_occurrence,multipartite,47,AUSTRALIANSUPER,SWISS LIFE,10.372310648807503,False,True
+2025,3,any_occurrence,multipartite,48,GIP,TOTALENERGIES,10.258322885763663,False,True
+2025,3,any_occurrence,multipartite,49,TA ASSOCIATES,VISTA,10.172974535859089,False,True
+2025,3,any_occurrence,multipartite,50,ABP,OMERS,10.130300454660361,False,True
+2025,3,any_occurrence,multipartite,51,MACQUARIE,PSP,10.113388947137816,False,True
+2025,3,any_occurrence,multipartite,52,BLACKSTONE,MDP,10.109942524281912,False,True
+2025,3,any_occurrence,multipartite,53,CINVEN,OTPP,10.05228134330846,False,True
+2025,3,any_occurrence,multipartite,54,HG,PERMIRA,10.02756621131669,False,True
+2025,3,any_occurrence,multipartite,55,EDF,MITSUI,10.015392153581637,False,True
+2025,3,any_occurrence,multipartite,56,CD & R,TPG,9.996783149806737,False,True
+2025,3,any_occurrence,multipartite,57,GIP,ORSTED,9.957508558742967,False,True
+2025,3,any_occurrence,multipartite,58,CVC,DIF,9.885069908891039,False,True
+2025,3,any_occurrence,multipartite,59,KKR,VODAFONE,9.87214288314437,False,True
+2025,3,any_occurrence,multipartite,60,GIP,MERIDIAM,9.86589791715909,False,True
+2025,3,any_occurrence,multipartite,61,GIP,OTPP,9.823157004097432,False,True
+2025,3,any_occurrence,multipartite,62,CVC,TA ASSOCIATES,9.822118177993866,False,False
+2025,3,any_occurrence,multipartite,63,ABERDEEN,AIP,9.806396965538049,False,True
+2025,3,any_occurrence,multipartite,64,BLACKSTONE,CPP INVESTMENTS,9.799287085132656,False,True
+2025,3,any_occurrence,multipartite,65,GIP,OMERS,9.753436189213751,False,True
+2025,3,any_occurrence,multipartite,66,MACQUARIE,ONE,9.751920244007534,False,True
+2025,3,any_occurrence,multipartite,67,BROOKFIELD,DIGITALBRIDGE,9.728730473975803,False,True
+2025,3,any_occurrence,multipartite,68,APOLLO,OAKTREE,9.722729110500753,False,True
+2025,3,any_occurrence,multipartite,69,CVC,KKR,9.717270757804803,True,True
+2025,3,any_occurrence,multipartite,70,DIGITALBRIDGE,EQUITIX,9.707599821411844,False,True
+2025,3,any_occurrence,multipartite,71,MONTAGU,TA ASSOCIATES,9.69456744686994,False,True
+2025,3,any_occurrence,multipartite,72,AUSTRALIANSUPER,VANTAGE EMEA,9.691486751169306,False,True
+2025,3,any_occurrence,multipartite,73,EQUINOR,TOTALENERGIES,9.647293318730926,False,True
+2025,3,any_occurrence,multipartite,74,HKSCAN SWEDEN,LANTMANNEN,9.608985021908222,False,True
+2025,3,any_occurrence,multipartite,75,BLACKSTONE,CVC,9.566276177856972,False,True
+2025,3,any_occurrence,multipartite,76,VISTA,WARBURG PINCUS,9.562140590437602,False,True
+2025,3,any_occurrence,multipartite,77,CDPQ,ENGIE,9.55742306923382,False,True
+2025,3,any_occurrence,multipartite,78,BLACKSTONE,STONE POINT,9.539792766588727,False,True
+2025,3,any_occurrence,multipartite,79,NBIM,PSPIB,9.523901493871332,False,True
+2025,3,any_occurrence,multipartite,80,CVC,HARGREAVES LANSDOWN,9.506837372514267,False,True
+2025,3,any_occurrence,multipartite,81,FLS,NYK,9.471695665064326,False,True
+2025,3,any_occurrence,multipartite,82,GEOGAS,NYK,9.471695665064326,False,True
+2025,3,any_occurrence,multipartite,83,MARIGOLD,NYK,9.471695665064326,False,True
+2025,3,any_occurrence,multipartite,84,BLACKSTONE,KKR,9.421660084950501,False,False
+2025,3,any_occurrence,multipartite,85,BLACKSTONE,MACQUARIE,9.417064583118048,False,True
+2025,3,any_occurrence,multipartite,86,SHELL,TOTALENERGIES,9.39459028087206,False,True
+2025,3,any_occurrence,multipartite,87,CINVEN,PLATINUM IVY,9.362899436565064,False,True
+2025,3,any_occurrence,multipartite,88,CVC,FOXPOST,9.283834297924919,False,True
+2025,3,any_occurrence,multipartite,89,CVC,PACKETA,9.283821980256336,False,True
+2025,3,any_occurrence,multipartite,90,BLACKSTONE,GOLDMAN SACHS,9.266641363071901,False,True
+2025,3,any_occurrence,multipartite,91,MSC,TTC,9.264391238022627,False,True
+2025,3,any_occurrence,multipartite,92,DIF,NYK,9.258869840940346,False,True
+2025,3,any_occurrence,multipartite,93,DIGITALBRIDGE,OMERS,9.245654532451804,False,True
+2025,3,any_occurrence,multipartite,94,CVC,MACQUARIE,9.233895206478905,False,False
+2025,3,any_occurrence,multipartite,95,CVC,MAILSTEP,9.214439546105396,False,True
+2025,3,any_occurrence,multipartite,96,KKR,TOTALENERGIES,9.189407931253662,False,False
+2025,3,any_occurrence,multipartite,97,KKR,VERITAS,9.144339530094824,False,True
+2025,3,any_occurrence,multipartite,98,CINVEN,KKR,9.141893499460108,True,True
+2025,3,any_occurrence,multipartite,99,CPPIB,GIP,9.11783421704956,False,True
+2025,3,any_occurrence,multipartite,100,GIP,MACQUARIE,9.111752852749534,False,False

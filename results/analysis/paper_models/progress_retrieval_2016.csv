@@ -1,0 +1,3 @@
+year,task,full_positives,retrieved_positives,retrieval_recall,scored_candidates,full_candidates
+2016,first_time,108,42,0.3888888888888889,1104699,36127137
+2016,any_occurrence,129,63,0.4883720930232558,1115313,36137751

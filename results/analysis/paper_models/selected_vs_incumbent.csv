@@ -1,0 +1,9 @@
+phase,task,method,selected,positives,hits100,precision100,recall100,mean_AP,mean_retrieval_recall,accuracy_top100,fit_window
+test,any_occurrence,tkatz,True,533,15,0.05,0.0281425891181988,0.0106341323906738,1.0,0.9999967333002096,2010-2019 development / 2013-2022 final (supervised); prior10 graph for spectral
+test,first_time,sector_logistic,True,417,3,0.01,0.0071942446043165,0.0013032971998619,0.4896117682741887,0.9999971069366193,2010-2019 development / 2013-2022 final (supervised); prior10 graph for spectral
+validation,any_occurrence,tkatz,True,616,29,0.0966666666666666,0.047077922077922,0.0234203038655493,1.0,0.9999954483593128,2010-2019 development / 2013-2022 final (supervised); prior10 graph for spectral
+validation,first_time,sector_logistic,True,443,8,0.0266666666666666,0.0180586907449209,0.0052299006202932,0.5531123943515972,0.999996142384984,2010-2019 development / 2013-2022 final (supervised); prior10 graph for spectral
+validation,first_time,incumbent_graph_logistic,,443,10,0.0333333333333333,0.0225733634311512,0.0058798731319237,,,1991-2019 development / 1991-2022 final
+test,first_time,incumbent_graph_logistic,,417,3,0.01,0.0071942446043165,0.0013981160358934,,,1991-2019 development / 1991-2022 final
+validation,any_occurrence,incumbent_graph_logistic,,616,19,0.0633333333333333,0.0308441558441558,0.0192659242551587,,,1991-2019 development / 1991-2022 final
+test,any_occurrence,incumbent_graph_logistic,,533,22,0.0733333333333333,0.0412757973733583,0.0144222225649378,,,1991-2019 development / 1991-2022 final

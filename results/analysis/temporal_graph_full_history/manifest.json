@@ -1,0 +1,23 @@
+{
+  "input_sha256": "1501290fe9d5a84aebaa3b7e1d818ec632722e72da6628e9e4245a791812c030",
+  "architecture": "2-layer GCN + GRUCell + symmetric MLP",
+  "first_history_year": 1990,
+  "training_targets": [
+    1991,
+    2022
+  ],
+  "test_target": 2025,
+  "windows": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "first_time_only": false,
+  "epochs": 20,
+  "hidden": 16,
+  "negative_ratio": 20,
+  "seed": 42,
+  "torch_version": "2.15.0",
+  "early_window_policy": "available graphs only, starting at 1990; no pre-history padding"
+}

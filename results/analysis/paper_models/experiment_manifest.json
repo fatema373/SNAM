@@ -1,0 +1,64 @@
+{
+  "input_sha256": "37ad46f624befddce21ce843679aa5b5e66e363b35c6b9ec43ff76b256ca8951",
+  "case_sha256": "1501290fe9d5a84aebaa3b7e1d818ec632722e72da6628e9e4245a791812c030",
+  "seed": 42,
+  "selected": {
+    "any_occurrence": "tkatz",
+    "first_time": "sector_logistic"
+  },
+  "spectral_rank": 100,
+  "theta": 0.2,
+  "history_window": 10,
+  "retrieval_cosine": 0.2,
+  "features": [
+    "log_min_cases",
+    "log_max_cases",
+    "log_min_recent5_cases",
+    "log_max_recent5_cases",
+    "log_min_degree",
+    "log_max_degree",
+    "log_min_gap",
+    "log_max_gap",
+    "log_common_neighbors",
+    "log_pair_cases",
+    "pair_recency",
+    "log_resource_allocation",
+    "log_local_path",
+    "tsvd_scaled",
+    "tkatz_scaled",
+    "sector2_cosine",
+    "sector3_cosine",
+    "log_min_sector_cases",
+    "log_max_sector_cases",
+    "log_min_sector_breadth",
+    "log_max_sector_breadth",
+    "log_decayed_pair_weight"
+  ],
+  "development_targets": [
+    2010,
+    2019
+  ],
+  "validation": [
+    2020,
+    2022
+  ],
+  "final_targets": [
+    2013,
+    2022
+  ],
+  "test": [
+    2023,
+    2025
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "source_papers": [
+    "10.1145/1921632.1921636",
+    "10.1140/epjb/e2009-00335-8",
+    "10.1145/2939672.2939708"
+  ]
+}

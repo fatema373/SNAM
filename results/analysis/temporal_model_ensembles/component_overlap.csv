@@ -1,0 +1,7 @@
+model_a,model_b,shared_top100,jaccard
+logistic,pair_memory,38,0.2345679012345679
+logistic,pair_mlp,81,0.680672268907563
+logistic,shared_3yr,89,0.8018018018018018
+pair_memory,pair_mlp,44,0.28205128205128205
+pair_memory,shared_3yr,43,0.27388535031847133
+pair_mlp,shared_3yr,92,0.8518518518518519

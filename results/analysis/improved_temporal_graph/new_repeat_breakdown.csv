@@ -1,0 +1,8 @@
+config,repeated,predictions,hits
+logistic,False,1,0
+logistic,True,99,7
+pair_memory,True,100,4
+pair_mlp,False,1,0
+pair_mlp,True,99,8
+shared_3yr,False,1,0
+shared_3yr,True,99,8

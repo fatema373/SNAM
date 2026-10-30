@@ -1,0 +1,25 @@
+{
+  "configs": {
+    "any_occurrence": [
+      "active5",
+      1
+    ],
+    "first_time": [
+      "active5",
+      1
+    ]
+  },
+  "probability_thresholds": {
+    "any_occurrence": 0.01,
+    "first_time": 0.01
+  },
+  "fitting_targets": [
+    1991,
+    2018
+  ],
+  "calibration_year": 2019,
+  "selection_years": [
+    2020,
+    2021
+  ]
+}

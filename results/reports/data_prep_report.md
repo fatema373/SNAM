@@ -5,9 +5,9 @@
 - Date: initiation_date; cases without one (dropped from edges): 149
 - Cases with 0 / 1 / 2+ parsed companies: 0 / 59 / 10,276
 - Spacing/hyphen spelling variants merged: 85 names into 85 (e.g. ABN-AMRO -> ABN AMRO, AKZONOBEL -> AKZO NOBEL, ALIMENTATION COUCHE-TARD -> ALIMENTATION COUCHE TARD)
-- Case-company edges: 25,143
-- Distinct companies: 14,102
-- Within-case company pairs (with repeats): 21,513
+- Case-company edges: 25,141
+- Distinct companies: 14,100
+- Within-case company pairs (with repeats): 21,509
 
 ## Case outcomes (from EC decision types)
 - Cases with a Phase 2 investigation: 308
@@ -38,7 +38,7 @@
 |   1994 |   95.00 |             2.08 |
 |   1995 |  110.00 |             2.06 |
 |   1996 |  131.00 |             2.07 |
-|   1997 |  168.00 |             2.24 |
+|   1997 |  168.00 |             2.23 |
 |   1998 |  222.00 |             2.19 |
 |   1999 |  279.00 |             2.17 |
 |   2000 |  330.00 |             2.39 |
@@ -50,7 +50,7 @@
 |   2006 |  354.00 |             2.37 |
 |   2007 |  402.00 |             2.29 |
 |   2008 |  350.00 |             2.36 |
-|   2009 |  259.00 |             2.48 |
+|   2009 |  259.00 |             2.47 |
 |   2010 |  273.00 |             2.43 |
 |   2011 |  315.00 |             2.53 |
 |   2012 |  281.00 |             2.50 |
@@ -77,8 +77,8 @@
 | GOLDMAN SACHS |     108 |
 | CARLYLE       |      96 |
 | BLACKSTONE    |      92 |
-| CINVEN        |      69 |
 | MACQUARIE     |      69 |
+| CINVEN        |      69 |
 | SIEMENS       |      67 |
 | ALLIANZ       |      57 |
 | APOLLO        |      56 |
@@ -90,5 +90,5 @@
 | BROOKFIELD    |      46 |
 | ADVENT        |      45 |
 | CPPIB         |      45 |
-| TPG           |      44 |
+| PSPIB         |      44 |
 | OTPP          |      44 |

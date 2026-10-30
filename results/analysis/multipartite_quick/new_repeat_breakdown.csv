@@ -1,0 +1,12 @@
+window,task,method,previously_linked,predictions,hits
+1,any_occurrence,company_only,False,2,0
+1,any_occurrence,company_only,True,98,3
+1,any_occurrence,multipartite,False,5,0
+1,any_occurrence,multipartite,True,95,3
+1,first_time,company_only,False,100,0
+1,first_time,multipartite,False,100,0
+3,any_occurrence,company_only,True,100,4
+3,any_occurrence,multipartite,False,6,0
+3,any_occurrence,multipartite,True,94,5
+3,first_time,company_only,False,100,0
+3,first_time,multipartite,False,100,0
