@@ -1,0 +1,13 @@
+option,phase,year,ap_in_list,hits10,hits25,hits50,hits100,hits500,hits1000
+baseline_score_only,validation,2020,0.11311350424287411,1,4,5,5,13,18
+baseline_score_only,validation,2021,0.09280625923864645,1,3,3,6,15,24
+baseline_score_only,validation,2022,0.12660728293051893,4,4,5,11,25,50
+score_type,validation,2020,0.08792887988925424,1,1,2,3,14,18
+score_type,validation,2021,0.10758903572178867,2,2,3,4,21,24
+score_type,validation,2022,0.1379611574837198,4,4,6,9,28,50
+score_documents,validation,2020,0.11134096914464772,1,4,5,5,8,18
+score_documents,validation,2021,0.10340719301810825,2,4,4,7,17,24
+score_documents,validation,2022,0.13646808880623298,3,4,4,11,41,50
+score_type_documents,validation,2020,0.08518405242202386,1,1,3,4,10,18
+score_type_documents,validation,2021,0.1228102157330631,2,2,4,4,20,24
+score_type_documents,validation,2022,0.15070863226231207,3,3,5,15,38,50

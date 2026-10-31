@@ -1,4 +1,3 @@
 task,previously_linked,predictions,hits
-any_occurrence,False,6,0
-any_occurrence,True,294,22
+any_occurrence,True,300,19
 first_time,False,300,3

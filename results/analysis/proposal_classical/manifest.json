@@ -1,0 +1,24 @@
+{
+  "input_hashes": {
+    "cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "case_company_edges_clean.parquet": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6"
+  },
+  "dcsbm_groups": "louvain",
+  "group_grid": [
+    50,
+    200,
+    "louvain"
+  ],
+  "seed": 42,
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ],
+  "elapsed_seconds": 227
+}

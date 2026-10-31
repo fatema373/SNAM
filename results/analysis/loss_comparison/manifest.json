@@ -1,5 +1,5 @@
 {
-  "input_hash": "44802fd1a4148d440962703ad1033e6a6a4f93cc9ec6786ec1647111eba5c0fa",
+  "input_hash": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
   "seeds": [
     42,
     43,
@@ -103,7 +103,7 @@
     }
   ],
   "selected": {
-    "focal": "focal_a0.25_g1",
+    "focal": "focal_a0.5_g1",
     "weighted_ce": "weighted_ce_w1"
   },
   "development_targets": [
@@ -124,5 +124,5 @@
     2024,
     2025
   ],
-  "elapsed_seconds": 708.5304107666016
+  "elapsed_seconds": 884.3958532810211
 }

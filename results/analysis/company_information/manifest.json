@@ -1,0 +1,26 @@
+{
+  "input_hash": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
+  "selected": "score_type_documents",
+  "interval": {
+    "frozen": "score_type_documents",
+    "difference": -3.0,
+    "low": -10.5,
+    "high": 4.0,
+    "cases": 1141
+  },
+  "usable_documents": 2686,
+  "documents": 2915,
+  "labelled_companies": 202,
+  "seed": 42,
+  "first_train": 2015,
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ]
+}

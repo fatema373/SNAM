@@ -1,10 +1,9 @@
 task,window,previously_linked,predictions,hits
-any_occurrence,1,False,3,0
-any_occurrence,1,True,297,13
+any_occurrence,1,True,300,12
 any_occurrence,3,True,300,18
-any_occurrence,5,True,300,17
+any_occurrence,5,True,300,16
 any_occurrence,10,True,300,20
 first_time,1,False,300,2
-first_time,3,False,300,2
+first_time,3,False,300,3
 first_time,5,False,300,5
 first_time,10,False,300,5

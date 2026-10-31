@@ -1,0 +1,7 @@
+{
+  "selected": {
+    "any": "logistic_base",
+    "first": "dygformer_features"
+  },
+  "rule": "validation hits100, hits500, hits1000"
+}

@@ -1,0 +1,5 @@
+{
+  "selected": "trees_medium|base+pair|all_years",
+  "members": null,
+  "rule": "validation hits100, then AP"
+}

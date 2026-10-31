@@ -1,0 +1,4 @@
+{
+  "selected": "logistic_repeat_pairs",
+  "rule": "validation hits100, then AP"
+}

@@ -1,0 +1,4 @@
+{
+  "selected": "score_type_documents",
+  "rule": "validation hits100, then AP in list"
+}

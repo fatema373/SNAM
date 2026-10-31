@@ -1,0 +1,9 @@
+task,model,reference,difference,low,high,cases,frozen_choice
+any,gnn_current,logistic_base,-1.1102230246251565e-16,-2.3333333333333335,2.6666666666666665,414,False
+any,gnn_sector,logistic_base,-1.1102230246251565e-16,-2.3333333333333335,2.6666666666666665,414,False
+any,gnn_regulation,logistic_base,-1.1102230246251565e-16,-2.3333333333333335,2.6666666666666665,414,False
+any,gnn_both,logistic_base,0.33333333333333326,-2.0,3.0,414,False
+any,logistic_base,gnn_current,1.1102230246251565e-16,-2.6666666666666665,2.3333333333333335,414,True
+any,gnn_sector,gnn_current,0.0,0.0,0.0,414,False
+any,gnn_regulation,gnn_current,0.0,0.0,0.0,414,False
+any,gnn_both,gnn_current,0.33333333333333337,0.0,1.0,414,False

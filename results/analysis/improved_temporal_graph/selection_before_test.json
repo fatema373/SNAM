@@ -1,4 +1,4 @@
 {
-  "selected_graph": "shared_3yr",
+  "selected_graph": "shared_1yr",
   "rule": "validation hits100, then hits500, fewer parameters, shorter window, name"
 }

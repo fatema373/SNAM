@@ -1,0 +1,22 @@
+{
+  "input_hash": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
+  "options": 43,
+  "selected": "forest|flags",
+  "interval": {
+    "frozen": "forest|flags",
+    "difference": -2.0,
+    "low": -10.0,
+    "high": 6.0
+  },
+  "seed": 42,
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ]
+}

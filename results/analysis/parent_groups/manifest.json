@@ -1,0 +1,28 @@
+{
+  "input_hash": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
+  "mapping": {
+    "labels_mapped": 253,
+    "groups": 64,
+    "rows_changed": 549,
+    "rows_merged_inside_a_case": 54,
+    "companies_before": 14640,
+    "companies_after": 14387
+  },
+  "same_target_interval": {
+    "difference": -2.0,
+    "low": -6.0,
+    "high": 2.0,
+    "cases": 103
+  },
+  "seed": 42,
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ]
+}

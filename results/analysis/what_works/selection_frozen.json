@@ -1,0 +1,7 @@
+{
+  "selected": {
+    "any": "neural_features_only",
+    "first": "tree_rich_first"
+  },
+  "rule": "validation hits100, hits500, hits1000"
+}

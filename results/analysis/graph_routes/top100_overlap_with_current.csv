@@ -1,0 +1,5 @@
+model,shared_min,shared_mean,shared_max
+gnn_both,98,99.11111111111111,100
+gnn_regulation,99,99.44444444444444,100
+gnn_sector,98,99.33333333333333,100
+logistic_base,80,86.44444444444444,90

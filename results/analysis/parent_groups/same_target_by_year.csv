@@ -1,0 +1,13 @@
+data,phase,year,positives,hits10,hits25,hits50,hits100,hits500,hits1000
+original,validation,2020,37,2,5,6,6,14,22
+grouped,validation,2020,37,1,6,6,6,14,21
+original,validation,2021,58,2,4,4,7,20,27
+grouped,validation,2021,58,2,4,4,8,19,27
+original,validation,2022,88,4,4,5,11,28,52
+grouped,validation,2022,88,2,4,5,10,27,53
+original,test,2023,44,1,3,5,8,19,24
+grouped,test,2023,44,0,3,4,8,19,23
+original,test,2024,35,3,4,7,8,15,20
+grouped,test,2024,35,3,4,4,7,17,21
+original,test,2025,35,2,2,3,5,11,13
+grouped,test,2025,35,2,2,3,4,12,13

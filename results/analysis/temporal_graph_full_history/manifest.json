@@ -1,5 +1,5 @@
 {
-  "input_sha256": "1501290fe9d5a84aebaa3b7e1d818ec632722e72da6628e9e4245a791812c030",
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
   "architecture": "2-layer GCN + GRUCell + symmetric MLP",
   "first_history_year": 1990,
   "training_targets": [
@@ -18,6 +18,6 @@
   "hidden": 16,
   "negative_ratio": 20,
   "seed": 42,
-  "torch_version": "2.15.0",
+  "torch_version": "2.15.0+cpu",
   "early_window_policy": "available graphs only, starting at 1990; no pre-history padding"
 }

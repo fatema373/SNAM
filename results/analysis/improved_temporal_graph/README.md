@@ -1,45 +1,41 @@
-# Improved temporal graph model: results
+# Improved temporal graph model
 
-[Notebook](../../../notebooks/improved_temporal_graph.ipynb) · [Full earlier report](../../../docs/updates/IMPROVED_MODEL_RESULTS_detailed_2026-10-30.md)
+[Notebook](../../../notebooks/improved_temporal_graph.ipynb)
+
+Retrained 30–31 October 2026 on the current dataset (10,169 cases, 14,878 participant labels). The data hash is in the manifest.
 
 ## Result
 
-The selected temporal GNN recovered **8 correct pairs in its top 100 for 2025**. Precision was 8%; recall was4.10% of 195 eligible positive pairs. All eight were repeat relationships, across six cases.
+The selected temporal GNN found **5 correct pairs in its top 100 for 2025**: 5% precision and 2.72% recall of 184 positives. All five are repeats, across five cases. That improves on the minimal GNN's 0/100, but the feature-only neural model and the logistic control also found 5, with the same five pairs, so graph layers have not shown added value.
 
-| Method | Correct /100 |
-|---|---:|
-| Improved temporal GNN | 8 |
-| Feature-only neural model | 8 |
-| Matched logistic control | 7 |
-| Historical pair memory | 4 |
+| Method | Validation /300 | Test /100 | Recall | Test /1000 |
+|---|---:|---:|---:|---:|
+| Improved 1-year temporal GNN | 20 | 5 | 2.72% | 13 |
+| Feature-only neural model | 21 | 5 | 2.72% | 12 |
+| Logistic control | 20 | 5 | 2.72% | 13 |
+| Pair memory | 22 | 3 | 1.63% | 10 |
 
-An earlier validated logistic model also found 8 under a different sampling schedule. The GNN improves on the minimal model's 0/100, but its graph layers have not shown added predictive value over the simpler controls.
+The relational GNN found 0/300 on validation without pair features and 19/300 with them. The gain comes from those features.
 
 ## What changed
 
-Added historical company activity, sector identities and an explicit pair-history input. Compared shared and relation-specific messages, one/three-year graph sequences, a version without pair features and mixed hard negatives.
+Added historical company activity, sector identities and pair-history input. Compared shared and relation-specific messages, 1-year and 3-year graph sequences, a version without pair features and mixed hard negatives. Validation selected shared messages with one annual graph (`shared_1yr`).
 
-The selected model uses shared messages and three annual graphs. Its GRU remains trained jointly with the graph encoder and pair decoder. It is a temporal GNN; it is not the earlier static SVD model.
+## Method
 
-## How it was tested
+- History from 1990. Fit 1991–2019, select on 2020–2022, refit through 2022, test 2025.
+- Hidden size 16, 25 epochs, learning rate 0.001, seed 42.
+- All 99,920,316 known-company candidate pairs are scored.
 
-- Initial history: 1990.
-- Fit targets: 1991–2019; choose settings using 2020–2022.
-- Refit through 2022; evaluate 2025.
-- Fixed neural settings: 16 hidden units, 25 epochs, learning rate 0.001.
-- Score all 88,824,456 known-company candidate pairs, containing 195 positives.
-- Three graph inputs cover 2022–2024. Cumulative summary features use all prior history.
+## Limits
 
-The corresponding relational model recovered 0/300 validation hits without pair-history features and 21/300 with them. Relation-specific weights and mixed hard negatives were not selected. The feature-only model matched the selected GNN, so the experiment does not establish that message passing improves prediction.
+These are exploratory results: the evaluation years were used in earlier experiments, pairs from one case are dependent, and companies not seen before the forecast year cannot be scored. Scores are rankings, not calibrated probabilities. No 2026 forecast was produced.
 
-## Limits and files
+## Files
 
-The evaluation year has been reused. Names, initiation dates and current-export metadata retain their documented limitations. Unknown future companies are excluded. Raw scores are not calibrated probabilities, and no 2026 forecast was produced.
-
-- [Correct pairs and source case IDs](correct_predictions_2025.csv)
+- [Correct pairs and case IDs](correct_predictions_2025.csv)
 - [Test metrics](test_metrics.csv)
+- [Benchmark comparison](benchmark_comparison.csv)
 - [Validation comparisons](validation_selection.csv)
-- [New/repeat breakdown](new_repeat_breakdown.csv)
-- [Input hashes and settings](manifest.json)
-
-Saved checkpoints, the scaler and linear coefficients reproduce the recorded scores. The model implementation, labels and time cutoffs were checked; the independent review did not repeat full scoring. [Current project checks and status](../../../PROJECT_UPDATE.md).
+- [New and repeat hits](new_repeat_breakdown.csv)
+- [Settings and input hashes](manifest.json)

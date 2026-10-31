@@ -1,0 +1,12 @@
+task,model,reference,difference,low,high,cases,frozen_choice
+any,tree_base,logistic_base,-7.666666666666668,-15.333333333333334,-0.5000000000000007,414,False
+any,tree_rich,logistic_base,-5.333333333333334,-11.666666666666668,0.4999999999999994,414,False
+any,tree_rich_hard,logistic_base,-18.0,-26.0,-10.833333333333334,414,False
+any,gnn_cross_entropy,logistic_base,-1.3333333333333335,-5.0,2.0,414,False
+any,gnn_weighted_ce,logistic_base,-1.1102230246251565e-16,-2.3333333333333335,2.6666666666666665,414,False
+any,gnn_focal,logistic_base,-2.333333333333334,-6.666666666666667,1.6666666666666665,414,False
+any,neural_features_only,logistic_base,-3.666666666666667,-8.341666666666661,0.6666666666666665,414,True
+any,pair_memory,logistic_base,-4.0,-10.0,1.0,414,False
+first,tree_rich_first,logistic_first,0.33333333333333315,-3.0,3.166666666666666,337,True
+first,tree_rich_hard_first,logistic_first,-2.666666666666667,-6.166666666666667,0.0,337,False
+first,resource_allocation,logistic_first,-3.0,-6.5,-0.5,337,False

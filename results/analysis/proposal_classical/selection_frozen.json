@@ -1,0 +1,4 @@
+{
+  "dcsbm_groups": "louvain",
+  "rule": "any-pair validation hits100, hits500, hits1000"
+}

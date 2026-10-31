@@ -1,0 +1,5 @@
+option,hits10,hits25,hits50,hits100,hits500,hits1000,ap_in_list
+score_type_documents,6,6,12,23,68,92,0.11956763347246635
+score_documents,6,12,13,23,66,92,0.11707208365632965
+baseline_score_only,6,11,13,22,53,92,0.11084234880401317
+score_type,7,7,11,16,63,92,0.11115969103158757

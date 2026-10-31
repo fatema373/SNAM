@@ -10,7 +10,7 @@
     ]
   },
   "probability_thresholds": {
-    "any_occurrence": 0.01,
+    "any_occurrence": 0.05,
     "first_time": 0.01
   },
   "fitting_targets": [
