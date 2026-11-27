@@ -11,12 +11,21 @@ The project asks whether two previously observed participants will share a merge
 ## Final model (27 November 2026): Partner-Choice Temporal Graph Neural Network
 
 **Our final model is the Partner-Choice Temporal Graph Neural Network with historical-negative training.** We trained it
-on the same EU merger data, with the same test, as the methods from the literature. It ranks future connections
-better than every one of them:
+on the same EU merger data, with the same test, as the methods from the literature. We compare them in two ways.
+
+**1. Ranking every pair (average precision).** Our model puts the real future connections higher in the ranking
+than every method from the literature. Its average precision is:
 - **14× the Temporal Graph Network** (Rossi et al. 2020)
 - **12× EdgeBank** (Poursafaei et al. 2022)
 - **4.9× DyGFormer** (Yu et al. 2023)
 - **1.8× Joint Logistic Regression**
+
+Every score here is small (ours is 0.0098), so these ratios are large even though each absolute gap is under 0.01.
+
+**2. Actual yes/no predictions (alert threshold chosen on validation data).**
+- **More accurate alerts.** About 2.7% of our alerts are correct, against 0.6–0.9% for the paper methods, so each of our alerts is 3–4× more likely to be right.
+- **They find more links, at a cost.** DyGFormer and EdgeBank find more real links than we do: 5.3 and 17.3 a year, against our 2.4 out of 142. To do that they raise 9× and 26× as many alerts.
+- **Overall (F1):** we beat the paper methods by 1.6–2.9×. Against Joint Logistic Regression the result is close: F1 0.019 against 0.017.
 
 Full details, every number and the protocol are in [results/analysis/final_tuned/README.md](results/analysis/final_tuned/README.md).
 
@@ -59,21 +68,56 @@ forecast year, using validation data only**: proposal 1 for 2015, the merged ver
 
 ### Results on our data
 
+#### Ranking every pair
+
 The main measure is average precision over every eligible pair: how well the real future links are ranked at the top
 among all ~100 million pairs. A random guess scores about 0.000002.
 
-| Model | Average precision | Our final model compared with it | ROC-AUC | ROC-AUC against old quiet pairs | Correct / false alerts per year |
-|---|---:|---:|---:|---:|---:|
-| **Partner-Choice Temporal Graph Neural Network (our final model)** | **0.0098** | — | 0.932 | **0.743** | 2.4 / 100 |
-| Proposal 1: Activity-Gated Partner-Choice Temporal Graph Neural Network | 0.0072 | +36% | 0.932 | 0.745 | 2.2 / 111 |
-| Proposal 2: Case-Level Partner-Choice Temporal Graph Neural Network | 0.0094 | +4% | 0.937 | 0.423 | 3.1 / 129 |
-| Joint Logistic Regression | 0.0056 | **+76%** | 0.938 | 0.472 | 2.7 / 117 |
-| Temporal Graph Network (Rossi et al. 2020) | 0.0007 | **+1,292%** | 0.895 | 0.729 | 1.6 / 348 |
-| DyGFormer (Yu et al. 2023) | 0.0020 | **+387%** | 0.895 | 0.353 | 5.3 / 906 |
-| EdgeBank (Poursafaei et al. 2022) | 0.0008 | **+1,117%** | 0.560 | 0.480 | 17.3 / 2,626 |
-| Count of earlier joint cases | 0.0091 | +8% | 0.593 | 0.102 | 2.7 / 191 |
-| Earlier partner-choice model without historical negatives | 0.0103 | −5% | 0.937 | 0.409 | 4.1 / 124 |
-| Same partner-choice model without the graph encoder | 0.0099 | −1% | 0.939 | 0.724 | 3.0 / 113 |
+The comparison column is **ours ÷ theirs − 1, computed on average precision only**. It compares ranking scores, not
+numbers of predictions; the next table shows those. Because every score is below 0.011, a small absolute gap gives a
+large percentage: 0.0098 against 0.0007 is +1,292%, or 13.9 times.
+
+| Model | Average precision | Our average precision compared with theirs | ROC-AUC | ROC-AUC against old quiet pairs |
+|---|---:|---:|---:|---:|
+| **Partner-Choice Temporal Graph Neural Network (our final model)** | **0.0098** | — | 0.932 | **0.743** |
+| Proposal 1: Activity-Gated Partner-Choice Temporal Graph Neural Network | 0.0072 | +36% (1.4×) | 0.932 | 0.745 |
+| Proposal 2: Case-Level Partner-Choice Temporal Graph Neural Network | 0.0094 | +4% (1.04×) | 0.937 | 0.423 |
+| Joint Logistic Regression | 0.0056 | **+76% (1.8×)** | 0.938 | 0.472 |
+| Temporal Graph Network (Rossi et al. 2020) | 0.0007 | **+1,292% (13.9×)** | 0.895 | 0.729 |
+| DyGFormer (Yu et al. 2023) | 0.0020 | **+387% (4.9×)** | 0.895 | 0.353 |
+| EdgeBank (Poursafaei et al. 2022) | 0.0008 | **+1,117% (12.2×)** | 0.560 | 0.480 |
+| Count of earlier joint cases | 0.0091 | +8% (1.08×) | 0.593 | 0.102 |
+| Earlier partner-choice model without historical negatives | 0.0103 | −5% (0.95×) | 0.937 | 0.409 |
+| Same partner-choice model without the graph encoder | 0.0099 | −1% (0.99×) | 0.939 | 0.724 |
+
+#### Actual predictions: correct alerts, precision and recall
+
+Each model raises an alert for every pair whose score is above a threshold. The threshold is chosen on the validation
+year to maximise F1, then frozen for the test year. Counts are per forecast year, averaged over the three forecasts
+and three training runs. Each forecast year has on average **142 real links** among about 68 million pairs: 102 in
+2015, 140 in 2020 and 184 in 2025.
+
+| Model | Alerts per year | Correct | False alerts | Precision | Recall | F1 | Our F1 compared with theirs |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **Partner-Choice Temporal Graph Neural Network (our final model)** | 103 | 2.4 | 100 | **2.7%** | 1.6% | **0.019** | — |
+| Proposal 1: Activity-Gated Partner-Choice Temporal Graph Neural Network | 114 | 2.2 | 111 | 2.2% | 1.3% | 0.015 | +29% |
+| Proposal 2: Case-Level Partner-Choice Temporal Graph Neural Network | 132 | 3.1 | 129 | 2.2% | 2.0% | 0.018 | +6% |
+| Joint Logistic Regression | 120 | 2.7 | 117 | 2.1% | 1.7% | 0.017 | +14% |
+| Temporal Graph Network (Rossi et al. 2020) | 350 | 1.6 | 348 | 0.9% | 1.1% | 0.006 | **+194% (2.9×)** |
+| DyGFormer (Yu et al. 2023) | 911 | 5.3 | 906 | 0.7% | 3.4% | 0.009 | **+109% (2.1×)** |
+| EdgeBank (Poursafaei et al. 2022) | 2,643 | 17.3 | 2,626 | 0.6% | 11.9% | 0.012 | **+56% (1.6×)** |
+| Count of earlier joint cases | 193 | 2.7 | 191 | 3.3% | 1.7% | 0.014 | +35% |
+| Earlier partner-choice model without historical negatives | 128 | 4.1 | 124 | 2.7% | 2.6% | 0.023 | −17% |
+| Same partner-choice model without the graph encoder | 116 | 3.0 | 113 | 2.2% | 2.0% | 0.020 | −5% |
+
+Precision, recall and F1 are averaged over the nine forecast-and-run combinations, so they differ slightly from
+dividing the averaged counts.
+
+What the two tables say together:
+- **Against the paper methods:** our alerts are 3–4× more often correct. DyGFormer and EdgeBank find more real links, but only by raising 9× and 26× as many alerts, and over 99% of their alerts are wrong.
+- **Against Joint Logistic Regression:** our ranking lead (+76% average precision) is much larger than our lead at the alert threshold (+14% F1). Both models find about 2–3 real links a year.
+- **Two of our own variants have slightly higher F1:** the earlier partner-choice model and the version without the graph encoder.
+- **By year, our final model found** 0 of 102 real links in 2015, 4.0 of 140 in 2020 and 3.3 of 184 in 2025.
 
 ### Published scores from the papers, next to ours
 
@@ -105,6 +149,7 @@ Graph Network falls from 0.985 to 0.913 on its own metric. Our model stays above
 ### Limitations
 
 - **What actually drives the gain.** The gain comes from the partner-choice design and historical-negative training. The same model without the graph encoder scores within 1%, so the graph encoder itself adds little.
+- **Few links are found.** At the alert threshold, every model finds only a small share of the real links. Ours finds on average 2.4 of the 142 a year, and none in 2015.
 - **2015 cannot be predicted** by any model; every model has average precision ≤ 0.001.
 - **First-time links stay hard:** first-time average precision is about 0.001, while repeated pairs reach 0.050.
 - **Exploratory test years.** 2015, 2020 and 2025 were used in earlier experiments, so this is not a fresh untouched test.
