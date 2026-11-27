@@ -1,0 +1,10 @@
+{
+  "filtered": {
+    "window": 5,
+    "policy": "division_or_unknown"
+  },
+  "unfiltered": {
+    "window": 3,
+    "policy": "none"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "selection": {
+    "window": 1,
+    "loss": "focal",
+    "policy": "division_or_unknown",
+    "hits100": 9,
+    "hits1000": 29,
+    "rule": "pooled validation hits100, hits1000, smaller window, alphabetical loss"
+  },
+  "validation_sha256": "1140c1e6879335be98dd510a02fcb8493e4c217167446bb123dd9db7423e2bb6",
+  "test_scoring_started": false,
+  "frozen_at_utc": "2026-10-31T12:58:51.690814+00:00"
+}

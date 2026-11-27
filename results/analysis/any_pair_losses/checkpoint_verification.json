@@ -1,0 +1,410 @@
+{
+  "checkpoints": 81,
+  "entries": [
+    {
+      "year": 2015,
+      "model": "Cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Weighted cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Focal loss",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Pairwise logistic ranking",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Average-precision surrogate",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 42
+    },
+    {
+      "year": 2015,
+      "model": "Cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Weighted cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Focal loss",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Pairwise logistic ranking",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Average-precision surrogate",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 43
+    },
+    {
+      "year": 2015,
+      "model": "Cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Weighted cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Focal loss",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Pairwise logistic ranking",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Average-precision surrogate",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 44
+    },
+    {
+      "year": 2015,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Weighted cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Focal loss",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Pairwise logistic ranking",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Average-precision surrogate",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 42
+    },
+    {
+      "year": 2020,
+      "model": "Cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Weighted cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Focal loss",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Pairwise logistic ranking",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Average-precision surrogate",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 43
+    },
+    {
+      "year": 2020,
+      "model": "Cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Weighted cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Focal loss",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Pairwise logistic ranking",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Average-precision surrogate",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 44
+    },
+    {
+      "year": 2020,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Weighted cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Focal loss",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Pairwise logistic ranking",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Average-precision surrogate",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 42
+    },
+    {
+      "year": 2025,
+      "model": "Cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Weighted cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Focal loss",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Pairwise logistic ranking",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Average-precision surrogate",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 43
+    },
+    {
+      "year": 2025,
+      "model": "Cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Weighted cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Focal loss",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Pairwise logistic ranking",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Average-precision surrogate",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, cross-entropy",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, pairwise ranking",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Mixed negatives, average-precision surrogate",
+      "seed": 44
+    },
+    {
+      "year": 2025,
+      "model": "Temporal Graph Neural Network, validation-selected ranking loss",
+      "seed": 44
+    }
+  ]
+}

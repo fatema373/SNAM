@@ -1,0 +1,95 @@
+{
+  "input_hashes": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "data/processed/case_company_edges_clean.parquet": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
+    "notebooks/improved_temporal_graph.ipynb": "8b9e0c20e3e9f167a7cadf5cd9fba4b039c5e5f40e4a748927c538d133ed64cd",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff",
+    "config/excluded_participants.csv": "0be75c7a40a73546edd409611eb7fb7beb4456daca155a1ac7a4a88dc2050c98"
+  },
+  "configs": [
+    {
+      "name": "previous_graph_3yr",
+      "encoder": "shared",
+      "window": 3,
+      "pair_features": true,
+      "negatives": "uniform"
+    },
+    {
+      "name": "sector_graph_3yr",
+      "encoder": "enriched",
+      "window": 3,
+      "pair_features": true,
+      "negatives": "uniform"
+    },
+    {
+      "name": "pair_mlp",
+      "encoder": "pair",
+      "window": 0,
+      "pair_features": true,
+      "negatives": "uniform"
+    }
+  ],
+  "selected_graph": "sector_graph_3yr",
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation": [
+    2020,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test": 2025,
+  "epochs": 25,
+  "hidden": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "negative_ratio": 20,
+  "seed": 42,
+  "coverage": {
+    "known_participants": 14137,
+    "eligible_positive_pairs": 184,
+    "eligible_first_time_pairs": 151,
+    "eligible_repeat_pairs": 33,
+    "all_observed_2025_pairs": 896,
+    "known_endpoint_coverage": 0.20535714285714285
+  },
+  "graph_input_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "graph_counts": [
+    {
+      "year": 2022,
+      "companies": 13070,
+      "cases": 356,
+      "sectors": 851,
+      "profile_edges": 74572,
+      "directed_hierarchy_edges": 1662
+    },
+    {
+      "year": 2023,
+      "companies": 13615,
+      "cases": 377,
+      "sectors": 863,
+      "profile_edges": 78931,
+      "directed_hierarchy_edges": 1686
+    },
+    {
+      "year": 2024,
+      "companies": 14137,
+      "cases": 392,
+      "sectors": 886,
+      "profile_edges": 83636,
+      "directed_hierarchy_edges": 1732
+    }
+  ],
+  "graph_policy": "annual cases; cumulative historical sector nodes/profiles; bidirectional source-prefix hierarchy; no 2025 inputs",
+  "profile_weight": "log1p(distinct past cases)/(1+recency_days/365.25), then receiver normalization",
+  "warning": "Changed identities and candidate universe; old 8/100 is not a controlled comparison. Reused evaluation years; metadata availability and NACE revisions unverified.",
+  "elapsed_seconds": 300.62381410598755
+}

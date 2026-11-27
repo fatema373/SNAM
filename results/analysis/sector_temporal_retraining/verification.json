@@ -1,0 +1,9 @@
+{
+  "metric_rows": 20,
+  "prediction_rows": 2000,
+  "input_hashes_verified": true,
+  "notebook_executed_without_errors": true,
+  "source_code_sha256": "59af27218024e73cd46f8c0dad210a21a5bb8a950a12e8d6a6549939c985ab1c",
+  "graph_counts_match_preprocessing_export": true,
+  "checkpoint_score_reload_verified": true
+}

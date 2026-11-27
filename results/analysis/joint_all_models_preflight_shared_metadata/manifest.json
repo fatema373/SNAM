@@ -1,0 +1,74 @@
+{
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "source_sha256": {
+    "src/joint_models.py": "e90da5e71e4ceadda6abd42e78f49500ca1e59c9621a895b03c49f3483587708",
+    "src/joint_experiment.py": "425fe72d483860e11ddf823dcda81a4f1391e938a9d069169aa2bec2f93d64b8",
+    "src/full_population.py": "b96e86b4ec6d5d973d40117ece8c7c1535319fb9dc88f0de274b0ffbba51e938",
+    "src/temporal_residual.py": "7fce566f53fa8b3940d69c90aa839590ac9462f791579fa0fe7288b4448ba5d1",
+    "src/literature_winners.py": "dd45e6cf5ad7e5eebc75935ad6ee52fd25dfeac365b33231fdef73ddaab2f0be",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5"
+  },
+  "models": {
+    "logistic": "Joint Logistic Regression",
+    "feature": "Joint Feature-only Neural Network",
+    "temporal": "Joint Temporal Graph Neural Network \u2014 one output",
+    "temporal_two": "Shared Temporal Graph Neural Network \u2014 two outputs",
+    "text_graph": "Graph Convolutional Network with historical text and pair features",
+    "transformer": "Dynamic Graph Transformer with patching and pair features"
+  },
+  "forecast_years": [
+    2015,
+    2020,
+    2025
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "validation_seed": 42,
+  "validation": "preceding calendar year; development targets1991 through forecast-2; final refit through forecast-1",
+  "regularization": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "temporal_histories": [
+    3,
+    5
+  ],
+  "epochs": 50,
+  "transformer_epochs": 20,
+  "hidden": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "loss": "task-balanced weighted binary cross entropy within each year",
+  "samples": "exact prior first-time samples plus all historical repeat candidates",
+  "transformer": {
+    "sequence": 32,
+    "patch": 32,
+    "channel": 8,
+    "layers": 2,
+    "heads": 2,
+    "exact_cache": true
+  },
+  "text_graph": {
+    "text": "64hashed historical sector-description word/bigram features",
+    "activity": 4,
+    "graph_years": 3,
+    "layers": 2
+  },
+  "repeat_offsets": [
+    -6.0,
+    -3.0,
+    0.0,
+    3.0,
+    6.0,
+    9.0
+  ],
+  "selection": "maximum combined full-population average precision; ties smaller absolute offset/simpler settings",
+  "decision_threshold": "maximum validation full-population F1 separately for combined, first-time and repeat; higher threshold tie-break",
+  "evaluation": "every eligible known-company pair; no activity/retrieval filter, no sampled evaluation negatives",
+  "batch_size": 131072,
+  "transformer_batch_size": 65536
+}

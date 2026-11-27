@@ -1,0 +1,823 @@
+{
+  "evaluations": 90,
+  "exact_identity_grid": true,
+  "final_reload_checks": [
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 43,
+      "positive_score_reload_max_difference": 1.4901161193847656e-08,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 43,
+      "positive_score_reload_max_difference": 5.960464477539063e-08,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": null
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 42,
+      "positive_score_reload_max_difference": 9.5367431640625e-07,
+      "independent_repeat_average_precision": 0.004765099143647005
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 43,
+      "positive_score_reload_max_difference": 4.76837158203125e-07,
+      "independent_repeat_average_precision": 0.004509591819699476
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 44,
+      "positive_score_reload_max_difference": 4.76837158203125e-07,
+      "independent_repeat_average_precision": 0.007469528770314687
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.00189881573868026
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.0015868523628541518
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.0015837233191624668
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.005002364884747816
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.005002364884747816
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.005002364884747816
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.00535948468174794
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.0051979838502955586
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.008098319571525011
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.006667887327225688
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.013217829075457415
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.01497705168112238
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.04266416404514416
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.04266416404514416
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.04266416404514416
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.00588100651393423
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.005367932155121787
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.005036958923021095
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 42,
+      "positive_score_reload_max_difference": 4.76837158203125e-07,
+      "independent_repeat_average_precision": 0.008270125841017337
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.05078247487052486
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.0595145540466941
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 42,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.056538315718017366
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 43,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.056538315718017366
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 44,
+      "positive_score_reload_max_difference": 0.0,
+      "independent_repeat_average_precision": 0.056538315718017366
+    }
+  ],
+  "training_row_checks": [
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 42,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 43,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 44,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 42,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 43,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 44,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 42,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 43,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 44,
+      "training_rows": 13024
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 42,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 43,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 44,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 42,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 43,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 44,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 42,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 43,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 44,
+      "training_rows": 20262
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 42,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 43,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 44,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 42,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 43,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 44,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 42,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 43,
+      "training_rows": 27720
+    },
+    {
+      "task": "first_time",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 44,
+      "training_rows": 27720
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 42,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 43,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "feature",
+      "seed": 44,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 42,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 43,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "graph",
+      "seed": 44,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 42,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 43,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2015,
+      "kind": "logistic",
+      "seed": 44,
+      "training_rows": 102138
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 42,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 43,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "feature",
+      "seed": 44,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 42,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 43,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "graph",
+      "seed": 44,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 42,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 43,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2020,
+      "kind": "logistic",
+      "seed": 44,
+      "training_rows": 173651
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 42,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 43,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "feature",
+      "seed": 44,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 42,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 43,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "graph",
+      "seed": 44,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 42,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 43,
+      "training_rows": 267483
+    },
+    {
+      "task": "repeat",
+      "year": 2025,
+      "kind": "logistic",
+      "seed": 44,
+      "training_rows": 267483
+    }
+  ],
+  "full_population_counts": true,
+  "shared_candidate_digests": true,
+  "source_labels_and_case_ids": true,
+  "frozen_selections": true,
+  "all_confusion_counts_replayed": true
+}

@@ -1,0 +1,9 @@
+source,model,full_population_ap,roc_auc,ap_1to1_random,hist_roc_auc,hist_ap_1to1
+rolling_origin/base,Shared Temporal Graph Neural Network - two outputs,0.0042,0.9142,0.9226,0.1665,0.3897
+rolling_origin/base,Joint Feature-only Neural Network,0.0015,0.9133,0.9216,0.1542,0.366
+rolling_origin/base,Joint Temporal Graph Neural Network - one output,0.0022,0.9106,0.9199,0.1541,0.366
+rolling_origin/base,Joint Logistic Regression,0.0012,0.9021,0.9185,0.1466,0.3546
+rolling_origin/base,Memory baseline: recency of last link,0.0051,0.6116,0.6358,0.1859,0.408
+rolling_origin/base,Memory baseline: ever linked (EdgeBank),0.0005,0.6115,0.6355,0.1117,0.3267
+rolling_origin/base,Memory baseline: linked within 3 years (EdgeBank window),0.0017,0.6115,0.6359,0.1675,0.3716
+rolling_origin/base,Memory baseline: number of earlier joint cases,0.006,0.6115,0.6357,0.1277,0.3546

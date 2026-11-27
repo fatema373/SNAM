@@ -1,0 +1,95 @@
+{
+  "checkpoints": 18,
+  "entries": [
+    {
+      "year": 2015,
+      "checkpoint": "trees_0_seed42.txt",
+      "verified_pairs": 29035
+    },
+    {
+      "year": 2015,
+      "checkpoint": "trees_1_seed42.txt",
+      "verified_pairs": 29035
+    },
+    {
+      "year": 2015,
+      "checkpoint": "trees_2_seed43.txt",
+      "verified_pairs": 29035
+    },
+    {
+      "year": 2015,
+      "checkpoint": "trees_3_seed43.txt",
+      "verified_pairs": 29035
+    },
+    {
+      "year": 2015,
+      "checkpoint": "trees_4_seed44.txt",
+      "verified_pairs": 29035
+    },
+    {
+      "year": 2015,
+      "checkpoint": "trees_5_seed44.txt",
+      "verified_pairs": 29035
+    },
+    {
+      "year": 2020,
+      "checkpoint": "trees_0_seed42.txt",
+      "verified_pairs": 33330
+    },
+    {
+      "year": 2020,
+      "checkpoint": "trees_1_seed42.txt",
+      "verified_pairs": 33330
+    },
+    {
+      "year": 2020,
+      "checkpoint": "trees_2_seed43.txt",
+      "verified_pairs": 33330
+    },
+    {
+      "year": 2020,
+      "checkpoint": "trees_3_seed43.txt",
+      "verified_pairs": 33330
+    },
+    {
+      "year": 2020,
+      "checkpoint": "trees_4_seed44.txt",
+      "verified_pairs": 33330
+    },
+    {
+      "year": 2020,
+      "checkpoint": "trees_5_seed44.txt",
+      "verified_pairs": 33330
+    },
+    {
+      "year": 2025,
+      "checkpoint": "trees_0_seed42.txt",
+      "verified_pairs": 37880
+    },
+    {
+      "year": 2025,
+      "checkpoint": "trees_1_seed42.txt",
+      "verified_pairs": 37880
+    },
+    {
+      "year": 2025,
+      "checkpoint": "trees_2_seed43.txt",
+      "verified_pairs": 37880
+    },
+    {
+      "year": 2025,
+      "checkpoint": "trees_3_seed43.txt",
+      "verified_pairs": 37880
+    },
+    {
+      "year": 2025,
+      "checkpoint": "trees_4_seed44.txt",
+      "verified_pairs": 37880
+    },
+    {
+      "year": 2025,
+      "checkpoint": "trees_5_seed44.txt",
+      "verified_pairs": 37880
+    }
+  ]
+}

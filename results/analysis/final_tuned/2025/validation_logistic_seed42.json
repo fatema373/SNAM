@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 42,
+      "year": 2025,
+      "validation_year": 2024,
+      "threshold": -1.501880168914795,
+      "average_precision": 0.015205256596624209,
+      "candidates": 92677305,
+      "positives": 149,
+      "true_positive": 6,
+      "false_positive": 121,
+      "false_negative": 143,
+      "true_negative": 92677035,
+      "predicted_positive": 127,
+      "precision": 0.047244094488188976,
+      "recall": 0.040268456375838924,
+      "f1": 0.043478260869565216,
+      "roc_auc": 0.9372936694432592,
+      "ap_1to1_random": 0.9473381924293517,
+      "hist_roc_auc": 0.6667216995724367,
+      "hist_ap_1to1": 0.6669681803709475,
+      "hist_roc_first_time": 0.5978676236845188,
+      "hist_roc_repeat": 0.9087542087542088
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 42,
+      "year": 2025,
+      "validation_year": 2024,
+      "threshold": -0.9771931171417236,
+      "average_precision": 0.009257177958953257,
+      "candidates": 92677305,
+      "positives": 149,
+      "true_positive": 6,
+      "false_positive": 130,
+      "false_negative": 143,
+      "true_negative": 92677026,
+      "predicted_positive": 136,
+      "precision": 0.04411764705882353,
+      "recall": 0.040268456375838924,
+      "f1": 0.042105263157894736,
+      "roc_auc": 0.926775998955069,
+      "ap_1to1_random": 0.9355258602086157,
+      "hist_roc_auc": 0.7151498425537873,
+      "hist_ap_1to1": 0.6977929609445599,
+      "hist_roc_first_time": 0.6626961719285918,
+      "hist_roc_repeat": 0.8995324423272022
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -1.501880168914795,
+    "logistic_c001": -0.9771931171417236
+  },
+  "activity_source": "gnn",
+  "training_target_years": [
+    1998,
+    2023
+  ],
+  "drift": 2.384185791015625e-07,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

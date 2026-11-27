@@ -1,0 +1,18 @@
+paper,model,dataset,protocol,published,our_metric,ours_selected,ours_proposal1,ours_proposal2,same_method_on_our_data,logistic_on_our_data
+Rossi et al. 2020,Temporal Graph Network,Wikipedia (transductive),"AP, 1 random negative per positive",0.9846,ap_1to1_random,0.9428870797362284,0.9436369929534831,0.9490298380727413,0.913430264948456,0.9487593347865508
+Rossi et al. 2020,Temporal Graph Network,Reddit (transductive),"AP, 1 random negative per positive",0.987,ap_1to1_random,0.9428870797362284,0.9436369929534831,0.9490298380727413,0.913430264948456,0.9487593347865508
+Rossi et al. 2020,Temporal Graph Network,Twitter (transductive),"AP, 1 random negative per positive",0.9452,ap_1to1_random,0.9428870797362284,0.9436369929534831,0.9490298380727413,0.913430264948456,0.9487593347865508
+Yu et al. 2023,DyGFormer,Wikipedia,"AP, 1 random negative per positive",0.9903,ap_1to1_random,0.9428870797362284,0.9436369929534831,0.9490298380727413,0.9183068809753914,0.9487593347865508
+Yu et al. 2023,DyGFormer,Wikipedia,"AP, 1 historical negative per positive",0.8223,hist_ap_1to1,0.6951830463145472,0.6904430601630737,0.49691959723178347,0.4288187933526799,0.5202337782303489
+Yu et al. 2023,Temporal Graph Network (DyGLib re-run),Wikipedia,"AP, 1 historical negative per positive",0.8686,hist_ap_1to1,0.6951830463145472,0.6904430601630737,0.49691959723178347,0.7334606803258842,0.5202337782303489
+Yu et al. 2023,DyGFormer,UN Vote,"AP, 1 random negative per positive",0.5555,ap_1to1_random,0.9428870797362284,0.9436369929534831,0.9490298380727413,0.9183068809753914,0.9487593347865508
+Poursafaei et al. 2022,Temporal Graph Network,Wikipedia,"ROC-AUC, random negatives",0.98,roc_auc,0.9315029197385568,0.9319834976902652,0.9373068474744327,0.8946789394932289,0.9378981126717174
+Poursafaei et al. 2022,Temporal Graph Network,Wikipedia,"ROC-AUC, historical negatives",0.84,hist_roc_auc,0.7430851427792269,0.7450924888998091,0.4233735500734642,0.7292041267622716,0.4719074264072993
+Poursafaei et al. 2022,EdgeBank (time window),UN Trade,"ROC-AUC, historical negatives",0.81,hist_roc_auc,0.7430851427792269,0.7450924888998091,0.4233735500734642,0.48026614801430023,0.4719074264072993
+Poursafaei et al. 2022,Temporal Graph Network,UN Trade,"ROC-AUC, historical negatives",0.61,hist_roc_auc,0.7430851427792269,0.7450924888998091,0.4233735500734642,0.7292041267622716,0.4719074264072993
+Zhou et al. 2009,Resource Allocation index,"USAir (10% edges hidden, static)",ROC-AUC vs non-edges,0.955,roc_auc,0.9315029197385568,0.9319834976902652,0.9373068474744327,,0.9378981126717174
+Kondo et al. 2023,Graph Convolutional Network with text,"Japanese judgments, criminal (one cutoff)",ROC-AUC,0.91,roc_auc,0.9315029197385568,0.9319834976902652,0.9373068474744327,,0.9378981126717174
+Kondo et al. 2023,Graph Convolutional Network with text,"Japanese judgments, civil (one cutoff)",ROC-AUC,0.901,roc_auc,0.9315029197385568,0.9319834976902652,0.9373068474744327,,0.9378981126717174
+Kondo et al. 2023,Graph Convolutional Network with text,"Japanese judgments, criminal (one cutoff)","PR-AUC, negative population not documented",0.728,,,,,,
+Mones et al. 2021,Random forest (text + structure),EU Court of Justice citations,"ROC-AUC (reported only as ""above 0.95"")",0.95,roc_auc,0.9315029197385568,0.9319834976902652,0.9373068474744327,,0.9378981126717174
+Wendlinger et al. 2025,Heterogeneous Graph Enrichment,German legal citations OLD201k,"macro AP, 1 random negative per positive",0.881,ap_1to1_random,0.9428870797362284,0.9436369929534831,0.9490298380727413,,0.9487593347865508

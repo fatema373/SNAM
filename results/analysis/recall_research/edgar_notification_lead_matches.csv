@@ -1,0 +1,4 @@
+year,task,company_a,company_b,filing_date,url,case_ids,days_to_notification
+2019,first_time,ALERIS,NOVELIS,2018-07-26,https://www.sec.gov/Archives/edgar/data/1304280/000130428018000031/nvl-8xkxexh21mergeragreeme.htm,M.9076,207
+2020,first_time,MYLAN,UPJOHN,2019-07-29,https://www.sec.gov/Archives/edgar/data/1623613/000119312519205031/d775236dex21.htm,M.9517,214
+2024,first_time,BUNGE,VITERRA,2023-06-15,https://www.sec.gov/Archives/edgar/data/1144519/000110465923071337/tm2318462d3_ex2-1.htm,M.11204,364

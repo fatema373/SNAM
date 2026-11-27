@@ -1,0 +1,17 @@
+{
+  "metric_rows": 72,
+  "prediction_rows": 72000,
+  "checkpoints_loaded": 24,
+  "independently_reloaded_scores": 720,
+  "max_score_absolute_error": 7.152557373046875e-07,
+  "checks": [
+    "historical known-endpoint identities and targets",
+    "independent set-based division filtering and exact candidate population",
+    "all exported labels/repeat flags and top100/500/1000 metrics",
+    "all24 checkpoint reloads and720 scores",
+    "matched initialization/training sample hashes",
+    "source/data hashes",
+    "frozen validation selection and pre-test validation CSV digest"
+  ],
+  "limitation": "Global top1000 completeness not independently rescored; production evaluator exhaustively streams retained populations."
+}

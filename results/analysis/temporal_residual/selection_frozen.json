@@ -1,0 +1,48 @@
+{
+  "config_digest": "770f89f73af167f78e2d395027cef41f7f6b8b1ef4b58f7240fcaf26d3215582",
+  "selected": [
+    {
+      "kind": "graph",
+      "window": 3,
+      "alpha": 1.0,
+      "hits100": 8,
+      "hits1000": 35
+    },
+    {
+      "kind": "feature",
+      "window": 0,
+      "alpha": 1.0,
+      "hits100": 8,
+      "hits1000": 30
+    },
+    {
+      "kind": "graph_correction",
+      "window": 3,
+      "alpha": 0.25,
+      "hits100": 7,
+      "hits1000": 27
+    },
+    {
+      "kind": "node_correction",
+      "window": 3,
+      "alpha": 0.25,
+      "hits100": 7,
+      "hits1000": 27
+    },
+    {
+      "kind": "feature_correction",
+      "window": 0,
+      "alpha": 1.0,
+      "hits100": 6,
+      "hits1000": 31
+    },
+    {
+      "kind": "logistic",
+      "window": 0,
+      "alpha": 1.0,
+      "hits100": 5,
+      "hits1000": 28
+    }
+  ],
+  "frozen_before_test": true
+}

@@ -1,0 +1,60 @@
+{
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "source_sha256": {
+    "src/full_population.py": "b96e86b4ec6d5d973d40117ece8c7c1535319fb9dc88f0de274b0ffbba51e938",
+    "src/full_population_experiment.py": "e0c617ffdf17f6e69f3eb5d86c50d4f14e1266ec0aa8f10310ebe41e9ca97287",
+    "src/temporal_residual.py": "7fce566f53fa8b3940d69c90aa839590ac9462f791579fa0fe7288b4448ba5d1",
+    "src/literature_winners.py": "dd45e6cf5ad7e5eebc75935ad6ee52fd25dfeac365b33231fdef73ddaab2f0be",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5"
+  },
+  "models": {
+    "logistic": "Logistic Regression",
+    "feature": "Feature-only Neural Network",
+    "graph": "Temporal Graph Neural Network with pair features"
+  },
+  "forecast_years": [
+    2015,
+    2020,
+    2025
+  ],
+  "validation": "preceding calendar year",
+  "development": "targets1991 through forecastyear-2",
+  "final": "targets1991 through forecastyear-1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "validation_seed": 42,
+  "history_choices": [
+    3,
+    5
+  ],
+  "regularization_choices": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "epochs": 50,
+  "hidden": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.1,
+  "first_time_training": "all known first-time positives; five uniform plus five historical hard negatives; no activity filter on uniform sampling",
+  "repeat_training": "all historically linked pairs",
+  "first_time_evaluation": "all historically known unordered pairs minus all historical links",
+  "repeat_evaluation": "all historical links",
+  "batch_size": 131072,
+  "primary": "full-population average precision; select settings on validation average precision",
+  "threshold": "validation maximum F1; ties higher threshold; frozen across final refits",
+  "score_context": "positive prepass uses identical full-pass canonical batches; exact ties, no score bins",
+  "graph_nodes": [
+    "company",
+    "case",
+    "sector"
+  ],
+  "graph_relations": [
+    "company-case",
+    "case-sector"
+  ]
+}

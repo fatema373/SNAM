@@ -1,0 +1,77 @@
+{
+  "architecture": "simple_2layer_GCN_GRUCell_symmetric_MLP",
+  "pair_features": 0,
+  "windows": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "losses": {
+    "bce": {
+      "pos_weight": 1.0
+    },
+    "weighted_bce": {
+      "pos_weight": 5.0
+    },
+    "focal": {
+      "alpha": 0.25,
+      "gamma": 1.0
+    }
+  },
+  "policy": "division_or_unknown",
+  "seed": 42,
+  "epochs": 20,
+  "hidden": 16,
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "weight_decay": 0.0001,
+  "negatives_per_retained_positive": 20,
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "final_refit": "fixed through2022 for all test years",
+  "graph_history": "available annual graphs in [Y-W,Y), starting1990; no padding",
+  "identity_history": "all cases before Y; unseen target companies excluded",
+  "selection": {
+    "window": 1,
+    "loss": "focal",
+    "policy": "division_or_unknown",
+    "hits100": 9,
+    "hits1000": 29,
+    "rule": "pooled validation hits100, hits1000, smaller window, alphabetical loss"
+  },
+  "sha256": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "notebooks/temporal_graph_full_history.ipynb": "04021003a94b080e4edd4d1c2a8f71a64d884bbb5af018ad6cfb4902b75b6369",
+    "src/simple_gnn_pruning_losses.py": "b76581b05d5a3a816088b30fe3c87f1165ebedb06e30b327efd9f87a626859f0",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff"
+  },
+  "seconds": 635.3685479164124,
+  "torch_version": "2.15.0",
+  "numpy_version": "2.5.4",
+  "limitations": [
+    "Single seed, fixed hyperparameters",
+    "Reused evaluation years: exploratory",
+    "Case sectors are not verified company industries",
+    "Mixed NACE revisions not harmonized",
+    "Unknown future endpoints excluded",
+    "No calibrated probabilities or2026 forecast"
+  ]
+}

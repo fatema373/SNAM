@@ -1,0 +1,106 @@
+{
+  "policy": "section",
+  "window": 1,
+  "candidates": {
+    "bce": {
+      "pos_weight": 1.0
+    },
+    "weighted_bce": {
+      "pos_weight": 5.0
+    },
+    "focal": {
+      "alpha": 0.25,
+      "gamma": 1.0
+    },
+    "weighted_w20": {
+      "pos_weight": 20.0
+    },
+    "weighted_w50": {
+      "pos_weight": 50.0
+    },
+    "focal_a0.25_g2": {
+      "alpha": 0.25,
+      "gamma": 2.0
+    },
+    "focal_a0.25_g5": {
+      "alpha": 0.25,
+      "gamma": 5.0
+    },
+    "focal_a0.5_g1": {
+      "alpha": 0.5,
+      "gamma": 1.0
+    },
+    "focal_a0.5_g2": {
+      "alpha": 0.5,
+      "gamma": 2.0
+    },
+    "focal_a0.5_g5": {
+      "alpha": 0.5,
+      "gamma": 5.0
+    },
+    "focal_a0.75_g1": {
+      "alpha": 0.75,
+      "gamma": 1.0
+    },
+    "focal_a0.75_g2": {
+      "alpha": 0.75,
+      "gamma": 2.0
+    },
+    "focal_a0.75_g5": {
+      "alpha": 0.75,
+      "gamma": 5.0
+    }
+  },
+  "selection": {
+    "weighted_bce": "weighted_w50",
+    "focal": "focal_a0.75_g1"
+  },
+  "pruning_history_selection": "fixed from full84 validation selection; not retuned",
+  "architecture": "simple_2layer_GCN_GRUCell_symmetric_MLP",
+  "hidden": 16,
+  "pair_features": 0,
+  "seed": 42,
+  "epochs": 20,
+  "learning_rate": 0.01,
+  "weight_decay": 0.0001,
+  "threads_per_fit": 2,
+  "workers": 3,
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "final_refit": "fixed through2022",
+  "new_fits": 12,
+  "reused_fits": 4,
+  "sha256": {
+    "src/simple_gnn_loss_tuning.py": "4527292dc848b3b61efd99c4e8ad53cd79d5b15fe9ace1701a95140907f2cad8",
+    "src/simple_gnn_all_pruning_losses.py": "f2800f2afd93619e1a45461615d5b169e873174cbd9773063ab5458e1fd0ecbe",
+    "src/simple_gnn_pruning_losses.py": "b76581b05d5a3a816088b30fe3c87f1165ebedb06e30b327efd9f87a626859f0",
+    "notebooks/temporal_graph_full_history.ipynb": "04021003a94b080e4edd4d1c2a8f71a64d884bbb5af018ad6cfb4902b75b6369",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff",
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "results/analysis/simple_gnn_all_pruning_losses/selection_before_test.json": "83b059771e859717be46ed8cc77c6c070526b80d76634de752db287f4f81b68c",
+    "results/analysis/simple_gnn_all_pruning_losses/manifest.json": "269048ca4763ea787067dadeb2c6328b37c7976d9cd91d7361d260f5d18598ec"
+  },
+  "seconds": 82.20637106895447,
+  "limitations": [
+    "Tuning conditional on one validation-selected pruning/history",
+    "Single seed; reused evaluation years: exploratory",
+    "No test-based parameter selection"
+  ]
+}

@@ -1,0 +1,6 @@
+config,repeated,predictions,hits
+logistic,True,100,5
+pair_memory,True,100,3
+pair_mlp,True,100,5
+previous_graph_3yr,True,100,5
+sector_graph_3yr,True,100,5

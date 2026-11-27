@@ -1,0 +1,9 @@
+model,control,kind,control_kind,correct_difference,lower95,upper95,bootstrap_draws
+Feature-only Neural Network,Logistic Regression,feature,logistic,2.0,0.16666666666666652,4.833333333333333,10000
+Temporal Graph Neural Network with pair features,Logistic Regression,graph,logistic,3.333333333333333,0.6666666666666665,6.666666666666666,10000
+Logistic Regression plus feature-only correction,Logistic Regression,feature_correction,logistic,1.333333333333333,0.16666666666666652,3.166666666666666,10000
+Logistic Regression plus company-history correction,Logistic Regression,node_correction,logistic,0.0,0.0,0.0,10000
+Logistic Regression plus temporal graph correction,Logistic Regression,graph_correction,logistic,0.0,0.0,0.0,10000
+Temporal Graph Neural Network with pair features,Feature-only Neural Network,graph,feature,1.333333333333333,-0.33333333333333337,3.333333333333333,10000
+Logistic Regression plus temporal graph correction,Logistic Regression plus feature-only correction,graph_correction,feature_correction,-1.333333333333333,-3.166666666666666,-0.16666666666666652,10000
+Logistic Regression plus temporal graph correction,Logistic Regression plus company-history correction,graph_correction,node_correction,0.0,0.0,0.0,10000

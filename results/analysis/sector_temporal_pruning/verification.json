@@ -1,0 +1,19 @@
+{
+  "yearly_rows": 168,
+  "ranked_pairs": 168000,
+  "neural_checkpoint_score_checks": 56,
+  "score_examples_per_checkpoint": 10,
+  "all_fits_have_graph_gradients": true,
+  "hashes_verified": true,
+  "positive_coverage_independently_rebuilt": true,
+  "filtered_candidate_counts_independently_rebuilt": true,
+  "selection_replayed": true,
+  "versions": {
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "removed_group": "activity",
+  "removed_columns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "reduced_source": "without_activity",
+  "validation_selected_method": "combined",
+  "main_configs": [
+    {
+      "name": "baseline",
+      "changes": false,
+      "drop_group": null
+    },
+    {
+      "name": "changes",
+      "changes": true,
+      "drop_group": null
+    },
+    {
+      "name": "reduced",
+      "changes": false,
+      "drop_group": "activity"
+    },
+    {
+      "name": "combined",
+      "changes": true,
+      "drop_group": "activity"
+    }
+  ],
+  "window": 5,
+  "candidate_filter": "division_or_unknown"
+}

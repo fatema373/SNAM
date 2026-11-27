@@ -1,0 +1,4 @@
+year,known_companies,all_observed_future_pairs,known_company_positive_pairs,first_time_positive_pairs,repeated_positive_pairs,pairs_involving_unseen_companies
+2015,8809,799,102,88,14,697
+2020,11482,847,140,106,34,707
+2025,14137,896,184,151,33,712

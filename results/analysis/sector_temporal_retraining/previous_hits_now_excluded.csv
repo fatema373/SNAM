@@ -1,0 +1,4 @@
+rank,company_a,company_b,case_ids,repeated
+2,CINVEN,CVC,M.12191,True
+24,CVC,KKR,M.12191,True
+56,CINVEN,KKR,M.12191,True

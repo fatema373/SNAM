@@ -1,0 +1,4 @@
+{
+  "selected_graph": "sector_graph_3yr",
+  "rule": "validation hits100, then hits500, then config name; both fixed variants retained for comparison"
+}

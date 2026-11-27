@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 42,
+      "year": 2015,
+      "validation_year": 2014,
+      "threshold": -1.844682216644287,
+      "average_precision": 0.0006515917918665365,
+      "candidates": 34681956,
+      "positives": 97,
+      "true_positive": 2,
+      "false_positive": 136,
+      "false_negative": 95,
+      "true_negative": 34681723,
+      "predicted_positive": 138,
+      "precision": 0.014492753623188406,
+      "recall": 0.020618556701030927,
+      "f1": 0.01702127659574468,
+      "roc_auc": 0.9181787851956971,
+      "ap_1to1_random": 0.9169927873976165,
+      "hist_roc_auc": 0.5283895426364229,
+      "hist_ap_1to1": 0.548259846355502,
+      "hist_roc_first_time": 0.4818571468854862,
+      "hist_roc_repeat": 0.6870227099691611
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 42,
+      "year": 2015,
+      "validation_year": 2014,
+      "threshold": -1.7105486392974854,
+      "average_precision": 9.731601960990719e-05,
+      "candidates": 34681956,
+      "positives": 97,
+      "true_positive": 3,
+      "false_positive": 1680,
+      "false_negative": 94,
+      "true_negative": 34680179,
+      "predicted_positive": 1683,
+      "precision": 0.0017825311942959,
+      "recall": 0.030927835051546393,
+      "f1": 0.0033707865168539327,
+      "roc_auc": 0.8968648989972586,
+      "ap_1to1_random": 0.891942320626643,
+      "hist_roc_auc": 0.6252606535459784,
+      "hist_ap_1to1": 0.6174035444965528,
+      "hist_roc_first_time": 0.6041519330005921,
+      "hist_roc_repeat": 0.697222200859795
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -1.844682216644287,
+    "logistic_c001": -1.7105486392974854
+  },
+  "activity_source": "pmp",
+  "training_target_years": [
+    1998,
+    2013
+  ],
+  "drift": 0.0,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

@@ -1,0 +1,7 @@
+model,view,separate_training_average_precision,joint_training_average_precision,difference
+Joint Logistic Regression,first_time,0.0001159549820014,8.613098215771245e-05,-2.9823999843687555e-05
+Joint Logistic Regression,repeat,0.0347349482159697,0.0031031342486528813,-0.03163181396731682
+Joint Feature-only Neural Network,first_time,6.135359600781093e-05,5.5992842868793324e-05,-5.360753139017605e-06
+Joint Feature-only Neural Network,repeat,0.005742878381034,0.005865972345854135,0.0001230939648201347
+Joint Temporal Graph Neural Network — one output,first_time,6.751038139063603e-05,5.216973846647923e-05,-1.5340642924156796e-05
+Joint Temporal Graph Neural Network — one output,repeat,0.017611034918082,0.005428161617972602,-0.0121828733001094

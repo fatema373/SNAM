@@ -1,0 +1,5 @@
+phase,year,window,policy,rank,company_a,company_b,score,observed,repeated,case_ids
+test,2025,5,jaccard_025,23,GOLDMAN SACHS,OTPP,2.7295942306518555,True,False,M.11921
+test,2025,5,jaccard_025,89,APG,MACQUARIE,2.1314172744750977,True,False,M.12019
+test,2025,5,division_or_repeat,91,GOLDMAN SACHS,OTPP,1.5296196937561035,True,False,M.11921
+test,2025,10,jaccard_025,66,GOLDMAN SACHS,OTPP,2.736146926879883,True,False,M.11921

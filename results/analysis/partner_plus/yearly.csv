@@ -1,0 +1,100 @@
+model,population,year,average_precision,f1,precision,recall,correct,alerts
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",any,2015,0.0008938076060053526,0.0029112081513828236,0.0018726591760299626,0.006535947712418301,0.6666666666666666,209.33333333333334
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",any,2020,0.009328043393700141,0.03160498423597828,0.02396530577958339,0.047619047619047616,6.666666666666667,269.6666666666667
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",any,2025,0.014678395196043583,0.027040771992408133,0.08045783222809187,0.016304347826086956,3.0,38.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",first_time,2015,0.000645053429027822,0.0024330900243309003,0.0014492753623188406,0.007575757575757576,0.6666666666666666,243.66666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",first_time,2020,0.0002833844487267054,0.0,0.0,0.0,0.0,113.66666666666667
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",first_time,2025,0.0017618706976767987,0.018567659881263802,0.013929162430341153,0.028697571743929357,4.333333333333333,306.3333333333333
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",repeat,2015,0.00324788515588266,0.0,0.0,0.0,0.0,6.333333333333333
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",repeat,2020,0.0402189127060107,0.06527529044404647,0.06429920116194626,0.06862745098039215,2.3333333333333335,37.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, partner-pool normalised",repeat,2025,0.07619390559629229,0.10512820512820513,0.1267056530214425,0.0909090909090909,3.0,24.333333333333332
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",any,2015,0.0008003058812715933,0.0,0.0,0.0,0.0,24.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",any,2020,0.011290816550993843,0.04596168852059815,0.047499390838206625,0.045238095238095244,6.333333333333333,137.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",any,2025,0.013887965163129146,0.021060103831000515,0.02978801383349124,0.016304347826086956,3.0,101.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",first_time,2015,0.0006985046672855952,0.0,0.0,0.0,0.0,14.666666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",first_time,2020,0.0004076297275060539,0.0,0.0,0.0,0.0,175.66666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",first_time,2025,0.0020219831752387655,0.01736733768024214,0.017659831431801828,0.017660044150110375,2.6666666666666665,141.66666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",repeat,2015,0.002977479027909882,0.0,0.0,0.0,0.0,10.666666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",repeat,2020,0.046514080421337554,0.06800114990226443,0.04853128991060026,0.11764705882352942,4.0,85.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, partner-pool normalised",repeat,2025,0.08605591212750696,0.09189980831771877,0.093048128342246,0.0909090909090909,3.0,32.333333333333336
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",any,2015,0.0007946251093131607,0.0,0.0,0.0,0.0,14.333333333333334
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",any,2020,0.012923701010793126,0.037667547401470436,0.07457045427935839,0.030952380952380953,4.333333333333333,96.66666666666667
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",any,2025,0.01678608576254612,0.025147834573216964,0.04490791937600449,0.01992753623188406,3.6666666666666665,94.66666666666667
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",first_time,2015,0.0007048699609467682,0.0,0.0,0.0,0.0,3.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",first_time,2020,0.0004954318906870681,0.0022675736961451248,0.0017730496453900709,0.003144654088050314,0.3333333333333333,63.333333333333336
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",first_time,2025,0.006148913410888132,0.012754165749100784,0.3446969696969697,0.008830022075055188,1.3333333333333333,30.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",repeat,2015,0.003096689590098258,0.0,0.0,0.0,0.0,3.3333333333333335
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",repeat,2020,0.05307232685204238,0.09454619454619455,0.11964006259780907,0.08823529411764706,3.0,36.333333333333336
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, spectral graph embeddings, unnormalised",repeat,2025,0.08526430457999755,0.1125307837172244,0.23290598290598288,0.08080808080808081,2.6666666666666665,14.666666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",any,2015,0.0008692187053650089,0.0,0.0,0.0,0.0,59.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",any,2020,0.011933311019622708,0.028217294033148845,0.021132833713478877,0.049999999999999996,7.0,393.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",any,2025,0.0157626976572898,0.0339080117139724,0.04085155350978136,0.03260869565217391,6.0,150.66666666666666
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",first_time,2015,0.0006644804710427588,0.002898550724637681,0.001792114695340502,0.007575757575757576,0.6666666666666666,179.33333333333334
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",first_time,2020,0.00032834153321286184,0.000980392156862745,0.0005807200929152149,0.003144654088050314,0.3333333333333333,262.6666666666667
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",first_time,2025,0.002771368311816678,0.008771929824561403,0.012987012987012986,0.006622516556291391,1.0,36.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",repeat,2015,0.003083953663729735,0.0,0.0,0.0,0.0,6.333333333333333
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",repeat,2020,0.05116694089939867,0.07185731262714766,0.05987012987012987,0.09803921568627451,3.3333333333333335,62.0
+"Case-level partner-choice Temporal Graph Neural Network, 10-year history, unnormalised",repeat,2025,0.07847390809558309,0.10916179337231968,0.2722222222222222,0.0707070707070707,2.3333333333333335,9.666666666666666
+Ensemble of all eight partner-choice configurations,any,2015,0.0010613212919837604,0.0,0.0,0.0,0.0,21.666666666666668
+Ensemble of all eight partner-choice configurations,any,2020,0.011957135031255972,0.04341778440139096,0.04180157741801577,0.045238095238095244,6.333333333333333,152.33333333333334
+Ensemble of all eight partner-choice configurations,any,2025,0.01668485191676759,0.02622009126074167,0.027167287047526568,0.025362318840579712,4.666666666666667,173.0
+Ensemble of all eight partner-choice configurations,first_time,2015,0.000912866739453205,0.0,0.0,0.0,0.0,17.333333333333332
+Ensemble of all eight partner-choice configurations,first_time,2020,0.0004761421770882789,0.0,0.0,0.0,0.0,217.66666666666666
+Ensemble of all eight partner-choice configurations,first_time,2025,0.0022086991947580163,0.018252558335648043,0.02452380952380952,0.01545253863134658,2.3333333333333335,90.0
+Ensemble of all eight partner-choice configurations,repeat,2015,0.0036673492184238453,0.0,0.0,0.0,0.0,21.0
+Ensemble of all eight partner-choice configurations,repeat,2020,0.04844684267249013,0.07631018114889082,0.07512531328320803,0.0784313725490196,2.6666666666666665,35.333333333333336
+Ensemble of all eight partner-choice configurations,repeat,2025,0.08460681271186432,0.10545808966861599,0.1263227513227513,0.0909090909090909,3.0,24.0
+"Feature-only partner-choice network, partner-pool normalised",any,2015,0.0011389199588047294,0.006289308176100628,0.006060606060606061,0.006535947712418301,0.6666666666666666,163.33333333333334
+"Feature-only partner-choice network, partner-pool normalised",any,2020,0.00939128251553535,0.04848610405358886,0.042162516275757074,0.05714285714285714,8.0,190.33333333333334
+"Feature-only partner-choice network, partner-pool normalised",any,2025,0.015996194194790665,0.025955628942854952,0.06677517884414437,0.016304347826086956,3.0,47.666666666666664
+"Feature-only partner-choice network, partner-pool normalised",first_time,2015,0.0009733076388869945,0.008028933092224232,0.008593322386425834,0.007575757575757576,0.6666666666666666,73.33333333333333
+"Feature-only partner-choice network, partner-pool normalised",first_time,2020,0.000521539042418081,0.004629629629629629,0.003067484662576687,0.009433962264150943,1.0,335.0
+"Feature-only partner-choice network, partner-pool normalised",first_time,2025,0.0014382640886431593,0.011572619726048082,0.012679738562091503,0.011037527593818985,1.6666666666666667,131.66666666666666
+"Feature-only partner-choice network, partner-pool normalised",repeat,2015,0.004091137358181813,0.0,0.0,0.0,0.0,14.666666666666666
+"Feature-only partner-choice network, partner-pool normalised",repeat,2020,0.038413997334370474,0.07007647323436797,0.06335128286347798,0.0784313725490196,2.6666666666666665,42.333333333333336
+"Feature-only partner-choice network, partner-pool normalised",repeat,2025,0.08338045993968973,0.11672901566518588,0.16753841124550506,0.0909090909090909,3.0,18.666666666666668
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",any,2015,0.0010200221849688729,0.003418803418803419,0.003584229390681004,0.0032679738562091504,0.3333333333333333,75.66666666666667
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",any,2020,0.009631388565102091,0.043609412882239566,0.037492763414009304,0.05238095238095238,7.333333333333333,195.0
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",any,2025,0.015051988229479165,0.026420699284080446,0.07707720330671151,0.016304347826086956,3.0,44.0
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",first_time,2015,0.0006461104603457975,0.0064575957680855734,0.0037678261059224867,0.022727272727272724,2.0,535.0
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",first_time,2020,0.00043920616586518805,0.00130718954248366,0.0008250825082508251,0.003144654088050314,0.3333333333333333,334.6666666666667
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",first_time,2025,0.0010955533581138738,0.009912500980409925,0.007678928616410605,0.01545253863134658,2.3333333333333335,295.3333333333333
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",repeat,2015,0.004133391600836175,0.0,0.0,0.0,0.0,14.666666666666666
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",repeat,2020,0.03906259071265881,0.08426714630503024,0.059132420091324196,0.14705882352941177,5.0,82.33333333333333
+"Feature-only partner-choice network, spectral graph embeddings, partner-pool normalised",repeat,2025,0.08070579216298157,0.10415733691595759,0.16105401844532277,0.08080808080808081,2.6666666666666665,19.666666666666668
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",any,2015,0.0009839238776836589,0.0,0.0,0.0,0.0,36.0
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",any,2020,0.009602689681227738,0.03145404266689212,0.02636704620648749,0.04047619047619048,5.666666666666667,235.33333333333334
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",any,2025,0.014327742701797255,0.026345008510134063,0.033165594521685,0.025362318840579712,4.666666666666667,166.0
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",first_time,2015,0.0006284754457087069,0.0076163870109940595,0.004909859474998415,0.022727272727272724,2.0,656.0
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",first_time,2020,0.00046069147260669835,0.0,0.0,0.0,0.0,355.3333333333333
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",first_time,2025,0.0017927127485591365,0.015480674067768712,0.0090256663992985,0.057395143487858714,8.666666666666666,998.0
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",repeat,2015,0.004068095009196229,0.0,0.0,0.0,0.0,14.333333333333334
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",repeat,2020,0.03933786611857625,0.08758404798008758,0.07492537313432836,0.10784313725490197,3.6666666666666665,52.333333333333336
+"Feature-only partner-choice network, spectral graph embeddings, unnormalised",repeat,2025,0.07306682704784874,0.07551466621234064,0.11377533193570928,0.0707070707070707,2.3333333333333335,31.333333333333332
+"Feature-only partner-choice network, unnormalised",any,2015,0.001096826871794082,0.0,0.0,0.0,0.0,64.33333333333333
+"Feature-only partner-choice network, unnormalised",any,2020,0.01160649664118922,0.03398614625667765,0.0273494659321431,0.049999999999999996,7.0,300.0
+"Feature-only partner-choice network, unnormalised",any,2025,0.013734277665337613,0.023149743401759532,0.04050289987789988,0.016304347826086956,3.0,75.66666666666667
+"Feature-only partner-choice network, unnormalised",first_time,2015,0.0008186038747171856,0.008802308802308803,0.007801226551226552,0.011363636363636362,1.0,111.66666666666667
+"Feature-only partner-choice network, unnormalised",first_time,2020,0.0005888995114603429,0.0,0.0,0.0,0.0,107.0
+"Feature-only partner-choice network, unnormalised",first_time,2025,0.002085357656279485,0.0,0.0,0.0,0.0,8.0
+"Feature-only partner-choice network, unnormalised",repeat,2015,0.004001764600194848,0.0,0.0,0.0,0.0,9.333333333333334
+"Feature-only partner-choice network, unnormalised",repeat,2020,0.04771004443586663,0.08518312775863113,0.0782608695652174,0.10784313725490197,3.6666666666666665,61.666666666666664
+"Feature-only partner-choice network, unnormalised",repeat,2025,0.06851043024831675,0.11527313266443702,0.22479275110854058,0.08080808080808081,2.6666666666666665,13.0
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,any,2015,0.0009238487949913367,0.0,0.0,0.0,0.0,5.666666666666667
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,any,2020,0.01244965887639564,0.04831187498771639,0.06135350917192663,0.04047619047619048,5.666666666666667,89.33333333333333
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,any,2025,0.015077165158635532,0.018406079588643782,0.01900422050979389,0.018115942028985508,3.3333333333333335,184.66666666666666
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,first_time,2015,0.0002856879990976373,0.0,0.0,0.0,0.0,160.0
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,first_time,2020,0.0002328572682862498,0.001628001628001628,0.0009350163627863487,0.006289308176100628,0.6666666666666666,798.3333333333334
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,first_time,2025,0.0012408445580480486,0.017397307282037085,0.011630124179040616,0.03752759381898455,5.666666666666667,546.0
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,repeat,2015,0.004680279800111252,0.0,0.0,0.0,0.0,5.666666666666667
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,repeat,2020,0.05052107176432066,0.10769844300199398,0.0897960752657172,0.1372549019607843,4.666666666666667,50.333333333333336
+Partner-choice ensemble blended equally with the 7-year Temporal Graph Neural Network,repeat,2025,0.07958343340370694,0.10310445950045505,0.1199373040752351,0.0909090909090909,3.0,25.333333333333332
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",any,2015,0.0008725436891846182,0.0,0.0,0.0,0.0,20.666666666666668
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",any,2020,0.008923938313201882,0.04045084067551689,0.03557318685789849,0.047619047619047616,6.666666666666667,183.33333333333334
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",any,2025,0.008750181600485085,0.016441323181937518,0.017927087648293146,0.016304347826086956,3.0,194.0
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",first_time,2015,8.395083026897393e-05,0.0,0.0,0.0,0.0,925.3333333333334
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",first_time,2020,8.636453362125184e-05,0.0024583003009398946,0.001315083292974769,0.018867924528301886,2.0,1526.0
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",first_time,2025,0.00016178604801021071,0.0,0.0,0.0,0.0,288.0
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",repeat,2015,0.005925053358969562,0.0,0.0,0.0,0.0,6.666666666666667
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",repeat,2020,0.037480175005235226,0.11841329171388619,0.14192532613585243,0.10784313725490197,3.6666666666666665,25.333333333333332
+"Temporal Graph Neural Network pair model, 7-year history, average-precision loss",repeat,2025,0.04825108304385723,0.11291666666666667,0.1577482605945604,0.0909090909090909,3.0,21.0

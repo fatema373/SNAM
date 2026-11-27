@@ -1,0 +1,13 @@
+{
+  "publish": "20241231-0000",
+  "legal_entities": {
+    "url": "https://goldencopy.gleif.org/storage/golden-copy-files/2024/12/31/1024178/20241231-0000-gleif-goldencopy-lei2-golden-copy.csv.zip",
+    "sha256": "29e18146bb59120f0fd3f2933f711f57d36da4d827a58fc286dab6cafc516ad9",
+    "bytes": 399899593
+  },
+  "relationships": {
+    "url": "https://goldencopy.gleif.org/storage/golden-copy-files/2024/12/31/1024223/20241231-0000-gleif-goldencopy-rr-golden-copy.csv.zip",
+    "sha256": "8a4f3fa24e688acc5dad309bab53ec07db35d8227b4adff57a39f682e2cbb095",
+    "bytes": 21996967
+  }
+}

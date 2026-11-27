@@ -1,0 +1,19 @@
+kind,model,window,alpha,seed,hits100,hits500,hits1000,positives,positives_in_scope,candidates,precision,recall
+feature,Feature-only Neural Network,0,1.0,42,4,13,17,407,151,7943433,0.013333333333333334,0.009828009828009828
+feature,Feature-only Neural Network,0,1.0,43,5,15,22,407,151,7943433,0.016666666666666666,0.012285012285012284
+feature,Feature-only Neural Network,0,1.0,44,3,15,21,407,151,7943433,0.01,0.007371007371007371
+feature_correction,Logistic Regression plus feature-only correction,0,1.0,42,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+feature_correction,Logistic Regression plus feature-only correction,0,1.0,43,4,11,19,407,151,7943433,0.013333333333333334,0.009828009828009828
+feature_correction,Logistic Regression plus feature-only correction,0,1.0,44,4,11,17,407,151,7943433,0.013333333333333334,0.009828009828009828
+graph,Temporal Graph Neural Network with pair features,3,1.0,42,5,15,19,407,151,7943433,0.016666666666666666,0.012285012285012284
+graph,Temporal Graph Neural Network with pair features,3,1.0,43,5,12,20,407,151,7943433,0.016666666666666666,0.012285012285012284
+graph,Temporal Graph Neural Network with pair features,3,1.0,44,6,16,22,407,151,7943433,0.02,0.014742014742014743
+graph_correction,Logistic Regression plus temporal graph correction,3,0.25,42,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+graph_correction,Logistic Regression plus temporal graph correction,3,0.25,43,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+graph_correction,Logistic Regression plus temporal graph correction,3,0.25,44,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+logistic,Logistic Regression,0,1.0,42,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+logistic,Logistic Regression,0,1.0,43,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+logistic,Logistic Regression,0,1.0,44,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+node_correction,Logistic Regression plus company-history correction,3,0.25,42,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+node_correction,Logistic Regression plus company-history correction,3,0.25,43,2,10,16,407,151,7943433,0.006666666666666667,0.004914004914004914
+node_correction,Logistic Regression plus company-history correction,3,0.25,44,2,9,16,407,151,7943433,0.006666666666666667,0.004914004914004914

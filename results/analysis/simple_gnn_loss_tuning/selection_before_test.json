@@ -1,0 +1,12 @@
+{
+  "policy": "section",
+  "window": 1,
+  "losses": {
+    "weighted_bce": "weighted_w50",
+    "focal": "focal_a0.75_g1"
+  },
+  "validation_sha256": "c9256434bf0953ff07781f23caa391b2b0ffa731338ee593469054cb6d75451a",
+  "frozen_at_utc": "2026-10-31T13:47:20.709561+00:00",
+  "test_scoring_started": false,
+  "rule": "within each family: validation hits100,hits1000,loss name"
+}

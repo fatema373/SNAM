@@ -1,0 +1,110 @@
+{
+  "2015": {
+    "combined_average_precision": {
+      "model": "Mixed negatives, cross-entropy",
+      "thresholds": {
+        "first_time": -0.8564465488675694,
+        "repeat": -0.7959505847601973,
+        "any": -0.8564465488675694
+      },
+      "joint_f1_policy": {
+        "first_time": -0.8564465488675694,
+        "repeat": -2.806848243842019
+      },
+      "checkpoints": {
+        "42": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2015/model_5_seed42.pt",
+        "43": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2015/model_14_seed43.pt",
+        "44": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2015/model_23_seed44.pt"
+      }
+    },
+    "combined_validation_f1": {
+      "model": "Mixed negatives, average-precision surrogate",
+      "thresholds": {
+        "first_time": -1.6649799789670567,
+        "repeat": -1.6676523837142951,
+        "any": -1.6676523837142951
+      },
+      "joint_f1_policy": {
+        "first_time": -1.6649799789670567,
+        "repeat": -1.6676523837142951
+      },
+      "checkpoints": {
+        "42": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2015/model_7_seed42.pt",
+        "43": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2015/model_16_seed43.pt",
+        "44": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2015/model_25_seed44.pt"
+      }
+    }
+  },
+  "2020": {
+    "combined_average_precision": {
+      "model": "Version 6 activity \u00d7 pairing",
+      "thresholds": {
+        "first_time": -4.119928323763105,
+        "repeat": -1.439885625881101,
+        "any": -1.926752823161877
+      },
+      "joint_f1_policy": {
+        "first_time": 1.0,
+        "repeat": -2.273781083906805
+      },
+      "checkpoints": {
+        "42": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2020/trees_1_seed42.txt",
+        "43": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2020/trees_3_seed43.txt",
+        "44": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2020/trees_5_seed44.txt"
+      }
+    },
+    "combined_validation_f1": {
+      "model": "Version 6 activity \u00d7 pairing",
+      "thresholds": {
+        "first_time": -4.119928323763105,
+        "repeat": -1.439885625881101,
+        "any": -1.926752823161877
+      },
+      "joint_f1_policy": {
+        "first_time": 1.0,
+        "repeat": -2.273781083906805
+      },
+      "checkpoints": {
+        "42": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2020/trees_1_seed42.txt",
+        "43": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2020/trees_3_seed43.txt",
+        "44": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2020/trees_5_seed44.txt"
+      }
+    }
+  },
+  "2025": {
+    "combined_average_precision": {
+      "model": "Average-precision surrogate",
+      "thresholds": {
+        "first_time": -5.661838465965252,
+        "repeat": -1.7480913672781264,
+        "any": -2.918914583859215
+      },
+      "joint_f1_policy": {
+        "first_time": 1.0,
+        "repeat": -2.918914583859215
+      },
+      "checkpoints": {
+        "42": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2025/model_4_seed42.pt",
+        "43": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2025/model_13_seed43.pt",
+        "44": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2025/model_22_seed44.pt"
+      }
+    },
+    "combined_validation_f1": {
+      "model": "Version 6 activity \u00d7 pairing",
+      "thresholds": {
+        "first_time": -2.780854667366802,
+        "repeat": -1.6572550037932758,
+        "any": -1.6572550037932758
+      },
+      "joint_f1_policy": {
+        "first_time": 1.0,
+        "repeat": -1.6572550037932758
+      },
+      "checkpoints": {
+        "42": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2025/trees_1_seed42.txt",
+        "43": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2025/trees_3_seed43.txt",
+        "44": "/Users/ahmadabdelaal/AUC Masters/Social Network analysis/Project/SNAM/results/analysis/any_pair_losses/2025/trees_5_seed44.txt"
+      }
+    }
+  }
+}

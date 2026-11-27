@@ -4,11 +4,138 @@ CSCE 5265 Social Network Analysis and Mining project — Ahmad Abdelaal and Fate
 
 The project asks whether two previously observed participants will share a merger case next year. A link means shared case participation. It does not identify an acquisition direction.
 
-**Dataset updated 30 October 2026:** preprocessing now prefers structured `caseCompanies`, falls back to slash-separated titles, and excludes reviewed whole CVC/KKR identities. The new sector graph adds source-code hierarchy and historical company–sector profiles. [Scripts, data locations and rules](docs/PREPROCESSING_AND_GRAPH.md). All model results below were retrained on this dataset on 30–31 October 2026. The models do not use the sector-graph extension yet.
+**Dataset updated 30 October 2026:** preprocessing now prefers structured `caseCompanies`, falls back to slash-separated titles, and excludes reviewed whole CVC/KKR identities. The new sector graph adds source-code hierarchy and historical company–sector profiles. [Scripts, data locations and rules](docs/PREPROCESSING_AND_GRAPH.md). All model results below were retrained on this dataset on 30–31 October 2026. Those experiments do not use the sector-graph extension; the local sector retraining below does.
 
 [Current project update](PROJECT_UPDATE.md) · [Detailed earlier documentation](docs/updates/README_detailed_2026-10-30.md)
 
-## Model result
+## Final model (27 November 2026): Partner-Choice Temporal Graph Neural Network
+
+**Our final model is the Partner-Choice Temporal Graph Neural Network with historical-negative training.** We trained it
+on the same EU merger data, with the same test, as the methods from the literature. It ranks future connections
+better than every one of them:
+- **14× the Temporal Graph Network** (Rossi et al. 2020)
+- **12× EdgeBank** (Poursafaei et al. 2022)
+- **4.9× DyGFormer** (Yu et al. 2023)
+- **1.8× Joint Logistic Regression**
+
+Full details, every number and the protocol are in [results/analysis/final_tuned/README.md](results/analysis/final_tuned/README.md).
+
+### The task
+
+For every pair of companies seen in EU merger cases before 1 January of year T, predict whether the two companies
+will appear together in a merger case during year T. One model covers both kinds of link: **first-time pairs** that
+have never shared a case, and **repeated pairs** that have. In 2025 that means ranking 99.9 million possible pairs
+to find the 184 that actually link.
+
+### What the model does
+
+1. **It splits the question in two.**
+   - *Will each company be active next year?* An activity model, built on the company co-participation graph, gives each company a probability `p`.
+   - *If a company is active, which partner will it choose?* A partner model scores how well two companies fit together.
+
+   The pair score is `log p(A) + log p(B) + log(q(A) + q(B)) + fit(A, B)`. Here `q` is a company's tendency to take part in joint cases. This matters because most of the 100 million pairs are impossible simply because one company will not be active.
+2. **It learns by choosing partners, not by yes/no.** For every company that really linked in a training year, the model must rank its true partner above every other active company (a listwise softmax). Most link-prediction models instead compare one real link with one random fake link.
+3. **It reads the graph over time.** Each year has a company–case–sector graph. A graph network encodes each year, and a recurrent unit (GRU) carries company states forward over 7 years, 10 years or the full history since 1990.
+4. **It is trained against old pairs that went quiet.** An extra penalty fires whenever a pair that linked before, but does not link this year, outranks a true link. Its weight is 0.5 or 1. This is the technique that made the difference on the literature's hardest test.
+5. **Pair inputs:**
+   - 44 history features: earlier joint cases, recency, shared neighbours, sectors, activity.
+   - 6 graph-shape (spectral) features.
+   - Proposal 1 adds "ready for a new partner" company features and a pair-history signal that is switched on only when both companies are likely to be active.
+
+**Two proposed versions were trained:**
+- **Proposal 1: Activity-Gated Partner-Choice Temporal Graph Neural Network.**
+- **Proposal 2: Case-Level Partner-Choice Temporal Graph Neural Network with dated company evidence.**
+
+A full-history merged version was trained as well. The final model is chosen among them **separately for each
+forecast year, using validation data only**: proposal 1 for 2015, the merged version for 2020 and 2025.
+
+### How it was tested (identical for every model)
+
+- **Forecasts:** 2015, 2020 and 2025.
+- **Train / validate / test:** train on target years 1998 to T−2, choose settings and the alert threshold on year T−1, then test once on year T.
+- **Population:** **every eligible pair is scored**, 204.6 million pair-years in total. No sampling and no shortlist.
+- **Repeats:** three training runs (seeds 42, 43, 44) per forecast.
+- **Literature methods:** the Temporal Graph Network, DyGFormer, EdgeBank and Joint Logistic Regression were trained on the same data and years and tuned the same way.
+
+### Results on our data
+
+The main measure is average precision over every eligible pair: how well the real future links are ranked at the top
+among all ~100 million pairs. A random guess scores about 0.000002.
+
+| Model | Average precision | Our final model compared with it | ROC-AUC | ROC-AUC against old quiet pairs | Correct / false alerts per year |
+|---|---:|---:|---:|---:|---:|
+| **Partner-Choice Temporal Graph Neural Network (our final model)** | **0.0098** | — | 0.932 | **0.743** | 2.4 / 100 |
+| Proposal 1: Activity-Gated Partner-Choice Temporal Graph Neural Network | 0.0072 | +36% | 0.932 | 0.745 | 2.2 / 111 |
+| Proposal 2: Case-Level Partner-Choice Temporal Graph Neural Network | 0.0094 | +4% | 0.937 | 0.423 | 3.1 / 129 |
+| Joint Logistic Regression | 0.0056 | **+76%** | 0.938 | 0.472 | 2.7 / 117 |
+| Temporal Graph Network (Rossi et al. 2020) | 0.0007 | **+1,292%** | 0.895 | 0.729 | 1.6 / 348 |
+| DyGFormer (Yu et al. 2023) | 0.0020 | **+387%** | 0.895 | 0.353 | 5.3 / 906 |
+| EdgeBank (Poursafaei et al. 2022) | 0.0008 | **+1,117%** | 0.560 | 0.480 | 17.3 / 2,626 |
+| Count of earlier joint cases | 0.0091 | +8% | 0.593 | 0.102 | 2.7 / 191 |
+| Earlier partner-choice model without historical negatives | 0.0103 | −5% | 0.937 | 0.409 | 4.1 / 124 |
+| Same partner-choice model without the graph encoder | 0.0099 | −1% | 0.939 | 0.724 | 3.0 / 113 |
+
+### Published scores from the papers, next to ours
+
+These papers used other datasets and mostly easier tests: one real link against one random fake link, or hiding
+known edges rather than forecasting a year ahead. The comparison is context; the fair head-to-head is the table above.
+
+| Paper (model, their dataset) | Metric | Published | Our final model | Difference |
+|---|---|---:|---:|---:|
+| Rossi et al. 2020 (Temporal Graph Network, Wikipedia) | AP, 1 random negative | 0.985 | 0.943 | −4% |
+| Rossi et al. 2020 (Temporal Graph Network, Reddit) | AP, 1 random negative | 0.987 | 0.943 | −4% |
+| Rossi et al. 2020 (Temporal Graph Network, Twitter) | AP, 1 random negative | 0.945 | 0.943 | −0.2% |
+| Yu et al. 2023 (DyGFormer, Wikipedia) | AP, 1 random negative | 0.990 | 0.943 | −5% |
+| Yu et al. 2023 (DyGFormer, Wikipedia) | AP, 1 old-pair negative | 0.822 | 0.695 | −15% |
+| Yu et al. 2023 (Temporal Graph Network, Wikipedia) | AP, 1 old-pair negative | 0.869 | 0.695 | −20% |
+| Yu et al. 2023 (DyGFormer, UN Vote) | AP, 1 random negative | 0.556 | 0.943 | **+70%** |
+| Poursafaei et al. 2022 (Temporal Graph Network, Wikipedia) | ROC-AUC, random negatives | 0.98 | 0.932 | −5% |
+| Poursafaei et al. 2022 (Temporal Graph Network, Wikipedia) | ROC-AUC, old-pair negatives | 0.84 | 0.743 | −12% |
+| Poursafaei et al. 2022 (EdgeBank, UN Trade) | ROC-AUC, old-pair negatives | 0.81 | 0.743 | −8% |
+| Poursafaei et al. 2022 (Temporal Graph Network, UN Trade) | ROC-AUC, old-pair negatives | 0.61 | 0.743 | **+22%** |
+| Zhou et al. 2009 (Resource Allocation, USAir) | ROC-AUC | 0.955 | 0.932 | −2% |
+| Kondo et al. 2023 (Graph Convolutional Network with text, criminal cases) | ROC-AUC | 0.910 | 0.932 | **+2%** |
+| Kondo et al. 2023 (Graph Convolutional Network with text, civil cases) | ROC-AUC | 0.901 | 0.932 | **+3%** |
+| Mones et al. 2021 (random forest, EU Court of Justice) | ROC-AUC | > 0.95 | 0.932 | about −2% |
+| Wendlinger et al. 2025 (Heterogeneous Graph Enrichment, German legal citations) | AP, 1 random negative | 0.881 | 0.943 | **+7%** |
+
+When the papers' methods are retrained on our data, their scores drop well below the published values: the Temporal
+Graph Network falls from 0.985 to 0.913 on its own metric. Our model stays above all of them.
+
+### Limitations
+
+- **What actually drives the gain.** The gain comes from the partner-choice design and historical-negative training. The same model without the graph encoder scores within 1%, so the graph encoder itself adds little.
+- **2015 cannot be predicted** by any model; every model has average precision ≤ 0.001.
+- **First-time links stay hard:** first-time average precision is about 0.001, while repeated pairs reach 0.050.
+- **Exploratory test years.** 2015, 2020 and 2025 were used in earlier experiments, so this is not a fresh untouched test.
+
+### Reproduce
+
+```sh
+# 1. Company-activity probabilities (stage 1), once per seed
+uv run --extra temporal python -m src.pmp_activity --prepare
+uv run --extra temporal python -m src.pmp_activity --variant pmp --seed 42   # repeat for gnn and seeds 43, 44
+# 2. Train and score every model for one forecast and seed (about 2 h on one CPU thread for 2025)
+uv run --extra temporal python -m src.final_tuned_trial --year 2025 --seed 42 --threads 1
+uv run --extra temporal python -m src.final_tuned_logistic --year 2025 --seed 42   # also --stronger, --strongest
+# 3. Per-forecast selection, tables and figure
+uv run --extra temporal python -m src.final_tuned_report
+```
+
+`results/analysis/final_tuned/launch*.sh` runs all forecasts and seeds in parallel. The trained weights are in
+`results/analysis/final_tuned/<year>/checkpoints_seed*.pt`. The first run builds feature caches under
+`data/processed/`, which needs `lightgbm` for the reference activity scores.
+
+## Earlier results (October 2026): sector retraining
+
+These and the following sections are kept as the record of earlier experiments. The final model above supersedes
+their conclusion that no model beat logistic regression.
+
+The [new three-year sector graph notebook](notebooks/sector_temporal_retraining.ipynb) finds **5/100 correct pairs in 2025: 5% precision and 2.72% recall**. The previous graph architecture retrained on the same data, feature-only neural model and logistic control also find 5. All five are repeats; no added graph benefit is demonstrated.
+
+Continue with validation-selected `sector_graph_3yr` and keep the simpler controls. [Saved weights, preprocessing and results](results/analysis/sector_temporal_retraining/README.md). Three of the earlier 8 successes involve now-excluded CVC/KKR labels; the new graph finds the other 5. The old 8 and new 5 use different participant policies and candidate universes.
+
+## Earlier results (October 2026): broader model comparison
 
 **No model has beaten logistic regression.** In [the final comparison](results/analysis/what_works/README.md), logistic regression finds 19 of 300 correct pairs across 2023–2025, and the temporal GNN with weighted cross-entropy ties it. Weighted cross-entropy and focal loss show no reliable difference, on a [linear model](results/analysis/loss_comparison/README.md) or on the GNN. Nearly all hits are repeats; first-time pairs reach about 3 of 300. [Routing the GNN through sectors or regulation](results/analysis/graph_routes/README.md) barely changed its results. [TGN and DyGFormer](results/analysis/proposal_temporal/README.md) tie logistic regression with pair features and fall far behind without them, and [the classical methods](results/analysis/proposal_classical/README.md) stay below it. Overall accuracy is misleading because predicting no links gives about 99.9998%.
 
@@ -71,6 +198,10 @@ Temporal models use annual case/company/sector/regulation graphs. The GCN proces
 | [Network visualization](notebooks/network_visualization.ipynb) | Complete graph and a hub close-up |
 | [Small temporal GNN](notebooks/simple_temporal_graph_model.ipynb) | Shortest GCN–GRU example |
 | [Full-history GNN](notebooks/temporal_graph_full_history.ipynb) | History from 1990; 1/3/5/10-year graph inputs |
+| [Simple GNN: pruning and losses](notebooks/simple_gnn_pruning_losses.ipynb) | Division-or-unknown filtering; BCE, weighted BCE and focal loss across 1/3/5/10-year histories |
+| [Simple GNN: all pruning methods](notebooks/simple_gnn_all_pruning_losses.ipynb) | All 84 pruning/loss/history settings |
+| [Simple GNN: loss tuning](notebooks/simple_gnn_loss_tuning.ipynb) | Validation-only positive-weight and focal alpha/gamma search |
+| [Revised-data sector GNN](notebooks/sector_temporal_retraining.ipynb) | Current retraining and sector-enriched graph comparison |
 | [Improved temporal GNN](notebooks/improved_temporal_graph.ipynb) | Richer features, graph variants and matched controls |
 | [Ensembles](notebooks/temporal_model_ensembles.ipynb) | All model pairs/triples/all-four combinations |
 | [Loss comparison](notebooks/loss_comparison.ipynb) | Weighted cross-entropy against focal loss on a linear model |

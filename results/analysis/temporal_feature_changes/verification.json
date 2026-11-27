@@ -1,0 +1,14 @@
+{
+  "metric_rows": 39,
+  "ranked_pairs": 39000,
+  "checkpoint_score_checks": 13,
+  "sampled_scores_per_checkpoint": 10,
+  "baseline_weights_identical": true,
+  "baseline_rank_metrics_reproduced": true,
+  "candidate_counts_independently_rebuilt": true,
+  "labels_and_rankings_verified": true,
+  "selection_replayed": true,
+  "fresh_neural_fits": 10,
+  "reused_baseline_checkpoints": 2,
+  "reduced_development_checkpoint_is_alias": true
+}

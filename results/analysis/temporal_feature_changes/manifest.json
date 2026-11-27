@@ -1,0 +1,123 @@
+{
+  "architecture": "sector_enriched_GCN_GRU",
+  "window": 5,
+  "candidate_filter": "division_or_unknown",
+  "seed": 42,
+  "epochs": 25,
+  "hidden": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "dropout": 0.1,
+  "change_features": [
+    "case_count_change",
+    "new_partners",
+    "partners_not_seen",
+    "continuing_partners",
+    "new_divisions",
+    "divisions_not_seen",
+    "continuing_divisions",
+    "previous_graph_available"
+  ],
+  "pair_feature_groups": {
+    "activity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "recency": [
+      6,
+      7
+    ],
+    "structure": [
+      4,
+      5,
+      8
+    ],
+    "pair_history": [
+      9,
+      10
+    ],
+    "duplicate_activity": [
+      2,
+      3
+    ]
+  },
+  "selection": {
+    "removed_group": "activity",
+    "removed_columns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "reduced_source": "without_activity",
+    "validation_selected_method": "combined",
+    "main_configs": [
+      {
+        "name": "baseline",
+        "changes": false,
+        "drop_group": null
+      },
+      {
+        "name": "changes",
+        "changes": true,
+        "drop_group": null
+      },
+      {
+        "name": "reduced",
+        "changes": false,
+        "drop_group": "activity"
+      },
+      {
+        "name": "combined",
+        "changes": true,
+        "drop_group": "activity"
+      }
+    ],
+    "window": 5,
+    "candidate_filter": "division_or_unknown"
+  },
+  "sha256": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "data/processed/case_company_edges_clean.parquet": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
+    "src/temporal_feature_changes.py": "bb6eee4d0cf6046dd803d6a8e8c1eb31170b4a6c3f48ead5b9ebe63113eb24bf",
+    "src/sector_temporal_pruning.py": "21a5c9a94b6bbfc74dce1eceab13fe988b6d04df5f3e13a95a36c1d9ba948e7c",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff",
+    "notebooks/sector_temporal_retraining.ipynb": "0aea932f7a8e9a1c3dc1eadb51da251594157f5d0c75813b8627a88f66a65e2f",
+    "notebooks/improved_temporal_graph.ipynb": "8b9e0c20e3e9f167a7cadf5cd9fba4b039c5e5f40e4a748927c538d133ed64cd",
+    "notebooks/history_window_comparison.ipynb": "bc6ef82c095df1a13d412c635ddb4460de5340842eb8f2d50e323ee501a7b1a9",
+    "results/analysis/sector_temporal_pruning/model_through2019_5yr_division_or_unknown.pt": "d9a8dbfb36d59b15efb16aa8e760bbbfc1438e77ef84e375f6af0e4a53a84576",
+    "results/analysis/sector_temporal_pruning/scaler_through2019_5yr_division_or_unknown.npz": "97f08e247cdd7ac2a5cba30171ee78b8038d10a01c1d1eff2cc7aae36a093ba2",
+    "results/analysis/sector_temporal_pruning/model_through2022_5yr_division_or_unknown.pt": "52db1a779a51ec290a1a178647a6fb11176c866eb612a4e27b0de2b24da3e6e0",
+    "results/analysis/sector_temporal_pruning/scaler_through2022_5yr_division_or_unknown.npz": "a336568de8e08d7a8243b276fbb518771864bf5ad61b02884dde2bf00ddf4acf"
+  },
+  "seconds": 438.6371159553528,
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "limitations": [
+    "One seed; reused evaluation years",
+    "Reduction affects explicit pair features only; node descriptors remain",
+    "Annual absence is not relationship termination",
+    "Case sectors are not verified company industries",
+    "Unharmonized source taxonomy, retrospective metadata/identity assumptions",
+    "Unseen future companies excluded"
+  ]
+}

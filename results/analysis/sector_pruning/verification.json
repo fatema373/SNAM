@@ -1,0 +1,15 @@
+{
+  "yearly_rows": 168,
+  "ranked_pairs": 168000,
+  "hashes_verified": true,
+  "selection_replayed": true,
+  "positive_coverage_independently_rebuilt": true,
+  "serialized_model_score_checks": 56,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,23 @@
+kind,model,year,company_a,company_b,case_ids,seeds_finding_pair,best_rank
+feature,Feature-only Neural Network,2023,TA ASSOCIATES,WARBURG PINCUS,M.11269;M.11369,1,94
+feature,Feature-only Neural Network,2024,MACQUARIE,TA ASSOCIATES,M.11466,3,10
+feature,Feature-only Neural Network,2025,BCI,BROOKFIELD,M.11965,2,81
+feature,Feature-only Neural Network,2025,GOLDMAN SACHS,OTPP,M.11921,3,10
+feature,Feature-only Neural Network,2025,NORDIC CAPITAL,PERMIRA,M.12123,3,37
+feature_correction,Logistic Regression plus feature-only correction,2023,TA ASSOCIATES,WARBURG PINCUS,M.11269;M.11369,1,97
+feature_correction,Logistic Regression plus feature-only correction,2024,MACQUARIE,TA ASSOCIATES,M.11466,3,7
+feature_correction,Logistic Regression plus feature-only correction,2025,BCI,BROOKFIELD,M.11965,2,61
+feature_correction,Logistic Regression plus feature-only correction,2025,GOLDMAN SACHS,OTPP,M.11921,3,20
+feature_correction,Logistic Regression plus feature-only correction,2025,NORDIC CAPITAL,PERMIRA,M.12123,1,86
+graph,Temporal Graph Neural Network with pair features,2023,TA ASSOCIATES,WARBURG PINCUS,M.11269;M.11369,3,62
+graph,Temporal Graph Neural Network with pair features,2024,MACQUARIE,TA ASSOCIATES,M.11466,3,6
+graph,Temporal Graph Neural Network with pair features,2024,VISTA,WARBURG PINCUS,M.11757,2,88
+graph,Temporal Graph Neural Network with pair features,2025,BCI,BROOKFIELD,M.11965,3,27
+graph,Temporal Graph Neural Network with pair features,2025,GOLDMAN SACHS,OTPP,M.11921,3,9
+graph,Temporal Graph Neural Network with pair features,2025,NORDIC CAPITAL,PERMIRA,M.12123,2,77
+graph_correction,Logistic Regression plus temporal graph correction,2024,MACQUARIE,TA ASSOCIATES,M.11466,3,26
+graph_correction,Logistic Regression plus temporal graph correction,2025,GOLDMAN SACHS,OTPP,M.11921,3,13
+logistic,Logistic Regression,2024,MACQUARIE,TA ASSOCIATES,M.11466,3,37
+logistic,Logistic Regression,2025,GOLDMAN SACHS,OTPP,M.11921,3,16
+node_correction,Logistic Regression plus company-history correction,2024,MACQUARIE,TA ASSOCIATES,M.11466,3,23
+node_correction,Logistic Regression plus company-history correction,2025,GOLDMAN SACHS,OTPP,M.11921,3,16

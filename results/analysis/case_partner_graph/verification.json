@@ -1,0 +1,54 @@
+{
+  "evaluated_rows": 162,
+  "policy_rows": 162,
+  "selections": {
+    "2015": {
+      "f1": "features_raw",
+      "ap": "features_raw",
+      "activity": "pmp"
+    },
+    "2020": {
+      "f1": "features_raw",
+      "ap": "graph_7yr_normalized",
+      "activity": "pmp"
+    },
+    "2025": {
+      "f1": "features_raw",
+      "ap": "graph_10yr_normalized",
+      "activity": "gnn"
+    }
+  },
+  "partner_pool_coverage": {
+    "2015": {
+      "validation": 0.764914165385864,
+      "test": {
+        "42": 0.7609357052425368,
+        "43": 0.7800128191746807,
+        "44": 0.7656107896697986
+      }
+    },
+    "2020": {
+      "validation": 0.7672808251661126,
+      "test": {
+        "42": 0.7499559489867237,
+        "43": 0.7519895878278757,
+        "44": 0.7278992122153908
+      }
+    },
+    "2025": {
+      "validation": 0.7226993284639326,
+      "test": {
+        "42": 0.7085543231141787,
+        "43": 0.7189854025961369,
+        "44": 0.7012191833807017
+      }
+    }
+  },
+  "reference": {
+    "model": "November Temporal Graph Neural Network (reference)",
+    "average_precision": 0.004635948806581595,
+    "precision": 0.05408935719374392,
+    "recall": 0.02034428794992175,
+    "f1": 0.029544745528329256
+  }
+}

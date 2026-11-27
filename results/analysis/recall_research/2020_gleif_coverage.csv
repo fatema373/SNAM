@@ -1,0 +1,3 @@
+year,task,known_companies,uniquely_mapped,mapped_with_parent,positives,positives_with_two_ids,positives_with_two_parents,same_group_positive,same_group_candidates
+2020,first_time,11482,2011,419,106,14,0,0,182
+2020,repeat,11482,2011,419,34,9,1,0,44

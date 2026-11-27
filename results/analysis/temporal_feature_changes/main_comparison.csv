@@ -1,0 +1,5 @@
+method,correct_2025,first_time_2025,correct_2023_2025,first_time_2023_2025,precision_2025,recall_2025,correct_2023_2025_top500_per_year,correct_2023_2025_top1000_per_year,first_time_2023_2025_top1000_per_year
+Current GNN,4,0,16,0,0.04,0.0217391304347826,35,50,6
+GNN + changes,4,0,16,0,0.04,0.0217391304347826,35,50,6
+GNN with reduced pair features,4,0,16,0,0.04,0.0217391304347826,30,48,5
+Reduced pair features + changes,4,0,16,0,0.04,0.0217391304347826,30,46,5

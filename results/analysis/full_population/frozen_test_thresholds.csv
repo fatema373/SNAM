@@ -1,0 +1,55 @@
+task,year,kind,model,seed,window,regularization,threshold
+first_time,2015,feature,Feature-only Neural Network,42,0,0.01,0.4669039249420166
+first_time,2015,feature,Feature-only Neural Network,43,0,0.01,0.4669039249420166
+first_time,2015,feature,Feature-only Neural Network,44,0,0.01,0.4669039249420166
+first_time,2015,graph,Temporal Graph Neural Network with pair features,42,3,0.01,1.2707983255386353
+first_time,2015,graph,Temporal Graph Neural Network with pair features,43,3,0.01,1.2707983255386353
+first_time,2015,graph,Temporal Graph Neural Network with pair features,44,3,0.01,1.2707983255386353
+first_time,2015,logistic,Logistic Regression,42,0,0.001,1.2562463414888843
+first_time,2015,logistic,Logistic Regression,43,0,0.001,1.2562463414888843
+first_time,2015,logistic,Logistic Regression,44,0,0.001,1.2562463414888843
+first_time,2020,feature,Feature-only Neural Network,42,0,0.01,0.7587626576423645
+first_time,2020,feature,Feature-only Neural Network,43,0,0.01,0.7587626576423645
+first_time,2020,feature,Feature-only Neural Network,44,0,0.01,0.7587626576423645
+first_time,2020,graph,Temporal Graph Neural Network with pair features,42,3,0.01,1.6856895685195923
+first_time,2020,graph,Temporal Graph Neural Network with pair features,43,3,0.01,1.6856895685195923
+first_time,2020,graph,Temporal Graph Neural Network with pair features,44,3,0.01,1.6856895685195923
+first_time,2020,logistic,Logistic Regression,42,0,0.001,1.752433868040011
+first_time,2020,logistic,Logistic Regression,43,0,0.001,1.752433868040011
+first_time,2020,logistic,Logistic Regression,44,0,0.001,1.752433868040011
+first_time,2025,feature,Feature-only Neural Network,42,0,0.01,1.3712538480758667
+first_time,2025,feature,Feature-only Neural Network,43,0,0.01,1.3712538480758667
+first_time,2025,feature,Feature-only Neural Network,44,0,0.01,1.3712538480758667
+first_time,2025,graph,Temporal Graph Neural Network with pair features,42,3,0.01,1.9829779863357544
+first_time,2025,graph,Temporal Graph Neural Network with pair features,43,3,0.01,1.9829779863357544
+first_time,2025,graph,Temporal Graph Neural Network with pair features,44,3,0.01,1.9829779863357544
+first_time,2025,logistic,Logistic Regression,42,0,0.001,2.958436996672972
+first_time,2025,logistic,Logistic Regression,43,0,0.001,2.958436996672972
+first_time,2025,logistic,Logistic Regression,44,0,0.001,2.958436996672972
+repeat,2015,feature,Feature-only Neural Network,42,0,0.01,-4.475851058959961
+repeat,2015,feature,Feature-only Neural Network,43,0,0.01,-4.475851058959961
+repeat,2015,feature,Feature-only Neural Network,44,0,0.01,-4.475851058959961
+repeat,2015,graph,Temporal Graph Neural Network with pair features,42,5,0.01,-3.172781229019165
+repeat,2015,graph,Temporal Graph Neural Network with pair features,43,5,0.01,-3.172781229019165
+repeat,2015,graph,Temporal Graph Neural Network with pair features,44,5,0.01,-3.172781229019165
+repeat,2015,logistic,Logistic Regression,42,0,0.1,-2.091336459652222
+repeat,2015,logistic,Logistic Regression,43,0,0.1,-2.091336459652222
+repeat,2015,logistic,Logistic Regression,44,0,0.1,-2.091336459652222
+repeat,2020,feature,Feature-only Neural Network,42,0,0.01,-3.493333101272583
+repeat,2020,feature,Feature-only Neural Network,43,0,0.01,-3.493333101272583
+repeat,2020,feature,Feature-only Neural Network,44,0,0.01,-3.493333101272583
+repeat,2020,graph,Temporal Graph Neural Network with pair features,42,3,0.01,-3.8662874698638916
+repeat,2020,graph,Temporal Graph Neural Network with pair features,43,3,0.01,-3.8662874698638916
+repeat,2020,graph,Temporal Graph Neural Network with pair features,44,3,0.01,-3.8662874698638916
+repeat,2020,logistic,Logistic Regression,42,0,0.01,-3.2859941168460627
+repeat,2020,logistic,Logistic Regression,43,0,0.01,-3.2859941168460627
+repeat,2020,logistic,Logistic Regression,44,0,0.01,-3.2859941168460627
+repeat,2025,feature,Feature-only Neural Network,42,0,0.01,-3.548800468444824
+repeat,2025,feature,Feature-only Neural Network,43,0,0.01,-3.548800468444824
+repeat,2025,feature,Feature-only Neural Network,44,0,0.01,-3.548800468444824
+repeat,2025,graph,Temporal Graph Neural Network with pair features,42,3,0.01,-3.4971396923065186
+repeat,2025,graph,Temporal Graph Neural Network with pair features,43,3,0.01,-3.4971396923065186
+repeat,2025,graph,Temporal Graph Neural Network with pair features,44,3,0.01,-3.4971396923065186
+repeat,2025,logistic,Logistic Regression,42,0,0.01,-2.3993751330283857
+repeat,2025,logistic,Logistic Regression,43,0,0.01,-2.3993751330283857
+repeat,2025,logistic,Logistic Regression,44,0,0.01,-2.3993751330283857

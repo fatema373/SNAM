@@ -1,0 +1,7 @@
+year,initiation_history,prior_case_notified_at_or_after_cutoff,prior_case_missing_notification,initiation_target_cases,notification_target_cases,notification_target_case_initiated_before_cutoff,past_initiations_with_dated_publication_at_or_after_cutoff,past_initiations_with_no_dated_publication_in_export,company_labels_in_initiation_history_only,prior_pairs_in_initiation_history_only,initiation_known_companies,initiation_first_positives,initiation_repeat_positives,notification_known_companies,notification_first_positives,notification_repeat_positives
+2014,5428,8,0,300,298,8,11,21,11,14,8329,75,22,8318,75,21
+2015,5728,10,0,340,330,10,12,21,9,10,8809,88,14,8800,88,15
+2019,7265,61,15,419,377,61,78,21,104,177,10925,152,51,10821,157,45
+2020,7684,90,28,351,358,88,100,21,169,260,11482,106,34,11313,122,41
+2024,9201,82,74,392,389,80,97,22,222,334,13615,116,33,13393,120,33
+2025,9593,76,83,386,380,75,82,23,208,315,14137,151,33,13929,145,30
