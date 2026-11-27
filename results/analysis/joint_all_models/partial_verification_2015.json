@@ -1,0 +1,139 @@
+{
+  "evaluations": 28,
+  "metric_rows": 84,
+  "verified_origins": [
+    2015
+  ],
+  "exact_identity_grid": true,
+  "full_populations": true,
+  "labels_and_case_assignments": true,
+  "frozen_validation_choices": true,
+  "training_rows_match": true,
+  "final_model_reload_checks": [
+    {
+      "kind": "feature",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "kind": "feature",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 4.76837158203125e-07
+    },
+    {
+      "kind": "feature",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 4.76837158203125e-07
+    },
+    {
+      "kind": "logistic",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "transformer",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "kind": "transformer",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "kind": "transformer",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 3.814697265625e-06
+    }
+  ],
+  "transformer_exact_cache_checks": [
+    {
+      "year": 2015,
+      "seed": 42,
+      "cached_uncached_maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "year": 2015,
+      "seed": 43,
+      "cached_uncached_maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "year": 2015,
+      "seed": 44,
+      "cached_uncached_maximum_difference": 3.0994415283203125e-06
+    }
+  ]
+}

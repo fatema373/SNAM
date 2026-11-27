@@ -1,0 +1,7 @@
+kind,model,combined,first_time,repeat
+feature,Joint Feature-only Neural Network,0.0012633297492883973,5.5992842868793324e-05,0.005865972345854135
+logistic,Joint Logistic Regression,0.0007512969588788745,8.613098215771245e-05,0.0031031342486528813
+temporal,Joint Temporal Graph Neural Network — one output,0.0012174852694661039,5.216973846647923e-05,0.005428161617972602
+temporal_two,Shared Temporal Graph Neural Network — two outputs,0.0019064528906638691,5.120088533608477e-05,0.008963121924004091
+text_graph,Graph Convolutional Network with historical text and pair features,0.0009414001042581279,3.701352938855177e-05,0.004489275420495255
+transformer,Dynamic Graph Transformer with patching and pair features,0.0013450110093641964,4.697975522106596e-05,0.00654011391631563

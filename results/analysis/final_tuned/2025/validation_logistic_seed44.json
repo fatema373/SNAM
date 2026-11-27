@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 44,
+      "year": 2025,
+      "validation_year": 2024,
+      "threshold": -1.4036052227020264,
+      "average_precision": 0.01555564496875243,
+      "candidates": 92677305,
+      "positives": 149,
+      "true_positive": 6,
+      "false_positive": 116,
+      "false_negative": 143,
+      "true_negative": 92677040,
+      "predicted_positive": 122,
+      "precision": 0.04918032786885246,
+      "recall": 0.040268456375838924,
+      "f1": 0.04428044280442804,
+      "roc_auc": 0.9418491462814123,
+      "ap_1to1_random": 0.9508266740922984,
+      "hist_roc_auc": 0.6792543855364406,
+      "hist_ap_1to1": 0.6782661715074657,
+      "hist_roc_first_time": 0.6130611186400976,
+      "hist_roc_repeat": 0.9119337479599489
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 44,
+      "year": 2025,
+      "validation_year": 2024,
+      "threshold": -0.7546782493591309,
+      "average_precision": 0.01002767838837528,
+      "candidates": 92677305,
+      "positives": 149,
+      "true_positive": 5,
+      "false_positive": 81,
+      "false_negative": 144,
+      "true_negative": 92677075,
+      "predicted_positive": 86,
+      "precision": 0.05813953488372093,
+      "recall": 0.03355704697986577,
+      "f1": 0.0425531914893617,
+      "roc_auc": 0.9322529412583224,
+      "ap_1to1_random": 0.9399571613270704,
+      "hist_roc_auc": 0.7256168407204426,
+      "hist_ap_1to1": 0.7072979011579633,
+      "hist_roc_first_time": 0.6752534758821462,
+      "hist_roc_repeat": 0.9026516989399085
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -1.4036052227020264,
+    "logistic_c001": -0.7546782493591309
+  },
+  "activity_source": "gnn",
+  "training_target_years": [
+    1998,
+    2023
+  ],
+  "drift": 2.384185791015625e-07,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

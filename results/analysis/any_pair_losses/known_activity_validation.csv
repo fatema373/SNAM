@@ -1,0 +1,103 @@
+model,population,candidates,positives,average_precision,year,forecast_year
+Cross-entropy,any,33670,97,0.10917263007136738,2014,2015
+Cross-entropy,first_time,33565,75,0.015438037403777896,2014,2015
+Cross-entropy,repeat,105,22,0.43586904786045455,2014,2015
+weighted_cross_entropy_4,any,33670,97,0.11479547563656166,2014,2015
+weighted_cross_entropy_4,first_time,33565,75,0.017306521326686725,2014,2015
+weighted_cross_entropy_4,repeat,105,22,0.44696365255771303,2014,2015
+Weighted cross-entropy,any,33670,97,0.13365521514366488,2014,2015
+Weighted cross-entropy,first_time,33565,75,0.0174257532059491,2014,2015
+Weighted cross-entropy,repeat,105,22,0.516036149366424,2014,2015
+Focal loss,any,33670,97,0.12747938552015,2014,2015
+Focal loss,first_time,33565,75,0.01496751388428217,2014,2015
+Focal loss,repeat,105,22,0.5160908428149901,2014,2015
+Pairwise logistic ranking,any,33670,97,0.10530057874158791,2014,2015
+Pairwise logistic ranking,first_time,33565,75,0.018558207308791066,2014,2015
+Pairwise logistic ranking,repeat,105,22,0.5680903268553934,2014,2015
+Average-precision surrogate,any,33670,97,0.1475250549833844,2014,2015
+Average-precision surrogate,first_time,33565,75,0.015256694129854538,2014,2015
+Average-precision surrogate,repeat,105,22,0.6532388428805809,2014,2015
+"Mixed negatives, cross-entropy",any,33670,97,0.017280294157462454,2014,2015
+"Mixed negatives, cross-entropy",first_time,33565,75,0.011432146017948529,2014,2015
+"Mixed negatives, cross-entropy",repeat,105,22,0.18344320943403347,2014,2015
+"Mixed negatives, pairwise ranking",any,33670,97,0.01646062828286003,2014,2015
+"Mixed negatives, pairwise ranking",first_time,33565,75,0.01955645924984428,2014,2015
+"Mixed negatives, pairwise ranking",repeat,105,22,0.5618703451556568,2014,2015
+"Mixed negatives, average-precision surrogate",any,33670,97,0.0170352235136708,2014,2015
+"Mixed negatives, average-precision surrogate",first_time,33565,75,0.009492405033554863,2014,2015
+"Mixed negatives, average-precision surrogate",repeat,105,22,0.24507954773633484,2014,2015
+Version 5 activity × pairing,first_time,33565,75,0.018789410489914424,2014,2015
+Version 6 activity × pairing,any,33670,97,0.12244287345236905,2014,2015
+Version 6 activity × pairing,first_time,33565,75,0.01647506089478629,2014,2015
+Version 6 activity × pairing,repeat,105,22,0.4632997874181762,2014,2015
+"Temporal Graph Neural Network, validation-selected ranking loss",any,33670,97,0.021900308198851373,2014,2015
+"Temporal Graph Neural Network, validation-selected ranking loss",first_time,33565,75,0.00771605317033834,2014,2015
+"Temporal Graph Neural Network, validation-selected ranking loss",repeat,105,22,0.26973162675863194,2014,2015
+Cross-entropy,any,67528,203,0.13939758884627187,2019,2020
+Cross-entropy,first_time,67254,152,0.008761004467268636,2019,2020
+Cross-entropy,repeat,274,51,0.5173910172921296,2019,2020
+Weighted cross-entropy,any,67528,203,0.1367935651685263,2019,2020
+Weighted cross-entropy,first_time,67254,152,0.009305184142608275,2019,2020
+Weighted cross-entropy,repeat,274,51,0.5217613013087423,2019,2020
+weighted_cross_entropy_12,any,67528,203,0.12314630048754599,2019,2020
+weighted_cross_entropy_12,first_time,67254,152,0.009904283698900644,2019,2020
+weighted_cross_entropy_12,repeat,274,51,0.5003850450428219,2019,2020
+Focal loss,any,67528,203,0.14659356002427504,2019,2020
+Focal loss,first_time,67254,152,0.008856346741825472,2019,2020
+Focal loss,repeat,274,51,0.556944040564308,2019,2020
+Pairwise logistic ranking,any,67528,203,0.055389048816140124,2019,2020
+Pairwise logistic ranking,first_time,67254,152,0.004008859932847278,2019,2020
+Pairwise logistic ranking,repeat,274,51,0.4434019370837168,2019,2020
+Average-precision surrogate,any,67528,203,0.06916278215211684,2019,2020
+Average-precision surrogate,first_time,67254,152,0.0060209849762148425,2019,2020
+Average-precision surrogate,repeat,274,51,0.4150664096298281,2019,2020
+"Mixed negatives, cross-entropy",any,67528,203,0.03006572018747968,2019,2020
+"Mixed negatives, cross-entropy",first_time,67254,152,0.007692002953128413,2019,2020
+"Mixed negatives, cross-entropy",repeat,274,51,0.1923936496082816,2019,2020
+"Mixed negatives, pairwise ranking",any,67528,203,0.004509117021165668,2019,2020
+"Mixed negatives, pairwise ranking",first_time,67254,152,0.0038522267200221893,2019,2020
+"Mixed negatives, pairwise ranking",repeat,274,51,0.37850100251503527,2019,2020
+"Mixed negatives, average-precision surrogate",any,67528,203,0.044067633036639214,2019,2020
+"Mixed negatives, average-precision surrogate",first_time,67254,152,0.006422818827714738,2019,2020
+"Mixed negatives, average-precision surrogate",repeat,274,51,0.3231564007905323,2019,2020
+Version 5 activity × pairing,first_time,67254,152,0.01073142585467438,2019,2020
+Version 6 activity × pairing,any,67528,203,0.15954422785614877,2019,2020
+Version 6 activity × pairing,first_time,67254,152,0.009801811935898328,2019,2020
+Version 6 activity × pairing,repeat,274,51,0.5730299026575674,2019,2020
+"Temporal Graph Neural Network, validation-selected ranking loss",any,67528,203,0.06969197149670438,2019,2020
+"Temporal Graph Neural Network, validation-selected ranking loss",first_time,67254,152,0.006280656617365366,2019,2020
+"Temporal Graph Neural Network, validation-selected ranking loss",repeat,274,51,0.3996883959046169,2019,2020
+Cross-entropy,any,58996,149,0.09016194629801753,2024,2025
+Cross-entropy,first_time,58703,116,0.011667543129069088,2024,2025
+Cross-entropy,repeat,293,33,0.33555210387394724,2024,2025
+Weighted cross-entropy,any,58996,149,0.07139380065582922,2024,2025
+Weighted cross-entropy,first_time,58703,116,0.013911144734639651,2024,2025
+Weighted cross-entropy,repeat,293,33,0.25152529556924036,2024,2025
+weighted_cross_entropy_12,any,58996,149,0.06867703353369023,2024,2025
+weighted_cross_entropy_12,first_time,58703,116,0.01424692022190939,2024,2025
+weighted_cross_entropy_12,repeat,293,33,0.24290084360642206,2024,2025
+Focal loss,any,58996,149,0.08294950521214763,2024,2025
+Focal loss,first_time,58703,116,0.0109182240761984,2024,2025
+Focal loss,repeat,293,33,0.30779755606149106,2024,2025
+Pairwise logistic ranking,any,58996,149,0.046854585518169456,2024,2025
+Pairwise logistic ranking,first_time,58703,116,0.002964214640862836,2024,2025
+Pairwise logistic ranking,repeat,293,33,0.3443487524654109,2024,2025
+Average-precision surrogate,any,58996,149,0.06627365179618662,2024,2025
+Average-precision surrogate,first_time,58703,116,0.004735938373714817,2024,2025
+Average-precision surrogate,repeat,293,33,0.35747029167636524,2024,2025
+"Mixed negatives, cross-entropy",any,58996,149,0.03969894487668456,2024,2025
+"Mixed negatives, cross-entropy",first_time,58703,116,0.009891762117082165,2024,2025
+"Mixed negatives, cross-entropy",repeat,293,33,0.18148828689290086,2024,2025
+"Mixed negatives, pairwise ranking",any,58996,149,0.0038674884561778495,2024,2025
+"Mixed negatives, pairwise ranking",first_time,58703,116,0.0031353179629608346,2024,2025
+"Mixed negatives, pairwise ranking",repeat,293,33,0.30975785380818677,2024,2025
+"Mixed negatives, average-precision surrogate",any,58996,149,0.03534737683742206,2024,2025
+"Mixed negatives, average-precision surrogate",first_time,58703,116,0.006723101039847666,2024,2025
+"Mixed negatives, average-precision surrogate",repeat,293,33,0.22796382192616868,2024,2025
+Version 5 activity × pairing,first_time,58703,116,0.020594886151261284,2024,2025
+Version 6 activity × pairing,any,58996,149,0.08539865766081846,2024,2025
+Version 6 activity × pairing,first_time,58703,116,0.016405627495715627,2024,2025
+Version 6 activity × pairing,repeat,293,33,0.3063655619146247,2024,2025
+"Temporal Graph Neural Network, validation-selected ranking loss",any,58996,149,0.0446575681537041,2024,2025
+"Temporal Graph Neural Network, validation-selected ranking loss",first_time,58703,116,0.005390095622312181,2024,2025
+"Temporal Graph Neural Network, validation-selected ranking loss",repeat,293,33,0.24952033913279226,2024,2025

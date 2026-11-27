@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "windows": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "policies": [
+    "none",
+    "section",
+    "division",
+    "class",
+    "jaccard_025",
+    "division_or_unknown",
+    "division_or_repeat"
+  ],
+  "model": "LogisticRegression",
+  "C": 0.01,
+  "negatives_per_retained_positive": 20,
+  "features": "11 window graph/activity features + 8 sector features",
+  "sector_features": [
+    "shared_section",
+    "shared_division",
+    "shared_class",
+    "division_jaccard",
+    "division_cosine",
+    "min_log_divisions",
+    "max_log_divisions",
+    "missing_division_profile"
+  ],
+  "validation_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "selection": {
+    "filtered": {
+      "window": 5,
+      "policy": "division"
+    },
+    "unfiltered": {
+      "window": 5,
+      "policy": "none"
+    }
+  },
+  "sha256": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "data/processed/case_company_edges_clean.parquet": "35e3adc71de5a60d2b8d72d1d4f84514f9d0495341402c848f9db8fa413cbca6",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff",
+    "notebooks/improved_temporal_graph.ipynb": "8b9e0c20e3e9f167a7cadf5cd9fba4b039c5e5f40e4a748927c538d133ed64cd",
+    "notebooks/history_window_comparison.ipynb": "bc6ef82c095df1a13d412c635ddb4460de5340842eb8f2d50e323ee501a7b1a9"
+  },
+  "seconds": 573.8538081645966,
+  "limitations": [
+    "Reused evaluation years: exploratory",
+    "Sector profiles describe case participation",
+    "Source-prefix taxonomy; mixed NACE revisions unharmonized",
+    "Retrospective metadata and identity mapping",
+    "Unknown future endpoints excluded",
+    "Uncalibrated sampled-training scores"
+  ]
+}

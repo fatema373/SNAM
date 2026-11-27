@@ -1,0 +1,8 @@
+{
+  "stage": "complete",
+  "seconds": 82.2,
+  "selection": {
+    "weighted_bce": "weighted_w50",
+    "focal": "focal_a0.75_g1"
+  }
+}

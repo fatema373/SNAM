@@ -1,0 +1,55 @@
+{
+  "models": {
+    "graph": "Graph Convolutional Network with historical sector text",
+    "transformer": "Dynamic Graph Transformer with patching",
+    "logistic": "Logistic Regression with historical pair features"
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "sequence": 32,
+  "patch": 8,
+  "channel": 8,
+  "text_dimensions": 64,
+  "active_years": 3,
+  "first_training_year": 2005,
+  "negative_ratio": 5,
+  "training_targets_development": [
+    2005,
+    2019
+  ],
+  "training_targets_final": [
+    2005,
+    2022
+  ],
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": {
+    "graph": 25,
+    "transformer": 10
+  },
+  "learning_rate": 0.001,
+  "source_papers": [
+    "https://doi.org/10.1007/s10506-022-09336-5",
+    "https://arxiv.org/abs/2303.13047"
+  ],
+  "source_implementation": "https://github.com/yule-BUAA/DyGLib/blob/master/models/DyGFormer.py",
+  "limitations": [
+    "Compact independent adaptations; no legal full text available.",
+    "Same test years already used in previous experiments; exploratory.",
+    "Candidate pool uses recent activity, excluded positives count as misses.",
+    "Annual frozen-origin training differs from event-time benchmarks.",
+    "No tuning or benchmark-scale architecture search."
+  ]
+}

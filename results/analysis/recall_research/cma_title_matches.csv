@@ -1,0 +1,11 @@
+year,company_a,company_b,task,observed,case_ids,notice_paths
+2019,BRAKE BROS,SYSCO,first_time,False,,/cma-cases/sysco-corporation-cucina-lux-investments-brake-bros-limited-kent-frozen-foods-limited-merger-inquiry
+2020,ADVENT INTERNATIONAL,COBHAM,first_time,False,,/cma-cases/advent-international-cobham-merger-inquiry
+2024,ADOBE,FIGMA,repeat,False,,/cma-cases/adobe-slash-figma-merger-inquiry
+2024,AMAZON,IROBOT,repeat,False,,/cma-cases/amazon-slash-irobot-merger-inquiry
+2024,CALISEN,MAPLECO,repeat,False,,/cma-cases/calisen-slash-mapleco-merger-inquiry
+2024,FARFETCH,RICHEMONT,repeat,False,,/cma-cases/farfetch-slash-yoox-net-a-porter-group-slash-richemont
+2025,ANSYS,SYNOPSYS,repeat,False,,/cma-cases/synopsys-slash-ansys-merger-inquiry
+2025,BRITVIC,CARLSBERG,repeat,False,,/cma-cases/carlsberg-slash-britvic-merger-inquiry
+2025,EVIOSYS,SONOCO,repeat,False,,/cma-cases/sonoco-slash-eviosys-merger-inquiry
+2025,INFLECTION,MICROSOFT,repeat,False,,/cma-cases/microsoft-slash-inflection-ai-inquiry

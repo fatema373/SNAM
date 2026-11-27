@@ -1,0 +1,37 @@
+{
+  "evaluated_rows": 297,
+  "selections": {
+    "2015": {
+      "f1": "features_spectral_raw",
+      "ap": "ensemble_partner_temporal",
+      "activity": "pmp"
+    },
+    "2020": {
+      "f1": "features_raw",
+      "ap": "graph_10yr_raw",
+      "activity": "pmp"
+    },
+    "2025": {
+      "f1": "features_raw",
+      "ap": "ensemble_partner",
+      "activity": "gnn"
+    }
+  },
+  "top3_members": {
+    "2015": null,
+    "2020": null,
+    "2025": null
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reference": {
+    "model": "November Temporal Graph Neural Network (reference)",
+    "average_precision": 0.004635948806581595,
+    "precision": 0.05408935719374392,
+    "recall": 0.02034428794992175,
+    "f1": 0.029544745528329256
+  }
+}

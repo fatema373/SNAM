@@ -1,0 +1,61 @@
+year,model,seed,metric,value,population,positives,chance
+2025,"Logistic Regression, 11 baseline features",42,"AP, both-active population",0.003445770481079258,67959,151,0.002221927927132536
+2025,"Logistic Regression, 11 baseline features",42,"MRR, partner among active companies",0.021208901860763366,370,151,0.005390835579514825
+2025,"Logistic Regression, 11 baseline features",42,"Hits@10, partner among active companies",0.039735099337748346,370,151,0.02702702702702703
+2025,"Logistic Regression, 11 baseline features",42,"MRR, 99 random negatives",0.27752647792740254,100,151,0.05187377517639621
+2025,"Logistic Regression, 11 baseline features",42,"Hits@10, 99 random negatives",0.46357615894039733,100,151,0.1
+2025,"Logistic Regression, 11 baseline features",43,"AP, both-active population",0.003446212835385943,67959,151,0.002221927927132536
+2025,"Logistic Regression, 11 baseline features",43,"MRR, partner among active companies",0.021184470009727726,370,151,0.005390835579514825
+2025,"Logistic Regression, 11 baseline features",43,"Hits@10, partner among active companies",0.033112582781456956,370,151,0.02702702702702703
+2025,"Logistic Regression, 11 baseline features",43,"MRR, 99 random negatives",0.27925586181705303,100,151,0.05187377517639621
+2025,"Logistic Regression, 11 baseline features",43,"Hits@10, 99 random negatives",0.4602649006622517,100,151,0.1
+2025,"Logistic Regression, 11 baseline features",44,"AP, both-active population",0.003467871433042468,67959,151,0.002221927927132536
+2025,"Logistic Regression, 11 baseline features",44,"MRR, partner among active companies",0.021429328045933962,370,151,0.005390835579514825
+2025,"Logistic Regression, 11 baseline features",44,"Hits@10, partner among active companies",0.033112582781456956,370,151,0.02702702702702703
+2025,"Logistic Regression, 11 baseline features",44,"MRR, 99 random negatives",0.2794658795818778,100,151,0.05187377517639621
+2025,"Logistic Regression, 11 baseline features",44,"Hits@10, 99 random negatives",0.4602649006622517,100,151,0.1
+2025,"Logistic Regression, 34 version-2 features",42,"AP, both-active population",0.0034996539191655095,67959,151,0.002221927927132536
+2025,"Logistic Regression, 34 version-2 features",42,"MRR, partner among active companies",0.024412856776005517,370,151,0.005390835579514825
+2025,"Logistic Regression, 34 version-2 features",42,"Hits@10, partner among active companies",0.03642384105960265,370,151,0.02702702702702703
+2025,"Logistic Regression, 34 version-2 features",42,"MRR, 99 random negatives",0.3098607700353739,100,151,0.05187377517639621
+2025,"Logistic Regression, 34 version-2 features",42,"Hits@10, 99 random negatives",0.5264900662251656,100,151,0.1
+2025,"Logistic Regression, 34 version-2 features",43,"AP, both-active population",0.003433876730180011,67959,151,0.002221927927132536
+2025,"Logistic Regression, 34 version-2 features",43,"MRR, partner among active companies",0.023761562102000096,370,151,0.005390835579514825
+2025,"Logistic Regression, 34 version-2 features",43,"Hits@10, partner among active companies",0.039735099337748346,370,151,0.02702702702702703
+2025,"Logistic Regression, 34 version-2 features",43,"MRR, 99 random negatives",0.30380661779050494,100,151,0.05187377517639621
+2025,"Logistic Regression, 34 version-2 features",43,"Hits@10, 99 random negatives",0.5198675496688742,100,151,0.1
+2025,"Logistic Regression, 34 version-2 features",44,"AP, both-active population",0.003493419315727108,67959,151,0.002221927927132536
+2025,"Logistic Regression, 34 version-2 features",44,"MRR, partner among active companies",0.024368118630613788,370,151,0.005390835579514825
+2025,"Logistic Regression, 34 version-2 features",44,"Hits@10, partner among active companies",0.039735099337748346,370,151,0.02702702702702703
+2025,"Logistic Regression, 34 version-2 features",44,"MRR, 99 random negatives",0.3028098897467317,100,151,0.05187377517639621
+2025,"Logistic Regression, 34 version-2 features",44,"Hits@10, 99 random negatives",0.5198675496688742,100,151,0.1
+2025,"Boosted Trees, 11 baseline features",42,"AP, both-active population",0.0031506276330872545,67959,151,0.002221927927132536
+2025,"Boosted Trees, 11 baseline features",42,"MRR, partner among active companies",0.02291055291171753,370,151,0.005390835579514825
+2025,"Boosted Trees, 11 baseline features",42,"Hits@10, partner among active companies",0.039735099337748346,370,151,0.02702702702702703
+2025,"Boosted Trees, 11 baseline features",42,"MRR, 99 random negatives",0.21772888996149126,100,151,0.05187377517639621
+2025,"Boosted Trees, 11 baseline features",42,"Hits@10, 99 random negatives",0.3443708609271523,100,151,0.1
+2025,"Boosted Trees, 11 baseline features",43,"AP, both-active population",0.00303529720784627,67959,151,0.002221927927132536
+2025,"Boosted Trees, 11 baseline features",43,"MRR, partner among active companies",0.01887396832039938,370,151,0.005390835579514825
+2025,"Boosted Trees, 11 baseline features",43,"Hits@10, partner among active companies",0.026490066225165563,370,151,0.02702702702702703
+2025,"Boosted Trees, 11 baseline features",43,"MRR, 99 random negatives",0.21048384616394297,100,151,0.05187377517639621
+2025,"Boosted Trees, 11 baseline features",43,"Hits@10, 99 random negatives",0.3443708609271523,100,151,0.1
+2025,"Boosted Trees, 11 baseline features",44,"AP, both-active population",0.0032327672833287334,67959,151,0.002221927927132536
+2025,"Boosted Trees, 11 baseline features",44,"MRR, partner among active companies",0.022557167509180093,370,151,0.005390835579514825
+2025,"Boosted Trees, 11 baseline features",44,"Hits@10, partner among active companies",0.033112582781456956,370,151,0.02702702702702703
+2025,"Boosted Trees, 11 baseline features",44,"MRR, 99 random negatives",0.2167624587670543,100,151,0.05187377517639621
+2025,"Boosted Trees, 11 baseline features",44,"Hits@10, 99 random negatives",0.3609271523178808,100,151,0.1
+2025,"Boosted Trees, 34 version-2 features",42,"AP, both-active population",0.004905486076183185,67959,151,0.002221927927132536
+2025,"Boosted Trees, 34 version-2 features",42,"MRR, partner among active companies",0.033698824569099936,370,151,0.005390835579514825
+2025,"Boosted Trees, 34 version-2 features",42,"Hits@10, partner among active companies",0.0728476821192053,370,151,0.02702702702702703
+2025,"Boosted Trees, 34 version-2 features",42,"MRR, 99 random negatives",0.3070009397325845,100,151,0.05187377517639621
+2025,"Boosted Trees, 34 version-2 features",42,"Hits@10, 99 random negatives",0.5,100,151,0.1
+2025,"Boosted Trees, 34 version-2 features",43,"AP, both-active population",0.00456266255305026,67959,151,0.002221927927132536
+2025,"Boosted Trees, 34 version-2 features",43,"MRR, partner among active companies",0.03438198226065745,370,151,0.005390835579514825
+2025,"Boosted Trees, 34 version-2 features",43,"Hits@10, partner among active companies",0.0728476821192053,370,151,0.02702702702702703
+2025,"Boosted Trees, 34 version-2 features",43,"MRR, 99 random negatives",0.2982036632020431,100,151,0.05187377517639621
+2025,"Boosted Trees, 34 version-2 features",43,"Hits@10, 99 random negatives",0.4900662251655629,100,151,0.1
+2025,"Boosted Trees, 34 version-2 features",44,"AP, both-active population",0.013981804509553577,67959,151,0.002221927927132536
+2025,"Boosted Trees, 34 version-2 features",44,"MRR, partner among active companies",0.04575770525924423,370,151,0.005390835579514825
+2025,"Boosted Trees, 34 version-2 features",44,"Hits@10, partner among active companies",0.07947019867549669,370,151,0.02702702702702703
+2025,"Boosted Trees, 34 version-2 features",44,"MRR, 99 random negatives",0.3033729206632435,100,151,0.05187377517639621
+2025,"Boosted Trees, 34 version-2 features",44,"Hits@10, 99 random negatives",0.4966887417218543,100,151,0.1

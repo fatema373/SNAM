@@ -1,0 +1,52 @@
+task,year,model,company_a,company_b,case_ids,seeds_finding_pair,best_rank
+any_pair,2023,Dynamic Graph Transformer with patching,ABP,OMERS,M.11233,2,38
+any_pair,2023,Dynamic Graph Transformer with patching,BCI,MACQUARIE,M.11048;M.11181,3,19
+any_pair,2023,Dynamic Graph Transformer with patching,BROOKFIELD,OTPP,M.11206,1,36
+any_pair,2023,Graph Convolutional Network with historical sector text,BLACKSTONE,CDPQ,M.11092,3,26
+any_pair,2023,Graph Convolutional Network with historical sector text,BLACKSTONE,PERMIRA,M.11385,2,65
+any_pair,2023,Graph Convolutional Network with historical sector text,BROOKFIELD,OTPP,M.11206,3,3
+any_pair,2023,Logistic Regression with historical pair features,ABP,OMERS,M.11233,3,6
+any_pair,2023,Logistic Regression with historical pair features,BCI,MACQUARIE,M.11048;M.11181,3,53
+any_pair,2023,Logistic Regression with historical pair features,BLACKSTONE,CDPQ,M.11092,3,35
+any_pair,2023,Logistic Regression with historical pair features,BLACKSTONE,PERMIRA,M.11385,3,53
+any_pair,2023,Logistic Regression with historical pair features,BLACKSTONE,VISTA,M.11375;M.11420,3,60
+any_pair,2023,Logistic Regression with historical pair features,BROOKFIELD,OTPP,M.11206,1,94
+any_pair,2023,Logistic Regression with historical pair features,INEOS,SINOPEC,M.11290,3,39
+any_pair,2024,Dynamic Graph Transformer with patching,BLACKSTONE,CDPQ,M.11484,2,68
+any_pair,2024,Dynamic Graph Transformer with patching,BLACKSTONE,VISTA,M.11774,3,25
+any_pair,2024,Dynamic Graph Transformer with patching,CDPQ,OTPP,M.11836,1,81
+any_pair,2024,Dynamic Graph Transformer with patching,CPPIB,GIP,M.11600,1,67
+any_pair,2024,Dynamic Graph Transformer with patching,PSPIB,SEGRO,M.11765;M.11821,2,24
+any_pair,2024,Graph Convolutional Network with historical sector text,BLACKSTONE,CDPQ,M.11484,3,29
+any_pair,2024,Graph Convolutional Network with historical sector text,CDPQ,OTPP,M.11836,3,18
+any_pair,2024,Graph Convolutional Network with historical sector text,MACQUARIE,TA ASSOCIATES,M.11466,3,22
+any_pair,2024,Logistic Regression with historical pair features,ABERDEEN,MACQUARIE,M.11518,3,43
+any_pair,2024,Logistic Regression with historical pair features,BLACKSTONE,CDPQ,M.11484,3,11
+any_pair,2024,Logistic Regression with historical pair features,BLACKSTONE,VISTA,M.11774,3,5
+any_pair,2024,Logistic Regression with historical pair features,CARLYLE,GTCR,M.11445,3,91
+any_pair,2024,Logistic Regression with historical pair features,CARLYLE,TA ASSOCIATES,M.11550,3,39
+any_pair,2024,Logistic Regression with historical pair features,CPPIB,GIP,M.11600,3,51
+any_pair,2024,Logistic Regression with historical pair features,NBIM,PLD,M.11561,1,97
+any_pair,2024,Logistic Regression with historical pair features,PSPIB,SEGRO,M.11765;M.11821,3,1
+any_pair,2025,Dynamic Graph Transformer with patching,BCI,BROOKFIELD,M.11965,3,79
+any_pair,2025,Dynamic Graph Transformer with patching,BCI,OTPP,M.11994,3,21
+any_pair,2025,Dynamic Graph Transformer with patching,BCI,PSP,M.12002,3,32
+any_pair,2025,Dynamic Graph Transformer with patching,PSPIB,SEGRO,M.11917,3,28
+any_pair,2025,Graph Convolutional Network with historical sector text,APG,MACQUARIE,M.12019,3,44
+any_pair,2025,Graph Convolutional Network with historical sector text,BCI,BROOKFIELD,M.11965,3,75
+any_pair,2025,Graph Convolutional Network with historical sector text,BCI,OTPP,M.11994,3,94
+any_pair,2025,Graph Convolutional Network with historical sector text,BLACKSTONE,TPG,M.12249,3,67
+any_pair,2025,Logistic Regression with historical pair features,BCI,OTPP,M.11994,1,97
+any_pair,2025,Logistic Regression with historical pair features,BLACKSTONE,TPG,M.12249,3,50
+any_pair,2025,Logistic Regression with historical pair features,HPS,MDP,M.11869,3,24
+any_pair,2025,Logistic Regression with historical pair features,NBIM,PLD,M.12084,3,46
+any_pair,2025,Logistic Regression with historical pair features,PSPIB,SEGRO,M.11917,3,1
+first_time,2024,Dynamic Graph Transformer with patching,ENGIE,MACQUARIE,M.11527;M.11720,1,64
+first_time,2024,Dynamic Graph Transformer with patching,VISTA,WARBURG PINCUS,M.11757,1,88
+first_time,2024,Graph Convolutional Network with historical sector text,MACQUARIE,TA ASSOCIATES,M.11466,3,14
+first_time,2024,Logistic Regression with historical pair features,ENGIE,MACQUARIE,M.11527;M.11720,3,66
+first_time,2024,Logistic Regression with historical pair features,MACQUARIE,TA ASSOCIATES,M.11466,3,30
+first_time,2025,Dynamic Graph Transformer with patching,BCI,BROOKFIELD,M.11965,3,3
+first_time,2025,Graph Convolutional Network with historical sector text,APG,MACQUARIE,M.12019,3,35
+first_time,2025,Graph Convolutional Network with historical sector text,BCI,BROOKFIELD,M.11965,3,58
+first_time,2025,Logistic Regression with historical pair features,GOLDMAN SACHS,OTPP,M.11921,3,6

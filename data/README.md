@@ -14,4 +14,4 @@ Run `.venv/bin/python main.py` from the repository root after installing project
 
 The full-period graph is exploratory. For prediction, use the target-specific graph or select the matching `target_year` in historical profiles. Sector relationships represent participation in sector-tagged cases, not verified company industries. Source NACE revisions have not been harmonized. Historical public availability of revised metadata and full-export identity mappings remains unverified.
 
-Model caches and archived copies are excluded from Git. Existing saved model weights and metrics have not been retrained on this dataset revision.
+Model caches and archived copies are excluded from Git. The revised-data retraining is in [the sector temporal notebook](../notebooks/sector_temporal_retraining.ipynb), with outputs in `results/analysis/sector_temporal_retraining/`. Other saved model directories retain their earlier dataset results.

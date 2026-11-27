@@ -1,0 +1,30 @@
+{
+  "sha256": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "data/processed/any_pair_loss_cache/prepared.pkl": "23dec4034c56758c200ed4e4bd4e2ebe305cd024861067ed63bd1124c6416ba3",
+    "src/partition_wavelet.py": "d67f4298feec64e80b969e1d4e2bec1e51e20cd440a5eff7a0d057d524710fa4",
+    "src/partition_wavelet_report.py": "189ca562f6274e2cc92e6437dfef32a8a4de78d433ebc7c69c5f6a5dc07a9c1d",
+    "results/analysis/partition_wavelet/replay_initial.py": "1584343a30c466d3edce093ab19d72a764d956f732d3e44fef6e0a8bb4cb0bfa"
+  },
+  "forecast_years": [
+    2015,
+    2020,
+    2025
+  ],
+  "validation_years": [
+    2014,
+    2019,
+    2024
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "versions": {
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1"
+  }
+}

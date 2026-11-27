@@ -1,0 +1,7 @@
+kind,window,alpha,hits100,hits1000
+graph,3,1.0,8,35
+feature,0,1.0,8,30
+graph_correction,3,0.25,7,27
+node_correction,3,0.25,7,27
+feature_correction,0,1.0,6,31
+logistic,0,1.0,5,28

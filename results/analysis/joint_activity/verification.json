@@ -1,0 +1,5 @@
+{
+  "rows": 54,
+  "source_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "validation_policy": "maximize combined recall at precision \u2265 5.41%"
+}

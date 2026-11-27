@@ -1,0 +1,46 @@
+year,model,seed,negatives,AP,AUC,MRR,Hits10
+2015,Activity x pairing product (new),42,random 1:1,0.9483600755627246,0.9285898760330579,,
+2015,Activity x pairing product (new),42,hard 1:1 (same sector / shared neighbour),0.5565073590703578,0.48295454545454547,,
+2015,Activity x pairing product (new),42,"MRR, 99 random negatives",,,0.39305968038873734,0.6136363636363636
+2015,Activity x pairing product (new),43,random 1:1,0.9490798355906165,0.9291064049586778,,
+2015,Activity x pairing product (new),43,hard 1:1 (same sector / shared neighbour),0.5554298352828171,0.49483471074380164,,
+2015,Activity x pairing product (new),43,"MRR, 99 random negatives",,,0.40900628487199225,0.6136363636363636
+2015,Activity x pairing product (new),44,random 1:1,0.949470422459359,0.9300103305785125,,
+2015,Activity x pairing product (new),44,hard 1:1 (same sector / shared neighbour),0.5488286487462105,0.47985537190082644,,
+2015,Activity x pairing product (new),44,"MRR, 99 random negatives",,,0.3988753381699785,0.6022727272727273
+2020,Activity x pairing product (new),42,random 1:1,0.9565593967369861,0.9455322178711285,,
+2020,Activity x pairing product (new),42,hard 1:1 (same sector / shared neighbour),0.6651785554800971,0.5971876112495549,,
+2020,Activity x pairing product (new),42,"MRR, 99 random negatives",,,0.4301704137278608,0.6320754716981132
+2020,"Logistic Regression, 11 features (earlier baseline)",42,random 1:1,0.8977592366356008,0.8656550373798505,,
+2020,"Logistic Regression, 11 features (earlier baseline)",42,hard 1:1 (same sector / shared neighbour),0.8403051259859673,0.8252936988252048,,
+2020,"Logistic Regression, 11 features (earlier baseline)",42,"MRR, 99 random negatives",,,0.26396178247349794,0.4481132075471698
+2020,Activity x pairing product (new),43,random 1:1,0.9552818024176627,0.9437522249911001,,
+2020,Activity x pairing product (new),43,hard 1:1 (same sector / shared neighbour),0.6755283107702867,0.604752580989676,,
+2020,Activity x pairing product (new),43,"MRR, 99 random negatives",,,0.42647618747498134,0.6273584905660378
+2020,"Logistic Regression, 11 features (earlier baseline)",43,random 1:1,0.8972659720874068,0.8640975436098256,,
+2020,"Logistic Regression, 11 features (earlier baseline)",43,hard 1:1 (same sector / shared neighbour),0.839777570535804,0.8251156995372019,,
+2020,"Logistic Regression, 11 features (earlier baseline)",43,"MRR, 99 random negatives",,,0.26446284654406027,0.4481132075471698
+2020,Activity x pairing product (new),44,random 1:1,0.9575441088730604,0.9464222143111427,,
+2020,Activity x pairing product (new),44,hard 1:1 (same sector / shared neighbour),0.6743781712571782,0.6035065859736561,,
+2020,Activity x pairing product (new),44,"MRR, 99 random negatives",,,0.4250997753736791,0.6320754716981132
+2020,"Logistic Regression, 11 features (earlier baseline)",44,random 1:1,0.8952979673178818,0.8615165539337843,,
+2020,"Logistic Regression, 11 features (earlier baseline)",44,hard 1:1 (same sector / shared neighbour),0.8397932442693492,0.8259166963332146,,
+2020,"Logistic Regression, 11 features (earlier baseline)",44,"MRR, 99 random negatives",,,0.26096087227567166,0.4386792452830189
+2025,Activity x pairing product (new),42,random 1:1,0.9373217340147103,0.9255295820358755,,
+2025,Activity x pairing product (new),42,hard 1:1 (same sector / shared neighbour),0.6304997573021869,0.5290996008946977,,
+2025,Activity x pairing product (new),42,"MRR, 99 random negatives",,,0.4366239597774587,0.6920529801324503
+2025,"Logistic Regression, 11 features (earlier baseline)",42,random 1:1,0.8725188339934353,0.8486469891671418,,
+2025,"Logistic Regression, 11 features (earlier baseline)",42,hard 1:1 (same sector / shared neighbour),0.8224524748078124,0.8151835445813781,,
+2025,"Logistic Regression, 11 features (earlier baseline)",42,"MRR, 99 random negatives",,,0.25458524384186787,0.46688741721854304
+2025,Activity x pairing product (new),43,random 1:1,0.9379757547091601,0.9266698828998728,,
+2025,Activity x pairing product (new),43,hard 1:1 (same sector / shared neighbour),0.6325461569993118,0.5348888206657603,,
+2025,Activity x pairing product (new),43,"MRR, 99 random negatives",,,0.43745828384671,0.6920529801324503
+2025,"Logistic Regression, 11 features (earlier baseline)",43,random 1:1,0.8724885067353172,0.8484715582649884,,
+2025,"Logistic Regression, 11 features (earlier baseline)",43,hard 1:1 (same sector / shared neighbour),0.8233576862909706,0.8161045568176835,,
+2025,"Logistic Regression, 11 features (earlier baseline)",43,"MRR, 99 random negatives",,,0.254455920373062,0.46688741721854304
+2025,Activity x pairing product (new),44,random 1:1,0.9375522311504338,0.925573439761414,,
+2025,Activity x pairing product (new),44,hard 1:1 (same sector / shared neighbour),0.6269850293808743,0.5258979869303977,,
+2025,Activity x pairing product (new),44,"MRR, 99 random negatives",,,0.4310204458106671,0.695364238410596
+2025,"Logistic Regression, 11 features (earlier baseline)",44,random 1:1,0.8727315273551001,0.8486908468926803,,
+2025,"Logistic Regression, 11 features (earlier baseline)",44,hard 1:1 (same sector / shared neighbour),0.8228693225799971,0.8158852681899916,,
+2025,"Logistic Regression, 11 features (earlier baseline)",44,"MRR, 99 random negatives",,,0.25600895114836064,0.46688741721854304

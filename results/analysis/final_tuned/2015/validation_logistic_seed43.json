@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 43,
+      "year": 2015,
+      "validation_year": 2014,
+      "threshold": -1.904541254043579,
+      "average_precision": 0.0008735678239488413,
+      "candidates": 34681956,
+      "positives": 97,
+      "true_positive": 2,
+      "false_positive": 83,
+      "false_negative": 95,
+      "true_negative": 34681776,
+      "predicted_positive": 85,
+      "precision": 0.023529411764705882,
+      "recall": 0.020618556701030927,
+      "f1": 0.02197802197802198,
+      "roc_auc": 0.9128470151808231,
+      "ap_1to1_random": 0.9145053091364623,
+      "hist_roc_auc": 0.5543171029715594,
+      "hist_ap_1to1": 0.5723016990110394,
+      "hist_roc_first_time": 0.5153337281109889,
+      "hist_roc_repeat": 0.6872149718144135
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 43,
+      "year": 2015,
+      "validation_year": 2014,
+      "threshold": -1.6170988082885742,
+      "average_precision": 0.00013144898808279846,
+      "candidates": 34681956,
+      "positives": 97,
+      "true_positive": 2,
+      "false_positive": 767,
+      "false_negative": 95,
+      "true_negative": 34681092,
+      "predicted_positive": 769,
+      "precision": 0.002600780234070221,
+      "recall": 0.020618556701030927,
+      "f1": 0.004618937644341801,
+      "roc_auc": 0.8909377065838879,
+      "ap_1to1_random": 0.889863704280737,
+      "hist_roc_auc": 0.6477041121122028,
+      "hist_ap_1to1": 0.6374234717726694,
+      "hist_roc_first_time": 0.6316972619349744,
+      "hist_roc_repeat": 0.7022729195345725
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -1.904541254043579,
+    "logistic_c001": -1.6170988082885742
+  },
+  "activity_source": "pmp",
+  "training_target_years": [
+    1998,
+    2013
+  ],
+  "drift": 2.384185791015625e-07,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

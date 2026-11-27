@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 44,
+      "year": 2020,
+      "validation_year": 2019,
+      "threshold": -1.9185473918914795,
+      "average_precision": 0.013584351982000586,
+      "candidates": 59672350,
+      "positives": 203,
+      "true_positive": 11,
+      "false_positive": 165,
+      "false_negative": 192,
+      "true_negative": 59671982,
+      "predicted_positive": 176,
+      "precision": 0.0625,
+      "recall": 0.054187192118226604,
+      "f1": 0.05804749340369393,
+      "roc_auc": 0.9362171367964595,
+      "ap_1to1_random": 0.9413896328054955,
+      "hist_roc_auc": 0.6379151298635322,
+      "hist_ap_1to1": 0.6637794385852807,
+      "hist_roc_first_time": 0.5528171802460826,
+      "hist_roc_repeat": 0.8915403914684801
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 44,
+      "year": 2020,
+      "validation_year": 2019,
+      "threshold": -0.9737129211425781,
+      "average_precision": 0.0007926142684271428,
+      "candidates": 59672350,
+      "positives": 203,
+      "true_positive": 3,
+      "false_positive": 200,
+      "false_negative": 200,
+      "true_negative": 59671947,
+      "predicted_positive": 203,
+      "precision": 0.014778325123152709,
+      "recall": 0.014778325123152709,
+      "f1": 0.014778325123152709,
+      "roc_auc": 0.9173012528681681,
+      "ap_1to1_random": 0.9206323807653323,
+      "hist_roc_auc": 0.697219594614418,
+      "hist_ap_1to1": 0.6953331883694511,
+      "hist_roc_first_time": 0.6423891919001944,
+      "hist_roc_repeat": 0.8606356968215159
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -1.9185473918914795,
+    "logistic_c001": -0.9737129211425781
+  },
+  "activity_source": "pmp",
+  "training_target_years": [
+    1998,
+    2018
+  ],
+  "drift": 0.0,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

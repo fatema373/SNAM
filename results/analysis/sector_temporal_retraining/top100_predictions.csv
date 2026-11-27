@@ -1,0 +1,2001 @@
+phase,year,config,rank,company_a,company_b,score,observed,repeated
+validation,2020,logistic,1,PSPIB,SEGRO,23.275567487312916,True,True
+validation,2020,logistic,2,GOLDMAN SACHS,TPG LUNDY,21.019432516391173,False,True
+validation,2020,logistic,3,ENGIE,PREDICA,20.69658109498384,False,True
+validation,2020,logistic,4,BLACKSTONE,GOLDMAN SACHS,19.80405324283417,False,True
+validation,2020,logistic,5,ENGIE,OMNES CAPITAL,19.799674579718943,False,True
+validation,2020,logistic,6,CDC,ENGIE,19.46523059037472,False,True
+validation,2020,logistic,7,DEUTSCHE BANK,GOLDMAN SACHS,19.276120420859396,False,True
+validation,2020,logistic,8,AXA,CDC,19.173664672621666,False,True
+validation,2020,logistic,9,CDC,EDF,18.635877604771732,False,True
+validation,2020,logistic,10,GOLDMAN SACHS,TPG,18.528594561650078,False,True
+validation,2020,logistic,11,PSPIB,SELP,18.49425025356744,True,True
+validation,2020,logistic,12,CINVEN,CPPIB,18.1430875233646,False,True
+validation,2020,logistic,13,BLACKSTONE,CPPIB,18.10969463988174,False,True
+validation,2020,logistic,14,CPPIB,OTPP,17.64910602958532,False,True
+validation,2020,logistic,15,SEGRO,SELP,17.62277080375139,True,True
+validation,2020,logistic,16,ALLIANZ,MACQUARIE,17.561240692212092,False,True
+validation,2020,logistic,17,OMNES CAPITAL,PREDICA,17.480176352737477,False,True
+validation,2020,logistic,18,ALLIANZ,OMERS,16.997575749427426,False,True
+validation,2020,logistic,19,MITSUBISHI,MITSUBISHI ELECTRIC,16.666212269089325,False,True
+validation,2020,logistic,20,GOLDMAN SACHS,GS,16.58598565041324,False,True
+validation,2020,logistic,21,CERBERUS,GOLDMAN SACHS,16.38077216195268,False,True
+validation,2020,logistic,22,MACQUARIE,OTPP,16.21726513217082,False,True
+validation,2020,logistic,23,BARCLAYS,GOLDMAN SACHS,16.14134895871703,False,True
+validation,2020,logistic,24,ADVENT,CARLYLE,15.93043189233477,False,True
+validation,2020,logistic,25,HPS,MDP,15.927431667262013,False,True
+validation,2020,logistic,26,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,15.259986595049828,False,True
+validation,2020,logistic,27,BPCE,ENGIE,15.174237098516706,False,True
+validation,2020,logistic,28,CARLYLE,CINVEN,15.055778569252816,False,True
+validation,2020,logistic,29,ADVENT INTERNATIONAL,BAIN CAPITAL,14.978819532800816,False,True
+validation,2020,logistic,30,CINVEN,GOLDMAN SACHS,14.976567066597664,False,True
+validation,2020,logistic,31,GOLDMAN SACHS,MACQUARIE,14.90175598286159,False,True
+validation,2020,logistic,32,AIMCO,OMERS,14.892018480323962,False,True
+validation,2020,logistic,33,ALLIANZ,CPPIB,14.866621273844029,False,True
+validation,2020,logistic,34,MACQUARIE,PGGM,14.862126351054641,True,True
+validation,2020,logistic,35,ALLIANZ,GENERALI,14.75986508367787,False,True
+validation,2020,logistic,36,ALLIANZ,AXA,14.630111518354166,False,True
+validation,2020,logistic,37,BMW,DAIMLER,14.58537682252124,False,True
+validation,2020,logistic,38,BOREALIS,GOLDMAN SACHS,14.550068062907506,False,True
+validation,2020,logistic,39,MACQUARIE,SWANCOR,14.188403135459676,False,True
+validation,2020,logistic,40,BLACKSTONE,TPG,14.182190921180815,False,True
+validation,2020,logistic,41,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,14.147897161567297,False,True
+validation,2020,logistic,42,BROOKFIELD,ENGIE,14.126030597938517,False,True
+validation,2020,logistic,43,DAIMLER,FORD,14.096362196390217,False,True
+validation,2020,logistic,44,GOLDMAN SACHS,PERMIRA,14.093482448091311,False,True
+validation,2020,logistic,45,CARLYLE,VITOL,14.036009291239825,False,True
+validation,2020,logistic,46,BLACKSTONE,PERMIRA,14.035130188385185,False,True
+validation,2020,logistic,47,APAX,CINVEN,14.00693824771336,False,True
+validation,2020,logistic,48,CARLYLE,TA ASSOCIATES,13.965406115337231,False,True
+validation,2020,logistic,49,SUMITOMO,TOYOTA MOTOR,13.964934415910168,False,True
+validation,2020,logistic,50,DB,DEUTSCHE BANK,13.7893089218657,False,True
+validation,2020,logistic,51,CPPIB,PERMIRA,13.779299578898542,False,True
+validation,2020,logistic,52,APOLLO,GOLDMAN SACHS,13.777964420275431,False,True
+validation,2020,logistic,53,CARLYLE,GOLDMAN SACHS,13.766121438717168,False,False
+validation,2020,logistic,54,ALTOR,GOLDMAN SACHS,13.760274292500707,False,True
+validation,2020,logistic,55,EDF,ENGIE,13.72721644008369,False,True
+validation,2020,logistic,56,ADVENT,BAIN CAPITAL,13.72505272351657,False,True
+validation,2020,logistic,57,3I,SIEMENS,13.717052075227318,False,True
+validation,2020,logistic,58,ABP,OMERS,13.683756394002213,False,True
+validation,2020,logistic,59,BLACKSTONE,DEUTSCHE BANK,13.677603366802579,False,True
+validation,2020,logistic,60,CINVEN,PERMIRA,13.64148585227817,False,True
+validation,2020,logistic,61,CPPIB,TPG,13.594027786141499,True,True
+validation,2020,logistic,62,SCHIBSTED,TELENOR,13.487667629969575,False,True
+validation,2020,logistic,63,CPPIB,OMERS,13.459813389906682,False,True
+validation,2020,logistic,64,CARLYLE,OTPP,13.453851026678208,False,True
+validation,2020,logistic,65,MACQUARIE,PREDICA,13.4088508556632,False,True
+validation,2020,logistic,66,CARLYLE,RIVERSTONE,13.297623927286505,False,True
+validation,2020,logistic,67,APAX,CPPIB,13.288712584407232,False,True
+validation,2020,logistic,68,ADVENT INTERNATIONAL,GOLDMAN SACHS,13.241726348773486,False,True
+validation,2020,logistic,69,GE,MACQUARIE,13.223856669953253,False,True
+validation,2020,logistic,70,ADVENT INTERNATIONAL,BAIN CAPITAL INVESTORS,13.21339676256813,False,True
+validation,2020,logistic,71,DEUTSCHE BANK,LONE STAR,13.195783085299976,False,True
+validation,2020,logistic,72,BLACKSTONE,CDPQ,13.19532535583896,False,True
+validation,2020,logistic,73,BNP PARIBAS,SOCIETE GENERALE,13.16083167092032,False,True
+validation,2020,logistic,74,CANDOVER,CINVEN,13.141718676626208,False,True
+validation,2020,logistic,75,OAKTREE,TPG,13.108654694365331,False,True
+validation,2020,logistic,76,APAX,TPG,13.101964734775876,False,True
+validation,2020,logistic,77,3I,ALLIANZ,13.055066116093045,False,True
+validation,2020,logistic,78,SANTANDER,WARBURG PINCUS,13.03859531209746,False,True
+validation,2020,logistic,79,AXA,NN,13.031577170535744,False,True
+validation,2020,logistic,80,APAX,BLACKSTONE,13.030258075504111,False,True
+validation,2020,logistic,81,CPPIB,IDEAL,12.949084505877938,False,True
+validation,2020,logistic,82,BARCLAYS,TPG,12.874824671570764,False,True
+validation,2020,logistic,83,ALLIANZ,NN,12.833822534030158,False,True
+validation,2020,logistic,84,CPPIB,PGGM,12.818715643236946,False,True
+validation,2020,logistic,85,CDC,TOTAL,12.804244521009515,False,True
+validation,2020,logistic,86,BOREALIS,OTPP,12.798343543909724,False,True
+validation,2020,logistic,87,GOLDMAN SACHS,LONE STAR,12.710794697715471,False,True
+validation,2020,logistic,88,DAIMLER,PORSCHE,12.67005957446203,False,True
+validation,2020,logistic,89,CPPIB,GOLDMAN SACHS,12.640246062760138,False,False
+validation,2020,logistic,90,MACQUARIE,PISTO,12.63508395584029,False,True
+validation,2020,logistic,91,AXA,GENERALI,12.616178682657,False,True
+validation,2020,logistic,92,IVANHOE CAMBRIDGE,PSPIB,12.589113797168796,False,True
+validation,2020,logistic,93,AXA,PERMIRA,12.549527351015033,False,True
+validation,2020,logistic,94,CPPIB,EQT,12.538483264423533,False,True
+validation,2020,logistic,95,GOLDMAN SACHS,PAI,12.48942474314919,False,True
+validation,2020,logistic,96,EDF,MITSUBISHI,12.472578193632845,False,True
+validation,2020,logistic,97,CARLYLE,WARBURG PINCUS,12.4645346579379,False,True
+validation,2020,logistic,98,ALTICE,OMERS,12.44976649545833,False,True
+validation,2020,logistic,99,CPPIB,GIP,12.411234465926459,False,True
+validation,2020,logistic,100,ALLIANZ,ALTICE,12.409486730364993,False,True
+validation,2020,pair_memory,1,PSPIB,SEGRO,3.70805020110221,True,True
+validation,2020,pair_memory,2,ENGIE,OMNES CAPITAL,3.0794415416798357,False,True
+validation,2020,pair_memory,3,ENGIE,PREDICA,2.9459101490553135,False,True
+validation,2020,pair_memory,4,HPS,MDP,2.9459101490553135,False,True
+validation,2020,pair_memory,5,OMNES CAPITAL,PREDICA,2.791759469228055,False,True
+validation,2020,pair_memory,6,PSPIB,SELP,2.6359184263273794,True,True
+validation,2020,pair_memory,7,SEGRO,SELP,2.6359184263273794,True,True
+validation,2020,pair_memory,8,CDC,EDF,2.6094379124341005,False,True
+validation,2020,pair_memory,9,CDC,ENGIE,2.6094379124341005,False,True
+validation,2020,pair_memory,10,GOLDMAN SACHS,TPG LUNDY,2.5407524156555135,False,True
+validation,2020,pair_memory,11,ALLIANZ,OMERS,2.386294361119891,False,True
+validation,2020,pair_memory,12,ALTICE,OMERS,2.386294361119891,False,True
+validation,2020,pair_memory,13,ARCELORMITTAL,CLN,2.386294361119891,False,True
+validation,2020,pair_memory,14,AXA,KENNEDY WILSON,2.386294361119891,False,True
+validation,2020,pair_memory,15,BMW,DAIMLER,2.386294361119891,False,True
+validation,2020,pair_memory,16,BPCE,ENGIE,2.386294361119891,False,True
+validation,2020,pair_memory,17,COVANTA,GREEN INVESTMENT,2.386294361119891,False,True
+validation,2020,pair_memory,18,CPPIB,IDEAL,2.386294361119891,False,True
+validation,2020,pair_memory,19,CPPIB,OTPP,2.386294361119891,False,True
+validation,2020,pair_memory,20,DIAMOND TRANSMISSION,INFRARED CAPITAL PARTNERS,2.386294361119891,False,True
+validation,2020,pair_memory,21,IDEAL,OTPP,2.386294361119891,False,True
+validation,2020,pair_memory,22,IVANHOE CAMBRIDGE,PSPIB,2.386294361119891,False,True
+validation,2020,pair_memory,23,MACQUARIE,SWANCOR,2.386294361119891,False,True
+validation,2020,pair_memory,24,MITSUBISHI,MITSUBISHI ELECTRIC,2.2461082083465023,False,True
+validation,2020,pair_memory,25,AIMCO,OMERS,2.1094379124341005,False,True
+validation,2020,pair_memory,26,AXA,CDC,2.1094379124341005,False,True
+validation,2020,pair_memory,27,3I,DIRECTROUTE,2.09861228866811,False,True
+validation,2020,pair_memory,28,3I,TIIC MANAGEMENT,2.09861228866811,False,True
+validation,2020,pair_memory,29,ALLIANZ,ALTICE,2.09861228866811,False,True
+validation,2020,pair_memory,30,ALLIANZ,DALMORE,2.09861228866811,False,True
+validation,2020,pair_memory,31,ALLIANZ,MACQUARIE,2.09861228866811,False,True
+validation,2020,pair_memory,32,ALTICE,SFR FTTH,2.09861228866811,False,True
+validation,2020,pair_memory,33,APRR,EIFFAGE,2.09861228866811,False,True
+validation,2020,pair_memory,34,AVIVA,PSP,2.09861228866811,True,True
+validation,2020,pair_memory,35,AXA,NN,2.09861228866811,False,True
+validation,2020,pair_memory,36,BERGE,MITSUBISHI,2.09861228866811,False,True
+validation,2020,pair_memory,37,BERTELSMANN,PENGUIN RANDOM HOUSE,2.09861228866811,False,True
+validation,2020,pair_memory,38,BLACKSTONE,CPPIB,2.09861228866811,False,True
+validation,2020,pair_memory,39,BLACKSTONE,MERLIN,2.09861228866811,False,True
+validation,2020,pair_memory,40,BMW,FORD,2.09861228866811,False,True
+validation,2020,pair_memory,41,BMW,PORSCHE,2.09861228866811,False,True
+validation,2020,pair_memory,42,BRIDGEPOINT,PRIMONIAL,2.09861228866811,False,True
+validation,2020,pair_memory,43,BROOKFIELD,ENGIE,2.09861228866811,False,True
+validation,2020,pair_memory,44,CARLYLE,TA ASSOCIATES,2.09861228866811,False,True
+validation,2020,pair_memory,45,CENTRAL,SIGNA PRIME,2.09861228866811,False,True
+validation,2020,pair_memory,46,COVANTA,DIF,2.09861228866811,False,True
+validation,2020,pair_memory,47,COVANTA,DUBLIN WASTE-TO-ENERGY FACILITY,2.09861228866811,False,True
+validation,2020,pair_memory,48,DAIMLER,FORD,2.09861228866811,False,True
+validation,2020,pair_memory,49,DAIMLER,GEELY,2.09861228866811,False,True
+validation,2020,pair_memory,50,DAIMLER,PORSCHE,2.09861228866811,False,True
+validation,2020,pair_memory,51,DIF,DUBLIN WASTE-TO-ENERGY FACILITY,2.09861228866811,False,True
+validation,2020,pair_memory,52,DIF,GREEN INVESTMENT,2.09861228866811,False,True
+validation,2020,pair_memory,53,DIRECTROUTE,TIIC MANAGEMENT,2.09861228866811,False,True
+validation,2020,pair_memory,54,DUBLIN WASTE-TO-ENERGY FACILITY,GREEN INVESTMENT,2.09861228866811,False,True
+validation,2020,pair_memory,55,ENGIE,TAG PIPELINES SUR,2.09861228866811,False,True
+validation,2020,pair_memory,56,FORD,PORSCHE,2.09861228866811,False,True
+validation,2020,pair_memory,57,FORMOSA 1 WIND POWER,MACQUARIE,2.09861228866811,False,True
+validation,2020,pair_memory,58,FORMOSA 1 WIND POWER,SWANCOR,2.09861228866811,False,True
+validation,2020,pair_memory,59,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,2.09861228866811,False,True
+validation,2020,pair_memory,60,GE,MIROVA,2.09861228866811,False,True
+validation,2020,pair_memory,61,GRUPO KONECTANET,KONECTA ACTIVOS INMOBILIARIOS,2.09861228866811,False,True
+validation,2020,pair_memory,62,HYUNDAI,KIA,2.09861228866811,False,True
+validation,2020,pair_memory,63,IFM,PSA,2.09861228866811,False,True
+validation,2020,pair_memory,64,KUWAIT INVESTMENT AUTHORITY,NORTH SEA MIDSTREAM PARTNERS,2.09861228866811,False,True
+validation,2020,pair_memory,65,MACQUARIE,PGGM,2.09861228866811,True,True
+validation,2020,pair_memory,66,MIROVA,PREDICA,2.09861228866811,False,True
+validation,2020,pair_memory,67,MORGAN STANLEY,VTG,2.09861228866811,False,True
+validation,2020,pair_memory,68,OMERS,SFR FTTH,2.09861228866811,False,True
+validation,2020,pair_memory,69,RHOMBERG SERSA RAIL,VOSSLOH RAIL SERVICES,2.09861228866811,False,True
+validation,2020,pair_memory,70,SCHIBSTED,TELENOR,1.9584261358947217,False,True
+validation,2020,pair_memory,71,ABP,DV4,1.8862943611198906,False,True
+validation,2020,pair_memory,72,ABP,OMERS,1.8862943611198906,False,True
+validation,2020,pair_memory,73,DV4,OMERS,1.8862943611198906,False,True
+validation,2020,pair_memory,74,SUMITOMO,TOYOTA MOTOR,1.8862943611198906,False,True
+validation,2020,pair_memory,75,VITOL,VTTI,1.8862943611198906,False,True
+validation,2020,pair_memory,76,GOLDMAN SACHS,GS,1.752295055291243,False,True
+validation,2020,pair_memory,77,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,1.7196276944532238,False,True
+validation,2020,pair_memory,78,BTPS,CPPIB,1.7196276944532238,False,True
+validation,2020,pair_memory,79,CINVEN,CPPIB,1.7196276944532238,False,True
+validation,2020,pair_memory,80,MACQUARIE,PISTO,1.7196276944532238,False,True
+validation,2020,pair_memory,81,OMNES CAPITAL,PREDICA PREVOYANCE,1.7196276944532238,False,True
+validation,2020,pair_memory,82,3I,ABERDEEN INFRASTRUCTURE,1.6931471805599454,False,True
+validation,2020,pair_memory,83,3I,MERIDIAM INFRASTRUCTURE FINANCE,1.6931471805599454,False,True
+validation,2020,pair_memory,84,3M,ACELITY,1.6931471805599454,False,True
+validation,2020,pair_memory,85,7R PROJEKT 5,PSPIB,1.6931471805599454,False,True
+validation,2020,pair_memory,86,7R PROJEKT 5,SEGRO,1.6931471805599454,False,True
+validation,2020,pair_memory,87,AB MAURI YIHAI KERRY CHINA INVESTMENT,ASSOCIATED BRITISH FOODS,1.6931471805599454,False,True
+validation,2020,pair_memory,88,AB MAURI YIHAI KERRY CHINA INVESTMENT,WILMAR INTERNATIONAL,1.6931471805599454,False,True
+validation,2020,pair_memory,89,AB VOLVO,VOLVO CARS,1.6931471805599454,False,True
+validation,2020,pair_memory,90,AB VOLVO,WORLD OF VOLVO,1.6931471805599454,False,True
+validation,2020,pair_memory,91,ABANCA,CREDIT AGRICOLE,1.6931471805599454,False,True
+validation,2020,pair_memory,92,ABB,HITACHI,1.6931471805599454,False,True
+validation,2020,pair_memory,93,ABBVIE,ALLERGAN,1.6931471805599454,False,True
+validation,2020,pair_memory,94,ABC DATA,ALSO,1.6931471805599454,False,True
+validation,2020,pair_memory,95,ABELLIO,EAST MIDLANDS PASSENGER RAIL FRANCHISE,1.6931471805599454,False,True
+validation,2020,pair_memory,96,ABERDEEN,INVESTCORP,1.6931471805599454,False,True
+validation,2020,pair_memory,97,ABERDEEN,MACQUARIE,1.6931471805599454,False,True
+validation,2020,pair_memory,98,ABERDEEN,PENTACOM,1.6931471805599454,False,True
+validation,2020,pair_memory,99,ABERDEEN INFRASTRUCTURE,DIRECTROUTE,1.6931471805599454,False,True
+validation,2020,pair_memory,100,ABERDEEN INFRASTRUCTURE,TIIC MANAGEMENT,1.6931471805599454,False,True
+validation,2020,previous_graph_3yr,1,PSPIB,SEGRO,8.789658546447754,True,True
+validation,2020,previous_graph_3yr,2,ENGIE,PREDICA,7.745950222015381,False,True
+validation,2020,previous_graph_3yr,3,ENGIE,OMNES CAPITAL,7.581088066101074,False,True
+validation,2020,previous_graph_3yr,4,CDC,ENGIE,7.174736976623535,False,True
+validation,2020,previous_graph_3yr,5,GOLDMAN SACHS,TPG LUNDY,7.000065326690674,False,True
+validation,2020,previous_graph_3yr,6,CDC,EDF,6.941407203674316,False,True
+validation,2020,previous_graph_3yr,7,OMNES CAPITAL,PREDICA,6.920216083526611,False,True
+validation,2020,previous_graph_3yr,8,PSPIB,SELP,6.876679420471191,True,True
+validation,2020,previous_graph_3yr,9,BLACKSTONE,CPPIB,6.759294509887695,False,True
+validation,2020,previous_graph_3yr,10,AXA,CDC,6.73521089553833,False,True
+validation,2020,previous_graph_3yr,11,CPPIB,OTPP,6.704726219177246,False,True
+validation,2020,previous_graph_3yr,12,SEGRO,SELP,6.667774200439453,True,True
+validation,2020,previous_graph_3yr,13,ALLIANZ,OMERS,6.58838415145874,False,True
+validation,2020,previous_graph_3yr,14,BLACKSTONE,GOLDMAN SACHS,6.512880802154541,False,True
+validation,2020,previous_graph_3yr,15,ALLIANZ,MACQUARIE,6.500187397003174,False,True
+validation,2020,previous_graph_3yr,16,HPS,MDP,6.488783836364746,False,True
+validation,2020,previous_graph_3yr,17,CINVEN,CPPIB,6.146798133850098,False,True
+validation,2020,previous_graph_3yr,18,DEUTSCHE BANK,GOLDMAN SACHS,6.051656246185303,False,True
+validation,2020,previous_graph_3yr,19,GOLDMAN SACHS,TPG,5.93659782409668,False,True
+validation,2020,previous_graph_3yr,20,BPCE,ENGIE,5.921288967132568,False,True
+validation,2020,previous_graph_3yr,21,BMW,DAIMLER,5.881803512573242,False,True
+validation,2020,previous_graph_3yr,22,MACQUARIE,SWANCOR,5.829586982727051,False,True
+validation,2020,previous_graph_3yr,23,MACQUARIE,PGGM,5.790704250335693,True,True
+validation,2020,previous_graph_3yr,24,AIMCO,OMERS,5.761712551116943,False,True
+validation,2020,previous_graph_3yr,25,GOLDMAN SACHS,GS,5.7516093254089355,False,True
+validation,2020,previous_graph_3yr,26,MITSUBISHI,MITSUBISHI ELECTRIC,5.703052997589111,False,True
+validation,2020,previous_graph_3yr,27,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.601950645446777,False,True
+validation,2020,previous_graph_3yr,28,CARLYLE,TA ASSOCIATES,5.595717430114746,False,True
+validation,2020,previous_graph_3yr,29,MACQUARIE,OTPP,5.561330318450928,False,True
+validation,2020,previous_graph_3yr,30,BROOKFIELD,ENGIE,5.507648944854736,False,True
+validation,2020,previous_graph_3yr,31,DAIMLER,FORD,5.45144510269165,False,True
+validation,2020,previous_graph_3yr,32,CPPIB,IDEAL,5.401612281799316,False,True
+validation,2020,previous_graph_3yr,33,CERBERUS,GOLDMAN SACHS,5.375194072723389,False,True
+validation,2020,previous_graph_3yr,34,AXA,NN,5.37150239944458,False,True
+validation,2020,previous_graph_3yr,35,ADVENT INTERNATIONAL,BAIN CAPITAL,5.363396644592285,False,True
+validation,2020,previous_graph_3yr,36,ALTICE,OMERS,5.310373306274414,False,True
+validation,2020,previous_graph_3yr,37,DAIMLER,PORSCHE,5.306547164916992,False,True
+validation,2020,previous_graph_3yr,38,BARCLAYS,GOLDMAN SACHS,5.3062028884887695,False,True
+validation,2020,previous_graph_3yr,39,ABP,OMERS,5.267807960510254,False,True
+validation,2020,previous_graph_3yr,40,IVANHOE CAMBRIDGE,PSPIB,5.2660040855407715,False,True
+validation,2020,previous_graph_3yr,41,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,5.26014518737793,False,True
+validation,2020,previous_graph_3yr,42,ALLIANZ,ALTICE,5.222321033477783,False,True
+validation,2020,previous_graph_3yr,43,EDF,ENGIE,5.220004558563232,False,True
+validation,2020,previous_graph_3yr,44,GOLDMAN SACHS,MACQUARIE,5.204370498657227,False,True
+validation,2020,previous_graph_3yr,45,GE,MIROVA,5.1897478103637695,False,True
+validation,2020,previous_graph_3yr,46,SUMITOMO,TOYOTA MOTOR,5.1812357902526855,False,True
+validation,2020,previous_graph_3yr,47,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,5.16611385345459,False,True
+validation,2020,previous_graph_3yr,48,ALLIANZ,CPPIB,5.150111675262451,False,True
+validation,2020,previous_graph_3yr,49,ALLIANZ,DALMORE,5.1437835693359375,False,True
+validation,2020,previous_graph_3yr,50,IDEAL,OTPP,5.128387451171875,False,True
+validation,2020,previous_graph_3yr,51,CPPIB,OMERS,5.097349166870117,False,True
+validation,2020,previous_graph_3yr,52,CDC,TOTAL,5.090764045715332,False,True
+validation,2020,previous_graph_3yr,53,ADVENT,CARLYLE,5.085047245025635,False,True
+validation,2020,previous_graph_3yr,54,BMW,FORD,5.0254364013671875,False,True
+validation,2020,previous_graph_3yr,55,FORMOSA 1 WIND POWER,MACQUARIE,5.020657539367676,False,True
+validation,2020,previous_graph_3yr,56,FORD,PORSCHE,4.994241714477539,False,True
+validation,2020,previous_graph_3yr,57,BOREALIS,GOLDMAN SACHS,4.965001583099365,False,True
+validation,2020,previous_graph_3yr,58,ALLIANZ,AXA,4.9649176597595215,False,True
+validation,2020,previous_graph_3yr,59,IFM,PSA,4.963611125946045,False,True
+validation,2020,previous_graph_3yr,60,COVANTA,GREEN INVESTMENT,4.961342811584473,False,True
+validation,2020,previous_graph_3yr,61,ALLIANZ,NN,4.942010402679443,False,True
+validation,2020,previous_graph_3yr,62,BMW,PORSCHE,4.924735069274902,False,True
+validation,2020,previous_graph_3yr,63,DV4,OMERS,4.911120891571045,False,True
+validation,2020,previous_graph_3yr,64,ARCELORMITTAL,CLN,4.906176567077637,False,True
+validation,2020,previous_graph_3yr,65,DB,DEUTSCHE BANK,4.892780780792236,False,True
+validation,2020,previous_graph_3yr,66,CARLYLE,OTPP,4.89089822769165,False,True
+validation,2020,previous_graph_3yr,67,SCHIBSTED,TELENOR,4.8588032722473145,False,True
+validation,2020,previous_graph_3yr,68,ALLIANZ,GENERALI,4.858255863189697,False,True
+validation,2020,previous_graph_3yr,69,ADVENT INTERNATIONAL,BAIN CAPITAL INVESTORS,4.847095012664795,False,True
+validation,2020,previous_graph_3yr,70,CARLYLE,VITOL,4.838846206665039,False,True
+validation,2020,previous_graph_3yr,71,BAIN CAPITAL,VISTA,4.828045845031738,False,True
+validation,2020,previous_graph_3yr,72,ENGIE,TAG PIPELINES SUR,4.8275861740112305,False,True
+validation,2020,previous_graph_3yr,73,CARLYLE,CINVEN,4.8226213455200195,False,True
+validation,2020,previous_graph_3yr,74,MIROVA,PREDICA,4.8193678855896,False,True
+validation,2020,previous_graph_3yr,75,CINVEN,GOLDMAN SACHS,4.803389549255371,False,True
+validation,2020,previous_graph_3yr,76,MACQUARIE,PISTO,4.800666809082031,False,True
+validation,2020,previous_graph_3yr,77,BLACKSTONE,MERLIN,4.798562526702881,False,True
+validation,2020,previous_graph_3yr,78,CPPIB,PGGM,4.795144557952881,False,True
+validation,2020,previous_graph_3yr,79,BOREALIS,OTPP,4.782076358795166,False,True
+validation,2020,previous_graph_3yr,80,BRIDGEPOINT,PRIMONIAL,4.77728271484375,False,True
+validation,2020,previous_graph_3yr,81,AVIVA,PSP,4.759648323059082,True,True
+validation,2020,previous_graph_3yr,82,BNP PARIBAS,SOCIETE GENERALE,4.758225917816162,False,True
+validation,2020,previous_graph_3yr,83,ALLIANZ,PSP,4.757996559143066,False,True
+validation,2020,previous_graph_3yr,84,ADVENT,BAIN CAPITAL,4.753052711486816,False,True
+validation,2020,previous_graph_3yr,85,3I,DIRECTROUTE,4.748571872711182,False,True
+validation,2020,previous_graph_3yr,86,3I,TIIC MANAGEMENT,4.748571872711182,False,True
+validation,2020,previous_graph_3yr,87,CPPIB,EQT,4.742090702056885,False,True
+validation,2020,previous_graph_3yr,88,MACQUARIE,PREDICA,4.72850227355957,False,True
+validation,2020,previous_graph_3yr,89,AIMCO,CPPIB,4.725015640258789,False,True
+validation,2020,previous_graph_3yr,90,CINVEN,PERMIRA,4.715050220489502,False,True
+validation,2020,previous_graph_3yr,91,ALTOR,GOLDMAN SACHS,4.706294536590576,False,True
+validation,2020,previous_graph_3yr,92,CPPIB,PERMIRA,4.701101779937744,False,True
+validation,2020,previous_graph_3yr,93,BLACKSTONE,PERMIRA,4.690047264099121,False,True
+validation,2020,previous_graph_3yr,94,DAIMLER,KIA,4.683735370635986,False,True
+validation,2020,previous_graph_3yr,95,ENGIE,SOPER,4.650760173797607,False,True
+validation,2020,previous_graph_3yr,96,BTPS,CPPIB,4.650343894958496,False,True
+validation,2020,previous_graph_3yr,97,GOLDMAN SACHS,PERMIRA,4.648710250854492,False,True
+validation,2020,previous_graph_3yr,98,CARLYLE,RIVERSTONE,4.6438164710998535,False,True
+validation,2020,previous_graph_3yr,99,ABP,DV4,4.6146745681762695,False,True
+validation,2020,previous_graph_3yr,100,GOLDMAN SACHS,LONE STAR,4.612548828125,False,True
+validation,2020,sector_graph_3yr,1,PSPIB,SEGRO,9.251253128051758,True,True
+validation,2020,sector_graph_3yr,2,ENGIE,PREDICA,8.103751182556152,False,True
+validation,2020,sector_graph_3yr,3,ENGIE,OMNES CAPITAL,7.993376731872559,False,True
+validation,2020,sector_graph_3yr,4,GOLDMAN SACHS,TPG LUNDY,7.599462509155273,False,True
+validation,2020,sector_graph_3yr,5,CDC,ENGIE,7.453843593597412,False,True
+validation,2020,sector_graph_3yr,6,OMNES CAPITAL,PREDICA,7.311953544616699,False,True
+validation,2020,sector_graph_3yr,7,PSPIB,SELP,7.24216890335083,True,True
+validation,2020,sector_graph_3yr,8,CDC,EDF,7.216305255889893,False,True
+validation,2020,sector_graph_3yr,9,AXA,CDC,7.045559883117676,False,True
+validation,2020,sector_graph_3yr,10,SEGRO,SELP,7.0337653160095215,True,True
+validation,2020,sector_graph_3yr,11,CPPIB,OTPP,6.928309440612793,False,True
+validation,2020,sector_graph_3yr,12,BLACKSTONE,CPPIB,6.885191440582275,False,True
+validation,2020,sector_graph_3yr,13,HPS,MDP,6.883857250213623,False,True
+validation,2020,sector_graph_3yr,14,ALLIANZ,OMERS,6.828644275665283,False,True
+validation,2020,sector_graph_3yr,15,BLACKSTONE,GOLDMAN SACHS,6.6898088455200195,False,True
+validation,2020,sector_graph_3yr,16,ALLIANZ,MACQUARIE,6.627466201782227,False,True
+validation,2020,sector_graph_3yr,17,DEUTSCHE BANK,GOLDMAN SACHS,6.385721683502197,False,True
+validation,2020,sector_graph_3yr,18,CINVEN,CPPIB,6.313094615936279,False,True
+validation,2020,sector_graph_3yr,19,GOLDMAN SACHS,GS,6.290043830871582,False,True
+validation,2020,sector_graph_3yr,20,GOLDMAN SACHS,TPG,6.278650760650635,False,True
+validation,2020,sector_graph_3yr,21,MACQUARIE,SWANCOR,6.2101826667785645,False,True
+validation,2020,sector_graph_3yr,22,BMW,DAIMLER,6.205012321472168,False,True
+validation,2020,sector_graph_3yr,23,MITSUBISHI,MITSUBISHI ELECTRIC,6.203768253326416,False,True
+validation,2020,sector_graph_3yr,24,BPCE,ENGIE,6.194379806518555,False,True
+validation,2020,sector_graph_3yr,25,AIMCO,OMERS,6.133000373840332,False,True
+validation,2020,sector_graph_3yr,26,MACQUARIE,PGGM,5.995405197143555,True,True
+validation,2020,sector_graph_3yr,27,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.867342948913574,False,True
+validation,2020,sector_graph_3yr,28,CARLYLE,TA ASSOCIATES,5.796081066131592,False,True
+validation,2020,sector_graph_3yr,29,DAIMLER,FORD,5.772882461547852,False,True
+validation,2020,sector_graph_3yr,30,MACQUARIE,OTPP,5.763846397399902,False,True
+validation,2020,sector_graph_3yr,31,CPPIB,IDEAL,5.7145867347717285,False,True
+validation,2020,sector_graph_3yr,32,DAIMLER,PORSCHE,5.643838405609131,False,True
+validation,2020,sector_graph_3yr,33,BARCLAYS,GOLDMAN SACHS,5.623486518859863,False,True
+validation,2020,sector_graph_3yr,34,CERBERUS,GOLDMAN SACHS,5.615591049194336,False,True
+validation,2020,sector_graph_3yr,35,BROOKFIELD,ENGIE,5.614566326141357,False,True
+validation,2020,sector_graph_3yr,36,AXA,NN,5.580342769622803,False,True
+validation,2020,sector_graph_3yr,37,ALTICE,OMERS,5.577578544616699,False,True
+validation,2020,sector_graph_3yr,38,ABP,OMERS,5.5598273277282715,False,True
+validation,2020,sector_graph_3yr,39,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,5.532651901245117,False,True
+validation,2020,sector_graph_3yr,40,ALLIANZ,DALMORE,5.510297775268555,False,True
+validation,2020,sector_graph_3yr,41,ADVENT INTERNATIONAL,BAIN CAPITAL,5.505964279174805,False,True
+validation,2020,sector_graph_3yr,42,IVANHOE CAMBRIDGE,PSPIB,5.4923415184021,False,True
+validation,2020,sector_graph_3yr,43,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,5.487839221954346,False,True
+validation,2020,sector_graph_3yr,44,ALLIANZ,ALTICE,5.461273670196533,False,True
+validation,2020,sector_graph_3yr,45,SUMITOMO,TOYOTA MOTOR,5.453836917877197,False,True
+validation,2020,sector_graph_3yr,46,IDEAL,OTPP,5.448375225067139,False,True
+validation,2020,sector_graph_3yr,47,GE,MIROVA,5.416910171508789,False,True
+validation,2020,sector_graph_3yr,48,DB,DEUTSCHE BANK,5.362578868865967,False,True
+validation,2020,sector_graph_3yr,49,FORMOSA 1 WIND POWER,MACQUARIE,5.361660003662109,False,True
+validation,2020,sector_graph_3yr,50,SCHIBSTED,TELENOR,5.356564044952393,False,True
+validation,2020,sector_graph_3yr,51,FORD,PORSCHE,5.355693817138672,False,True
+validation,2020,sector_graph_3yr,52,BMW,FORD,5.35315465927124,False,True
+validation,2020,sector_graph_3yr,53,COVANTA,GREEN INVESTMENT,5.33577823638916,False,True
+validation,2020,sector_graph_3yr,54,ADVENT,CARLYLE,5.256590843200684,False,True
+validation,2020,sector_graph_3yr,55,EDF,ENGIE,5.2478742599487305,False,True
+validation,2020,sector_graph_3yr,56,CPPIB,OMERS,5.2454423904418945,False,True
+validation,2020,sector_graph_3yr,57,BMW,PORSCHE,5.243729591369629,False,True
+validation,2020,sector_graph_3yr,58,DV4,OMERS,5.221286296844482,False,True
+validation,2020,sector_graph_3yr,59,GOLDMAN SACHS,MACQUARIE,5.219568252563477,False,True
+validation,2020,sector_graph_3yr,60,ALLIANZ,CPPIB,5.215728282928467,False,True
+validation,2020,sector_graph_3yr,61,CDC,TOTAL,5.192534923553467,False,True
+validation,2020,sector_graph_3yr,62,BOREALIS,GOLDMAN SACHS,5.190135478973389,False,True
+validation,2020,sector_graph_3yr,63,IFM,PSA,5.188271522521973,False,True
+validation,2020,sector_graph_3yr,64,ALLIANZ,NN,5.167443752288818,False,True
+validation,2020,sector_graph_3yr,65,ARCELORMITTAL,CLN,5.151811599731445,False,True
+validation,2020,sector_graph_3yr,66,ENGIE,TAG PIPELINES SUR,5.131683349609375,False,True
+validation,2020,sector_graph_3yr,67,BLACKSTONE,MERLIN,5.129879474639893,False,True
+validation,2020,sector_graph_3yr,68,ALLIANZ,GENERALI,5.116765022277832,False,True
+validation,2020,sector_graph_3yr,69,MACQUARIE,PISTO,5.096257209777832,False,True
+validation,2020,sector_graph_3yr,70,CARLYLE,VITOL,5.083399295806885,False,True
+validation,2020,sector_graph_3yr,71,BRIDGEPOINT,PRIMONIAL,5.067574501037598,False,True
+validation,2020,sector_graph_3yr,72,ALLIANZ,AXA,5.0495805740356445,False,True
+validation,2020,sector_graph_3yr,73,3I,DIRECTROUTE,5.048766613006592,False,True
+validation,2020,sector_graph_3yr,74,3I,TIIC MANAGEMENT,5.048766613006592,False,True
+validation,2020,sector_graph_3yr,75,BOREALIS,OTPP,5.030097007751465,False,True
+validation,2020,sector_graph_3yr,76,BNP PARIBAS,SOCIETE GENERALE,5.028826713562012,False,True
+validation,2020,sector_graph_3yr,77,BAIN CAPITAL,VISTA,5.027982234954834,False,True
+validation,2020,sector_graph_3yr,78,MIROVA,PREDICA,5.01096773147583,False,True
+validation,2020,sector_graph_3yr,79,ADVENT INTERNATIONAL,BAIN CAPITAL INVESTORS,5.009188175201416,False,True
+validation,2020,sector_graph_3yr,80,ENGIE,SOPER,4.9870100021362305,False,True
+validation,2020,sector_graph_3yr,81,AIMCO,CPPIB,4.9660139083862305,False,True
+validation,2020,sector_graph_3yr,82,CPPIB,PGGM,4.9640421867370605,False,True
+validation,2020,sector_graph_3yr,83,AVIVA,PSP,4.963174819946289,True,True
+validation,2020,sector_graph_3yr,84,CARLYLE,OTPP,4.957480430603027,False,True
+validation,2020,sector_graph_3yr,85,DAIMLER,KIA,4.946596145629883,False,True
+validation,2020,sector_graph_3yr,86,ABP,DV4,4.932859897613525,False,True
+validation,2020,sector_graph_3yr,87,CARLYLE,RIVERSTONE,4.924915313720703,False,True
+validation,2020,sector_graph_3yr,88,OMNES CAPITAL,PREDICA PREVOYANCE,4.914071559906006,False,True
+validation,2020,sector_graph_3yr,89,HYUNDAI,KIA,4.910457134246826,False,True
+validation,2020,sector_graph_3yr,90,BTPS,CPPIB,4.901839256286621,False,True
+validation,2020,sector_graph_3yr,91,ADVENT,BAIN CAPITAL,4.896882057189941,False,True
+validation,2020,sector_graph_3yr,92,GENERAL ATLANTIC,WARBURG PINCUS,4.878707408905029,False,True
+validation,2020,sector_graph_3yr,93,ALTOR,GOLDMAN SACHS,4.878413200378418,False,True
+validation,2020,sector_graph_3yr,94,SANTANDER,WARBURG PINCUS,4.8678507804870605,False,True
+validation,2020,sector_graph_3yr,95,ALLIANZ,PSP,4.864475250244141,False,True
+validation,2020,sector_graph_3yr,96,CARLYLE,CINVEN,4.856010437011719,False,True
+validation,2020,sector_graph_3yr,97,CINVEN,GOLDMAN SACHS,4.844192981719971,False,True
+validation,2020,sector_graph_3yr,98,DEUTSCHE BANK,LONE STAR,4.838991165161133,False,True
+validation,2020,sector_graph_3yr,99,CINVEN,PERMIRA,4.831079006195068,False,True
+validation,2020,sector_graph_3yr,100,BERGE,MITSUBISHI,4.8285627365112305,False,True
+validation,2020,pair_mlp,1,PSPIB,SEGRO,8.509940147399902,True,True
+validation,2020,pair_mlp,2,ENGIE,PREDICA,7.941249847412109,False,True
+validation,2020,pair_mlp,3,ENGIE,OMNES CAPITAL,7.6919708251953125,False,True
+validation,2020,pair_mlp,4,CDC,ENGIE,7.510761260986328,False,True
+validation,2020,pair_mlp,5,CDC,EDF,7.230947494506836,False,True
+validation,2020,pair_mlp,6,OMNES CAPITAL,PREDICA,7.219712257385254,False,True
+validation,2020,pair_mlp,7,BLACKSTONE,CPPIB,7.194879531860352,False,True
+validation,2020,pair_mlp,8,CPPIB,OTPP,7.047052383422852,False,True
+validation,2020,pair_mlp,9,ALLIANZ,MACQUARIE,6.942498207092285,False,True
+validation,2020,pair_mlp,10,ALLIANZ,OMERS,6.9189324378967285,False,True
+validation,2020,pair_mlp,11,AXA,CDC,6.676702499389648,False,True
+validation,2020,pair_mlp,12,HPS,MDP,6.609734535217285,False,True
+validation,2020,pair_mlp,13,GOLDMAN SACHS,TPG LUNDY,6.565649032592773,False,True
+validation,2020,pair_mlp,14,BMW,DAIMLER,6.348710536956787,False,True
+validation,2020,pair_mlp,15,MACQUARIE,SWANCOR,6.340570449829102,False,True
+validation,2020,pair_mlp,16,BPCE,ENGIE,6.283188819885254,False,True
+validation,2020,pair_mlp,17,MACQUARIE,PGGM,6.278335094451904,True,True
+validation,2020,pair_mlp,18,DAIMLER,FORD,6.204207897186279,False,True
+validation,2020,pair_mlp,19,BLACKSTONE,GOLDMAN SACHS,6.097970485687256,False,True
+validation,2020,pair_mlp,20,DEUTSCHE BANK,GOLDMAN SACHS,6.070382595062256,False,True
+validation,2020,pair_mlp,21,PSPIB,SELP,6.070001602172852,True,True
+validation,2020,pair_mlp,22,DAIMLER,PORSCHE,5.987077713012695,False,True
+validation,2020,pair_mlp,23,CARLYLE,TA ASSOCIATES,5.986686706542969,False,True
+validation,2020,pair_mlp,24,SEGRO,SELP,5.856138706207275,True,True
+validation,2020,pair_mlp,25,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,5.851030349731445,False,True
+validation,2020,pair_mlp,26,ALLIANZ,DALMORE,5.825954914093018,False,True
+validation,2020,pair_mlp,27,GOLDMAN SACHS,TPG,5.825008392333984,False,True
+validation,2020,pair_mlp,28,CINVEN,CPPIB,5.82388973236084,False,True
+validation,2020,pair_mlp,29,GOLDMAN SACHS,GS,5.796285629272461,False,True
+validation,2020,pair_mlp,30,BROOKFIELD,ENGIE,5.768362998962402,False,True
+validation,2020,pair_mlp,31,AXA,NN,5.762378692626953,False,True
+validation,2020,pair_mlp,32,BMW,FORD,5.725616455078125,False,True
+validation,2020,pair_mlp,33,FORD,PORSCHE,5.7177581787109375,False,True
+validation,2020,pair_mlp,34,EDF,ENGIE,5.71745491027832,False,True
+validation,2020,pair_mlp,35,CDC,TOTAL,5.709148406982422,False,True
+validation,2020,pair_mlp,36,AIMCO,OMERS,5.704719543457031,False,True
+validation,2020,pair_mlp,37,CPPIB,IDEAL,5.701399803161621,False,True
+validation,2020,pair_mlp,38,FORMOSA 1 WIND POWER,MACQUARIE,5.636782169342041,False,True
+validation,2020,pair_mlp,39,ALLIANZ,ALTICE,5.634301662445068,False,True
+validation,2020,pair_mlp,40,GE,MIROVA,5.608452796936035,False,True
+validation,2020,pair_mlp,41,BMW,PORSCHE,5.561567306518555,False,True
+validation,2020,pair_mlp,42,DAIMLER,KIA,5.556064128875732,False,True
+validation,2020,pair_mlp,43,ALTICE,OMERS,5.5532636642456055,False,True
+validation,2020,pair_mlp,44,IDEAL,OTPP,5.436408519744873,False,True
+validation,2020,pair_mlp,45,COVANTA,GREEN INVESTMENT,5.435688495635986,False,True
+validation,2020,pair_mlp,46,IVANHOE CAMBRIDGE,PSPIB,5.40672492980957,False,True
+validation,2020,pair_mlp,47,IFM,PSA,5.402008056640625,False,True
+validation,2020,pair_mlp,48,DAIMLER,HYUNDAI,5.3858160972595215,False,True
+validation,2020,pair_mlp,49,BLACKSTONE,MERLIN,5.384036064147949,False,True
+validation,2020,pair_mlp,50,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.380622386932373,False,True
+validation,2020,pair_mlp,51,CHINA INVESTMENT,MACQUARIE,5.376026153564453,False,True
+validation,2020,pair_mlp,52,DALMORE,MACQUARIE,5.365390300750732,False,True
+validation,2020,pair_mlp,53,CPPIB,OMERS,5.354188919067383,False,True
+validation,2020,pair_mlp,54,ENGIE,TAG PIPELINES SUR,5.351563930511475,False,True
+validation,2020,pair_mlp,55,ALLIANZ,CHINA INVESTMENT,5.350951194763184,False,True
+validation,2020,pair_mlp,56,ALLIANZ,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,5.340314865112305,False,True
+validation,2020,pair_mlp,57,HYUNDAI,KIA,5.318550109863281,False,True
+validation,2020,pair_mlp,58,ALLIANZ,PSP,5.308694839477539,False,True
+validation,2020,pair_mlp,59,BMW,KIA,5.3013153076171875,False,True
+validation,2020,pair_mlp,60,FORD,KIA,5.296791076660156,False,True
+validation,2020,pair_mlp,61,3I,DIRECTROUTE,5.287248611450195,False,True
+validation,2020,pair_mlp,62,3I,TIIC MANAGEMENT,5.287248611450195,False,True
+validation,2020,pair_mlp,63,BRIDGEPOINT,PRIMONIAL,5.2614030838012695,False,True
+validation,2020,pair_mlp,64,MITSUBISHI,MITSUBISHI ELECTRIC,5.249493598937988,False,True
+validation,2020,pair_mlp,65,GOLDMAN SACHS,MACQUARIE,5.24652099609375,False,True
+validation,2020,pair_mlp,66,EIFFAGE,PGGM,5.228936195373535,False,True
+validation,2020,pair_mlp,67,ABP,OMERS,5.22818660736084,False,True
+validation,2020,pair_mlp,68,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,5.209028720855713,False,True
+validation,2020,pair_mlp,69,INPP,MACQUARIE,5.202479839324951,False,True
+validation,2020,pair_mlp,70,AVIVA,PSP,5.183539867401123,True,True
+validation,2020,pair_mlp,71,ALLIANZ,INPP,5.17740535736084,False,True
+validation,2020,pair_mlp,72,ALLIANZ,CPPIB,5.177033424377441,False,True
+validation,2020,pair_mlp,73,CPPIB,EQT,5.176286697387695,False,True
+validation,2020,pair_mlp,74,KIA,PORSCHE,5.162590026855469,False,True
+validation,2020,pair_mlp,75,MIROVA,PREDICA,5.158676624298096,False,True
+validation,2020,pair_mlp,76,APRR,PGGM,5.143177509307861,False,True
+validation,2020,pair_mlp,77,AIMCO,CPPIB,5.142043113708496,False,True
+validation,2020,pair_mlp,78,BMW,HYUNDAI,5.131068229675293,False,True
+validation,2020,pair_mlp,79,ACCOR,OMERS,5.1125078201293945,False,True
+validation,2020,pair_mlp,80,DAIMLER,IONITY,5.106548309326172,False,True
+validation,2020,pair_mlp,81,FORD,HYUNDAI,5.103544235229492,False,True
+validation,2020,pair_mlp,82,BARCLAYS,GOLDMAN SACHS,5.102167129516602,False,True
+validation,2020,pair_mlp,83,CDPQ,WARBURG PINCUS,5.101435661315918,False,True
+validation,2020,pair_mlp,84,ENGIE,LA POSTE,5.098045825958252,False,True
+validation,2020,pair_mlp,85,CARLYLE,MUBADALA,5.097238540649414,False,True
+validation,2020,pair_mlp,86,CPPIB,PGGM,5.091752529144287,False,True
+validation,2020,pair_mlp,87,APRR,EIFFAGE,5.0864949226379395,False,True
+validation,2020,pair_mlp,88,ADVENT INTERNATIONAL,BAIN CAPITAL,5.086455821990967,False,True
+validation,2020,pair_mlp,89,ARCELORMITTAL,CLN,5.078322887420654,False,True
+validation,2020,pair_mlp,90,CK ASSET,CK HUTCHISON,5.057737350463867,False,True
+validation,2020,pair_mlp,91,CK ASSET,NORTHUMBRIAN WATER,5.0554518699646,False,True
+validation,2020,pair_mlp,92,CK HUTCHISON,NORTHUMBRIAN WATER,5.0554518699646,False,True
+validation,2020,pair_mlp,93,SUMITOMO,TOYOTA MOTOR,5.044184684753418,False,True
+validation,2020,pair_mlp,94,CDPQ,ENGIE,5.04127311706543,False,True
+validation,2020,pair_mlp,95,MACQUARIE,OTPP,5.03230094909668,False,True
+validation,2020,pair_mlp,96,DIF,GREEN INVESTMENT,5.002059459686279,False,True
+validation,2020,pair_mlp,97,BERGE,MITSUBISHI,4.985579490661621,False,True
+validation,2020,pair_mlp,98,HYUNDAI,PORSCHE,4.979022979736328,False,True
+validation,2020,pair_mlp,99,CARLYLE,OTPP,4.966161727905273,False,True
+validation,2020,pair_mlp,100,EDF,LA POSTE,4.947080612182617,False,True
+validation,2021,logistic,1,PSPIB,SEGRO,24.529271630871165,True,True
+validation,2021,logistic,2,PSPIB,SELP,21.62435962560291,False,True
+validation,2021,logistic,3,GOLDMAN SACHS,TPG LUNDY,20.90116598525209,False,True
+validation,2021,logistic,4,SEGRO,SELP,20.737185764234738,False,True
+validation,2021,logistic,5,BLACKSTONE,GOLDMAN SACHS,20.028260636556094,False,True
+validation,2021,logistic,6,ENGIE,PREDICA,19.71214273925803,False,True
+validation,2021,logistic,7,AXA,CDC,19.102352335170174,False,True
+validation,2021,logistic,8,DEUTSCHE BANK,GOLDMAN SACHS,18.950892424606284,False,True
+validation,2021,logistic,9,CDC,ENGIE,18.88003720201193,False,True
+validation,2021,logistic,10,ENGIE,OMNES CAPITAL,18.812439570805868,False,True
+validation,2021,logistic,11,GOLDMAN SACHS,TPG,18.635190434200883,False,True
+validation,2021,logistic,12,CINVEN,CPPIB,18.261310866762166,False,True
+validation,2021,logistic,13,CDC,EDF,17.854569780727285,True,True
+validation,2021,logistic,14,BLACKSTONE,CPPIB,17.60772782313381,False,True
+validation,2021,logistic,15,CPPIB,TPG,17.5127415557488,False,True
+validation,2021,logistic,16,ALLIANZ,MACQUARIE,17.304802006901728,False,True
+validation,2021,logistic,17,CPPIB,OTPP,17.055403488653358,False,True
+validation,2021,logistic,18,MACQUARIE,PGGM,16.783208160474544,False,True
+validation,2021,logistic,19,CERBERUS,GOLDMAN SACHS,16.68915663492888,False,True
+validation,2021,logistic,20,ADVENT,CARLYLE,16.686374379339348,False,True
+validation,2021,logistic,21,MITSUBISHI,MITSUBISHI ELECTRIC,16.63823108679586,False,True
+validation,2021,logistic,22,ALLIANZ,OMERS,16.57856325929455,False,True
+validation,2021,logistic,23,GOLDMAN SACHS,GS,16.467719119274147,False,True
+validation,2021,logistic,24,MACQUARIE,OTPP,16.339361752885573,False,True
+validation,2021,logistic,25,OMNES CAPITAL,PREDICA,16.27869575857476,False,True
+validation,2021,logistic,26,BARCLAYS,GOLDMAN SACHS,15.940148033612342,False,True
+validation,2021,logistic,27,CARLYLE,CINVEN,15.502316365131616,False,True
+validation,2021,logistic,28,HPS,MDP,15.37552256716383,False,True
+validation,2021,logistic,29,ADVENT INTERNATIONAL,BAIN CAPITAL,15.195208131249995,False,True
+validation,2021,logistic,30,CINVEN,GOLDMAN SACHS,15.07208920251463,False,True
+validation,2021,logistic,31,BOREALIS,GOLDMAN SACHS,15.028089448685797,False,True
+validation,2021,logistic,32,ALLIANZ,CPPIB,15.025315204892014,False,True
+validation,2021,logistic,33,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,14.97738226885804,False,True
+validation,2021,logistic,34,ALLIANZ,AXA,14.87761384635256,False,True
+validation,2021,logistic,35,GOLDMAN SACHS,MACQUARIE,14.764749439591267,False,True
+validation,2021,logistic,36,ALLIANZ,GENERALI,14.718950188189183,False,True
+validation,2021,logistic,37,AIMCO,OMERS,14.51435475951639,True,True
+validation,2021,logistic,38,BLACKSTONE,TPG,14.45313814382791,False,True
+validation,2021,logistic,39,BLACKSTONE,PERMIRA,14.385916243953623,False,True
+validation,2021,logistic,40,CARLYLE,VITOL,14.29505547091059,False,True
+validation,2021,logistic,41,AVIVA,PSP,14.287888614658407,True,True
+validation,2021,logistic,42,GOLDMAN SACHS,PERMIRA,14.270798392224343,False,True
+validation,2021,logistic,43,BPCE,ENGIE,14.197706689756703,False,True
+validation,2021,logistic,44,CARLYLE,TA ASSOCIATES,14.175001334288595,False,True
+validation,2021,logistic,45,ADVENT,BAIN CAPITAL,14.122911782959907,False,True
+validation,2021,logistic,46,CARLYLE,GOLDMAN SACHS,14.043488480813938,False,False
+validation,2021,logistic,47,CPPIB,PERMIRA,14.009832070879213,False,True
+validation,2021,logistic,48,APAX,CINVEN,13.947345916911207,False,True
+validation,2021,logistic,49,CINVEN,PERMIRA,13.904920038247315,False,True
+validation,2021,logistic,50,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,13.863549364225332,False,True
+validation,2021,logistic,51,DAIMLER,FORD,13.801393284306407,False,True
+validation,2021,logistic,52,GE,MACQUARIE,13.795625609890358,False,True
+validation,2021,logistic,53,APOLLO,GOLDMAN SACHS,13.767608366371551,False,True
+validation,2021,logistic,54,CPPIB,OMERS,13.684210730765994,False,True
+validation,2021,logistic,55,ALLIANZ,GE,13.67930538118441,False,True
+validation,2021,logistic,56,BMW,DAIMLER,13.624282302294318,True,True
+validation,2021,logistic,57,BROOKFIELD,ENGIE,13.614881799917583,False,True
+validation,2021,logistic,58,BLACKSTONE,DEUTSCHE BANK,13.594025759074274,False,True
+validation,2021,logistic,59,DB,DEUTSCHE BANK,13.507707257081275,False,True
+validation,2021,logistic,60,ADVENT,CINVEN,13.49252750040267,False,True
+validation,2021,logistic,61,SUMITOMO,TOYOTA MOTOR,13.486364841362676,False,True
+validation,2021,logistic,62,ALTOR,GOLDMAN SACHS,13.47934002279284,False,True
+validation,2021,logistic,63,SANTANDER,WARBURG PINCUS,13.465152690986617,False,True
+validation,2021,logistic,64,3I,SIEMENS,13.45002419333698,False,True
+validation,2021,logistic,65,BNP PARIBAS,SOCIETE GENERALE,13.438710068082177,False,True
+validation,2021,logistic,66,DEUTSCHE BANK,LONE STAR,13.418619668582114,False,True
+validation,2021,logistic,67,APG,PGGM,13.378799491687502,False,True
+validation,2021,logistic,68,ABP,OMERS,13.32637286448232,False,True
+validation,2021,logistic,69,ADVENT INTERNATIONAL,GOLDMAN SACHS,13.285247992942242,False,True
+validation,2021,logistic,70,CARLYLE,OTPP,13.253954219692329,False,True
+validation,2021,logistic,71,ADVENT INTERNATIONAL,BAIN CAPITAL INVESTORS,13.249818319429597,False,True
+validation,2021,logistic,72,MACQUARIE,SWANCOR,13.239916911535513,False,True
+validation,2021,logistic,73,BOREALIS,OTPP,13.22991262990482,False,True
+validation,2021,logistic,74,CANDOVER,CINVEN,13.227456128452221,False,True
+validation,2021,logistic,75,SCHIBSTED,TELENOR,13.227137623555244,False,True
+validation,2021,logistic,76,GOLDMAN SACHS,LONE STAR,13.182566242086626,False,True
+validation,2021,logistic,77,APAX,TPG,13.109603657198509,False,True
+validation,2021,logistic,78,BLACKSTONE,CDPQ,13.103997739159329,False,True
+validation,2021,logistic,79,MACQUARIE,PREDICA,13.090769978511418,False,True
+validation,2021,logistic,80,CPPIB,EQT,13.090233824508363,False,True
+validation,2021,logistic,81,ALLIANZ,NN,13.07290336771862,False,True
+validation,2021,logistic,82,3I,ALLIANZ,13.060708454367283,False,True
+validation,2021,logistic,83,GOLDMAN SACHS,MUBADALA,13.058187928667522,False,True
+validation,2021,logistic,84,APAX,CPPIB,13.04865554524066,False,True
+validation,2021,logistic,85,BCI,CINVEN,13.036924801499662,False,True
+validation,2021,logistic,86,APAX,BLACKSTONE,12.987052195173892,False,True
+validation,2021,logistic,87,CARLYLE,RIVERSTONE,12.968803098517174,False,True
+validation,2021,logistic,88,CPPIB,PGGM,12.93468563503016,False,True
+validation,2021,logistic,89,BARCLAYS,TPG,12.905394589043379,False,True
+validation,2021,logistic,90,OAKTREE,TPG,12.84585259250655,False,True
+validation,2021,logistic,91,CPPIB,GOLDMAN SACHS,12.84540902399879,False,False
+validation,2021,logistic,92,EDF,ENGIE,12.812291126855207,False,True
+validation,2021,logistic,93,GOLDMAN SACHS,PAI,12.772393258312764,False,True
+validation,2021,logistic,94,AXA,PERMIRA,12.754647401969986,False,True
+validation,2021,logistic,95,CARLYLE,WARBURG PINCUS,12.744271449422673,True,True
+validation,2021,logistic,96,BAIN CAPITAL,VISTA,12.664133984449279,False,True
+validation,2021,logistic,97,CPPIB,PSPIB,12.609295141407351,False,True
+validation,2021,logistic,98,PAI,PAI PARTNERS,12.565092315378553,False,True
+validation,2021,logistic,99,AXA,NN,12.564754995580994,False,True
+validation,2021,logistic,100,BLACKSTONE,PAI,12.561773918418023,False,True
+validation,2021,pair_memory,1,PSPIB,SEGRO,3.833213344056216,True,True
+validation,2021,pair_memory,2,PSPIB,SELP,3.4849066497880004,False,True
+validation,2021,pair_memory,3,SEGRO,SELP,3.4849066497880004,False,True
+validation,2021,pair_memory,4,ENGIE,OMNES CAPITAL,2.5794415416798357,False,True
+validation,2021,pair_memory,5,GOLDMAN SACHS,TPG LUNDY,2.5228952727983707,False,True
+validation,2021,pair_memory,6,ENGIE,PREDICA,2.4459101490553135,False,True
+validation,2021,pair_memory,7,HPS,MDP,2.4459101490553135,False,True
+validation,2021,pair_memory,8,AVIVA,PSP,2.386294361119891,True,True
+validation,2021,pair_memory,9,MACQUARIE,PGGM,2.386294361119891,False,True
+validation,2021,pair_memory,10,STIRLING SQUARE CAPITAL PARTNERS,TA ASSOCIATES,2.386294361119891,False,True
+validation,2021,pair_memory,11,OMNES CAPITAL,PREDICA,2.291759469228055,False,True
+validation,2021,pair_memory,12,MITSUBISHI,MITSUBISHI ELECTRIC,2.2222986845369785,False,True
+validation,2021,pair_memory,13,CDC,EDF,2.1094379124341005,True,True
+validation,2021,pair_memory,14,CDC,ENGIE,2.1094379124341005,False,True
+validation,2021,pair_memory,15,ALLIANZ,T & R,2.09861228866811,False,True
+validation,2021,pair_memory,16,ALPHA TRAINS,ARCUS,2.09861228866811,False,True
+validation,2021,pair_memory,17,AMP,ARCUS,2.09861228866811,False,True
+validation,2021,pair_memory,18,ARCUS,PSP,2.09861228866811,False,True
+validation,2021,pair_memory,19,ASTORG,NORDIC CAPITAL,2.09861228866811,False,True
+validation,2021,pair_memory,20,ASTORG,NOVO,2.09861228866811,False,True
+validation,2021,pair_memory,21,BCI,CINVEN,2.09861228866811,False,True
+validation,2021,pair_memory,22,BOREALIS,OMV,2.09861228866811,False,True
+validation,2021,pair_memory,23,CARLYLE,H & F,2.09861228866811,False,True
+validation,2021,pair_memory,24,COLONY CAPITAL,PSP,2.09861228866811,False,True
+validation,2021,pair_memory,25,CPPIB,TPG,2.09861228866811,False,True
+validation,2021,pair_memory,26,ENGIE,GASAG,2.09861228866811,False,True
+validation,2021,pair_memory,27,ENGIE,VATTENFALL,2.09861228866811,False,True
+validation,2021,pair_memory,28,FORTRESS INVESTMENT,PHILLIPS 66,2.09861228866811,True,True
+validation,2021,pair_memory,29,GASAG,VATTENFALL,2.09861228866811,False,True
+validation,2021,pair_memory,30,GGND,MARUBENI,2.09861228866811,False,True
+validation,2021,pair_memory,31,GGND,TOHO GAS,2.09861228866811,False,True
+validation,2021,pair_memory,32,HITACHI,HONDA,2.09861228866811,False,True
+validation,2021,pair_memory,33,INFOR,KII,2.09861228866811,False,True
+validation,2021,pair_memory,34,MACQUARIE,MAGL,2.09861228866811,False,True
+validation,2021,pair_memory,35,MAGL,PGGM,2.09861228866811,False,True
+validation,2021,pair_memory,36,MAPFRE,SANTANDER,2.09861228866811,True,True
+validation,2021,pair_memory,37,MARUBENI,TOHO GAS,2.09861228866811,False,True
+validation,2021,pair_memory,38,MAXAM,RHONE CAPITAL,2.09861228866811,False,True
+validation,2021,pair_memory,39,MEDGAZ,NATURGY,2.09861228866811,False,True
+validation,2021,pair_memory,40,MEDGAZ,SONATRACH,2.09861228866811,False,True
+validation,2021,pair_memory,41,NATURGY,SONATRACH,2.09861228866811,False,True
+validation,2021,pair_memory,42,NORDIC CAPITAL,NOVO,2.09861228866811,False,True
+validation,2021,pair_memory,43,PEEL,PEEL PORTS,2.09861228866811,True,True
+validation,2021,pair_memory,44,PERMIRA,SMITH & WILLIAMSON,2.09861228866811,False,True
+validation,2021,pair_memory,45,PSPIB,TISHMAN SPEYER,2.09861228866811,False,True
+validation,2021,pair_memory,46,AIMCO,OMERS,1.9427712457674335,True,True
+validation,2021,pair_memory,47,AXA,CDC,1.9427712457674335,False,True
+validation,2021,pair_memory,48,SCHIBSTED,TELENOR,1.9346166120851978,False,True
+validation,2021,pair_memory,49,ALLIANZ,OMERS,1.8862943611198906,False,True
+validation,2021,pair_memory,50,ALTICE,OMERS,1.8862943611198906,False,True
+validation,2021,pair_memory,51,ARCELORMITTAL,CLN,1.8862943611198906,False,True
+validation,2021,pair_memory,52,AXA,KENNEDY WILSON,1.8862943611198906,False,True
+validation,2021,pair_memory,53,BMW,DAIMLER,1.8862943611198906,True,True
+validation,2021,pair_memory,54,BPCE,ENGIE,1.8862943611198906,False,True
+validation,2021,pair_memory,55,COVANTA,GREEN INVESTMENT,1.8862943611198906,False,True
+validation,2021,pair_memory,56,CPPIB,IDEAL,1.8862943611198906,False,True
+validation,2021,pair_memory,57,CPPIB,OTPP,1.8862943611198906,False,True
+validation,2021,pair_memory,58,DIAMOND TRANSMISSION,INFRARED CAPITAL PARTNERS,1.8862943611198906,False,True
+validation,2021,pair_memory,59,IDEAL,OTPP,1.8862943611198906,False,True
+validation,2021,pair_memory,60,IVANHOE CAMBRIDGE,PSPIB,1.8862943611198906,False,True
+validation,2021,pair_memory,61,MACQUARIE,SWANCOR,1.8862943611198906,False,True
+validation,2021,pair_memory,62,GOLDMAN SACHS,GS,1.7344379124341003,False,True
+validation,2021,pair_memory,63,ABP,DV4,1.7196276944532238,False,True
+validation,2021,pair_memory,64,ABP,OMERS,1.7196276944532238,False,True
+validation,2021,pair_memory,65,DV4,OMERS,1.7196276944532238,False,True
+validation,2021,pair_memory,66,SUMITOMO,TOYOTA MOTOR,1.7196276944532238,False,True
+validation,2021,pair_memory,67,VITOL,VTTI,1.7196276944532238,False,True
+validation,2021,pair_memory,68,20 STATION ROAD,AVIVA,1.6931471805599454,False,True
+validation,2021,pair_memory,69,20 STATION ROAD,PSP,1.6931471805599454,False,True
+validation,2021,pair_memory,70,AA,TOWERBROOK CAPITAL PARTNERS,1.6931471805599454,False,True
+validation,2021,pair_memory,71,AA,WARBURG PINCUS,1.6931471805599454,False,True
+validation,2021,pair_memory,72,AAR,SUMITOMO,1.6931471805599454,False,True
+validation,2021,pair_memory,73,AAREAL,AAREON,1.6931471805599454,False,True
+validation,2021,pair_memory,74,AAREAL,ADVENT,1.6931471805599454,False,True
+validation,2021,pair_memory,75,AAREAL BANK,ISTA INTERNATIONAL,1.6931471805599454,False,True
+validation,2021,pair_memory,76,AAREAL BANK,OBJEGO,1.6931471805599454,False,True
+validation,2021,pair_memory,77,AAREON,ADVENT,1.6931471805599454,False,True
+validation,2021,pair_memory,78,AAUK2,BALLYHOURA WIND,1.6931471805599454,False,True
+validation,2021,pair_memory,79,AAUK2,CCWFL,1.6931471805599454,False,True
+validation,2021,pair_memory,80,AAUK2,MUL,1.6931471805599454,False,True
+validation,2021,pair_memory,81,ABN AMRO BANK,ODDO BHF,1.6931471805599454,False,True
+validation,2021,pair_memory,82,ABU DHABI DEVELOPMENTAL,LOUIS DREYFUS,1.6931471805599454,False,True
+validation,2021,pair_memory,83,ABU DHABI DEVELOPMENTAL,LOUIS DREYFUS COMMODITIES AND ENERGY,1.6931471805599454,False,True
+validation,2021,pair_memory,84,ACCEL-KKR CAPITAL PARTNERS,KCS,1.6931471805599454,False,True
+validation,2021,pair_memory,85,ACCEL-KKR CAPITAL PARTNERS,OMERS PRIVATE EQUITY,1.6931471805599454,False,True
+validation,2021,pair_memory,86,ACP,GGND,1.6931471805599454,False,True
+validation,2021,pair_memory,87,ACP,MARUBENI,1.6931471805599454,False,True
+validation,2021,pair_memory,88,ACP,TOHO GAS,1.6931471805599454,False,True
+validation,2021,pair_memory,89,ACPS AUTOMOTIVE,EQT FUND MANAGEMENT,1.6931471805599454,False,True
+validation,2021,pair_memory,90,ACPS AUTOMOTIVE,TOWERBROOK CAPITAL PARTNERS,1.6931471805599454,False,True
+validation,2021,pair_memory,91,ACTINEO,ANTEVIS,1.6931471805599454,False,True
+validation,2021,pair_memory,92,ACTINEO,SHAM,1.6931471805599454,False,True
+validation,2021,pair_memory,93,ADDO,COMPLEAT,1.6931471805599454,False,True
+validation,2021,pair_memory,94,ADDO,PAI,1.6931471805599454,False,True
+validation,2021,pair_memory,95,ADI,MAXIM,1.6931471805599454,False,True
+validation,2021,pair_memory,96,ADVENT,CINVEN,1.6931471805599454,False,True
+validation,2021,pair_memory,97,ADVENT,CONSERVICE,1.6931471805599454,False,True
+validation,2021,pair_memory,98,ADVENT,NIELSEN GLOBAL CONNECT,1.6931471805599454,False,True
+validation,2021,pair_memory,99,ADVENT,TA,1.6931471805599454,False,True
+validation,2021,pair_memory,100,ADVENT,THYSSENKRUPP ELEVATOR,1.6931471805599454,False,True
+validation,2021,previous_graph_3yr,1,PSPIB,SEGRO,9.178084373474121,True,True
+validation,2021,previous_graph_3yr,2,PSPIB,SELP,8.248140335083008,False,True
+validation,2021,previous_graph_3yr,3,SEGRO,SELP,8.036042213439941,False,True
+validation,2021,previous_graph_3yr,4,ENGIE,PREDICA,7.1012091636657715,False,True
+validation,2021,previous_graph_3yr,5,GOLDMAN SACHS,TPG LUNDY,6.970914363861084,False,True
+validation,2021,previous_graph_3yr,6,ENGIE,OMNES CAPITAL,6.931155681610107,False,True
+validation,2021,previous_graph_3yr,7,CDC,ENGIE,6.617280960083008,False,True
+validation,2021,previous_graph_3yr,8,AXA,CDC,6.597519874572754,False,True
+validation,2021,previous_graph_3yr,9,BLACKSTONE,GOLDMAN SACHS,6.507696628570557,False,True
+validation,2021,previous_graph_3yr,10,MACQUARIE,PGGM,6.419416427612305,False,True
+validation,2021,previous_graph_3yr,11,CDC,EDF,6.379629135131836,True,True
+validation,2021,previous_graph_3yr,12,CPPIB,TPG,6.299636363983154,False,True
+validation,2021,previous_graph_3yr,13,OMNES CAPITAL,PREDICA,6.215532302856445,False,True
+validation,2021,previous_graph_3yr,14,BLACKSTONE,CPPIB,6.206777572631836,False,True
+validation,2021,previous_graph_3yr,15,CINVEN,CPPIB,6.116565227508545,False,True
+validation,2021,previous_graph_3yr,16,CPPIB,OTPP,6.106967449188232,False,True
+validation,2021,previous_graph_3yr,17,ALLIANZ,MACQUARIE,6.083878517150879,False,True
+validation,2021,previous_graph_3yr,18,ALLIANZ,OMERS,6.032339572906494,False,True
+validation,2021,previous_graph_3yr,19,GOLDMAN SACHS,TPG,5.9875078201293945,False,True
+validation,2021,previous_graph_3yr,20,DEUTSCHE BANK,GOLDMAN SACHS,5.987398624420166,False,True
+validation,2021,previous_graph_3yr,21,HPS,MDP,5.980088710784912,False,True
+validation,2021,previous_graph_3yr,22,GOLDMAN SACHS,GS,5.722455978393555,False,True
+validation,2021,previous_graph_3yr,23,MITSUBISHI,MITSUBISHI ELECTRIC,5.696452617645264,False,True
+validation,2021,previous_graph_3yr,24,MACQUARIE,OTPP,5.573764801025391,False,True
+validation,2021,previous_graph_3yr,25,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.471686363220215,False,True
+validation,2021,previous_graph_3yr,26,AIMCO,OMERS,5.460538864135742,True,True
+validation,2021,previous_graph_3yr,27,AVIVA,PSP,5.44835090637207,True,True
+validation,2021,previous_graph_3yr,28,CERBERUS,GOLDMAN SACHS,5.41803503036499,False,True
+validation,2021,previous_graph_3yr,29,ADVENT,CARLYLE,5.400298595428467,False,True
+validation,2021,previous_graph_3yr,30,BCI,CINVEN,5.309406280517578,False,True
+validation,2021,previous_graph_3yr,31,BPCE,ENGIE,5.303550720214844,False,True
+validation,2021,previous_graph_3yr,32,ADVENT INTERNATIONAL,BAIN CAPITAL,5.283520221710205,False,True
+validation,2021,previous_graph_3yr,33,CARLYLE,TA ASSOCIATES,5.246464729309082,False,True
+validation,2021,previous_graph_3yr,34,MACQUARIE,SWANCOR,5.219917297363281,False,True
+validation,2021,previous_graph_3yr,35,BMW,DAIMLER,5.219905853271484,True,True
+validation,2021,previous_graph_3yr,36,ALLIANZ,CPPIB,5.149678707122803,False,True
+validation,2021,previous_graph_3yr,37,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,5.130224227905273,False,True
+validation,2021,previous_graph_3yr,38,ADVENT,CINVEN,5.111917972564697,False,True
+validation,2021,previous_graph_3yr,39,EQT,OMERS,5.107349872589111,False,True
+validation,2021,previous_graph_3yr,40,BARCLAYS,GOLDMAN SACHS,5.086964130401611,False,True
+validation,2021,previous_graph_3yr,41,DAIMLER,FORD,5.036651611328125,False,True
+validation,2021,previous_graph_3yr,42,CPPIB,OMERS,5.029696941375732,False,True
+validation,2021,previous_graph_3yr,43,ABP,OMERS,5.027941703796387,False,True
+validation,2021,previous_graph_3yr,44,CARLYLE,H & F,5.024113178253174,False,True
+validation,2021,previous_graph_3yr,45,ALLIANZ,AXA,5.004631996154785,False,True
+validation,2021,previous_graph_3yr,46,CARLYLE,CINVEN,5.002511501312256,False,True
+validation,2021,previous_graph_3yr,47,STIRLING SQUARE CAPITAL PARTNERS,TA ASSOCIATES,4.999068260192871,False,True
+validation,2021,previous_graph_3yr,48,GOLDMAN SACHS,MUBADALA,4.996270179748535,False,True
+validation,2021,previous_graph_3yr,49,GOLDMAN SACHS,MACQUARIE,4.989042282104492,False,True
+validation,2021,previous_graph_3yr,50,SUMITOMO,TOYOTA MOTOR,4.981450080871582,False,True
+validation,2021,previous_graph_3yr,51,ALLIANZ,GE,4.977570056915283,False,True
+validation,2021,previous_graph_3yr,52,BOREALIS,GOLDMAN SACHS,4.960413455963135,False,True
+validation,2021,previous_graph_3yr,53,BROOKFIELD,ENGIE,4.93911600112915,False,True
+validation,2021,previous_graph_3yr,54,ASTORG,NORDIC CAPITAL,4.906465530395508,False,True
+validation,2021,previous_graph_3yr,55,ALLIANZ,GENERALI,4.898687362670898,False,True
+validation,2021,previous_graph_3yr,56,APG,PGGM,4.884097576141357,False,True
+validation,2021,previous_graph_3yr,57,ALLIANZ,NN,4.858370304107666,False,True
+validation,2021,previous_graph_3yr,58,DB,DEUTSCHE BANK,4.852327346801758,False,True
+validation,2021,previous_graph_3yr,59,CINVEN,GOLDMAN SACHS,4.842299461364746,False,True
+validation,2021,previous_graph_3yr,60,AXA,NN,4.814852237701416,False,True
+validation,2021,previous_graph_3yr,61,CPPIB,IDEAL,4.799561023712158,False,True
+validation,2021,previous_graph_3yr,62,SCHIBSTED,TELENOR,4.795256614685059,False,True
+validation,2021,previous_graph_3yr,63,DAIMLER,PORSCHE,4.790185928344727,False,True
+validation,2021,previous_graph_3yr,64,ADVENT,BAIN CAPITAL,4.7860426902771,False,True
+validation,2021,previous_graph_3yr,65,BLACKSTONE,PERMIRA,4.7802252769470215,False,True
+validation,2021,previous_graph_3yr,66,BRIDGEPOINT,PARTNERS GROUP,4.765048503875732,False,True
+validation,2021,previous_graph_3yr,67,ALTICE,OMERS,4.745738506317139,False,True
+validation,2021,previous_graph_3yr,68,CINVEN,PERMIRA,4.74144983291626,False,True
+validation,2021,previous_graph_3yr,69,ARCUS,PSP,4.738715171813965,False,True
+validation,2021,previous_graph_3yr,70,BNP PARIBAS,SOCIETE GENERALE,4.736820697784424,False,True
+validation,2021,previous_graph_3yr,71,CPPIB,PERMIRA,4.732798099517822,False,True
+validation,2021,previous_graph_3yr,72,CARLYLE,VITOL,4.722379684448242,False,True
+validation,2021,previous_graph_3yr,73,DV4,OMERS,4.721444129943848,False,True
+validation,2021,previous_graph_3yr,74,MACQUARIE,PISTO,4.712161540985107,False,True
+validation,2021,previous_graph_3yr,75,ADVENT INTERNATIONAL,BAIN CAPITAL INVESTORS,4.709995746612549,False,True
+validation,2021,previous_graph_3yr,76,CPPIB,PGGM,4.702754020690918,False,True
+validation,2021,previous_graph_3yr,77,BOREALIS,OTPP,4.701514720916748,False,True
+validation,2021,previous_graph_3yr,78,IVANHOE CAMBRIDGE,PSPIB,4.699793815612793,False,True
+validation,2021,previous_graph_3yr,79,NORDIC CAPITAL,NOVO,4.69768762588501,False,True
+validation,2021,previous_graph_3yr,80,ALLIANZ,ALTICE,4.696540832519531,False,True
+validation,2021,previous_graph_3yr,81,SANTANDER,WARBURG PINCUS,4.695717811584473,False,True
+validation,2021,previous_graph_3yr,82,GOLDMAN SACHS,PERMIRA,4.692825794219971,False,True
+validation,2021,previous_graph_3yr,83,CARLYLE,OTPP,4.6844964027404785,False,True
+validation,2021,previous_graph_3yr,84,BAIN CAPITAL,VISTA,4.666281700134277,False,True
+validation,2021,previous_graph_3yr,85,BLACKSTONE,TPG,4.6511969566345215,False,True
+validation,2021,previous_graph_3yr,86,BLACKROCK,GOLDMAN SACHS,4.639650821685791,False,True
+validation,2021,previous_graph_3yr,87,CPPIB,EQT,4.637320041656494,False,True
+validation,2021,previous_graph_3yr,88,PSPIB,TISHMAN SPEYER,4.635609149932861,False,True
+validation,2021,previous_graph_3yr,89,MAPFRE,SANTANDER,4.622795104980469,True,True
+validation,2021,previous_graph_3yr,90,MACQUARIE,PREDICA,4.618138313293457,False,True
+validation,2021,previous_graph_3yr,91,MACQUARIE,MAGL,4.614763259887695,False,True
+validation,2021,previous_graph_3yr,92,BOREALIS,OMV,4.612886905670166,False,True
+validation,2021,previous_graph_3yr,93,APG,PSP,4.610684871673584,False,True
+validation,2021,previous_graph_3yr,94,GOLDMAN SACHS,LONE STAR,4.607425212860107,False,True
+validation,2021,previous_graph_3yr,95,EDF,ENGIE,4.605447292327881,False,True
+validation,2021,previous_graph_3yr,96,GE,MIROVA,4.591765880584717,False,True
+validation,2021,previous_graph_3yr,97,ALLIANZ,DALMORE,4.578622341156006,False,True
+validation,2021,previous_graph_3yr,98,ALTOR,GOLDMAN SACHS,4.57808256149292,False,True
+validation,2021,previous_graph_3yr,99,CDC,TOTAL,4.575680732727051,False,True
+validation,2021,previous_graph_3yr,100,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,4.55650520324707,False,True
+validation,2021,sector_graph_3yr,1,PSPIB,SEGRO,9.653031349182129,True,True
+validation,2021,sector_graph_3yr,2,PSPIB,SELP,8.676291465759277,False,True
+validation,2021,sector_graph_3yr,3,SEGRO,SELP,8.464008331298828,False,True
+validation,2021,sector_graph_3yr,4,GOLDMAN SACHS,TPG LUNDY,7.567902565002441,False,True
+validation,2021,sector_graph_3yr,5,ENGIE,PREDICA,7.436093330383301,False,True
+validation,2021,sector_graph_3yr,6,ENGIE,OMNES CAPITAL,7.318366050720215,False,True
+validation,2021,sector_graph_3yr,7,AXA,CDC,6.888921737670898,False,True
+validation,2021,sector_graph_3yr,8,CDC,ENGIE,6.868959903717041,False,True
+validation,2021,sector_graph_3yr,9,BLACKSTONE,GOLDMAN SACHS,6.686269760131836,False,True
+validation,2021,sector_graph_3yr,10,MACQUARIE,PGGM,6.656319618225098,False,True
+validation,2021,sector_graph_3yr,11,CDC,EDF,6.615917205810547,True,True
+validation,2021,sector_graph_3yr,12,OMNES CAPITAL,PREDICA,6.579672813415527,False,True
+validation,2021,sector_graph_3yr,13,CPPIB,TPG,6.560730934143066,False,True
+validation,2021,sector_graph_3yr,14,HPS,MDP,6.327029705047607,False,True
+validation,2021,sector_graph_3yr,15,CPPIB,OTPP,6.315064430236816,False,True
+validation,2021,sector_graph_3yr,16,GOLDMAN SACHS,TPG,6.314486980438232,False,True
+validation,2021,sector_graph_3yr,17,DEUTSCHE BANK,GOLDMAN SACHS,6.307392120361328,False,True
+validation,2021,sector_graph_3yr,18,BLACKSTONE,CPPIB,6.306170463562012,False,True
+validation,2021,sector_graph_3yr,19,CINVEN,CPPIB,6.268009662628174,False,True
+validation,2021,sector_graph_3yr,20,GOLDMAN SACHS,GS,6.258288860321045,False,True
+validation,2021,sector_graph_3yr,21,ALLIANZ,OMERS,6.253270149230957,False,True
+validation,2021,sector_graph_3yr,22,ALLIANZ,MACQUARIE,6.200462341308594,False,True
+validation,2021,sector_graph_3yr,23,MITSUBISHI,MITSUBISHI ELECTRIC,6.190962314605713,False,True
+validation,2021,sector_graph_3yr,24,AIMCO,OMERS,5.844395160675049,True,True
+validation,2021,sector_graph_3yr,25,MACQUARIE,OTPP,5.77329158782959,False,True
+validation,2021,sector_graph_3yr,26,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.731879711151123,False,True
+validation,2021,sector_graph_3yr,27,AVIVA,PSP,5.715054512023926,True,True
+validation,2021,sector_graph_3yr,28,CERBERUS,GOLDMAN SACHS,5.663282871246338,False,True
+validation,2021,sector_graph_3yr,29,MACQUARIE,SWANCOR,5.569347381591797,False,True
+validation,2021,sector_graph_3yr,30,ADVENT,CARLYLE,5.568367958068848,False,True
+validation,2021,sector_graph_3yr,31,BPCE,ENGIE,5.543600082397461,False,True
+validation,2021,sector_graph_3yr,32,BCI,CINVEN,5.543202877044678,False,True
+validation,2021,sector_graph_3yr,33,BMW,DAIMLER,5.525076389312744,True,True
+validation,2021,sector_graph_3yr,34,BARCLAYS,GOLDMAN SACHS,5.4488525390625,False,True
+validation,2021,sector_graph_3yr,35,ADVENT INTERNATIONAL,BAIN CAPITAL,5.442282676696777,False,True
+validation,2021,sector_graph_3yr,36,CARLYLE,TA ASSOCIATES,5.381986141204834,False,True
+validation,2021,sector_graph_3yr,37,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,5.35251522064209,False,True
+validation,2021,sector_graph_3yr,38,DAIMLER,FORD,5.3390679359436035,False,True
+validation,2021,sector_graph_3yr,39,ABP,OMERS,5.316967964172363,False,True
+validation,2021,sector_graph_3yr,40,DB,DEUTSCHE BANK,5.305122375488281,False,True
+validation,2021,sector_graph_3yr,41,STIRLING SQUARE CAPITAL PARTNERS,TA ASSOCIATES,5.289519309997559,False,True
+validation,2021,sector_graph_3yr,42,SCHIBSTED,TELENOR,5.277973175048828,False,True
+validation,2021,sector_graph_3yr,43,CARLYLE,H & F,5.259009838104248,False,True
+validation,2021,sector_graph_3yr,44,SUMITOMO,TOYOTA MOTOR,5.232004642486572,False,True
+validation,2021,sector_graph_3yr,45,BOREALIS,GOLDMAN SACHS,5.2113037109375,False,True
+validation,2021,sector_graph_3yr,46,EQT,OMERS,5.203581809997559,False,True
+validation,2021,sector_graph_3yr,47,ALLIANZ,CPPIB,5.194456100463867,False,True
+validation,2021,sector_graph_3yr,48,CPPIB,OMERS,5.187668323516846,False,True
+validation,2021,sector_graph_3yr,49,ASTORG,NORDIC CAPITAL,5.183538436889648,False,True
+validation,2021,sector_graph_3yr,50,ADVENT,CINVEN,5.169703006744385,False,True
+validation,2021,sector_graph_3yr,51,ALLIANZ,GENERALI,5.1375346183776855,False,True
+validation,2021,sector_graph_3yr,52,GOLDMAN SACHS,MUBADALA,5.107453346252441,False,True
+validation,2021,sector_graph_3yr,53,APG,PGGM,5.0954790115356445,False,True
+validation,2021,sector_graph_3yr,54,DAIMLER,PORSCHE,5.092324733734131,False,True
+validation,2021,sector_graph_3yr,55,ALLIANZ,AXA,5.084353446960449,False,True
+validation,2021,sector_graph_3yr,56,CPPIB,IDEAL,5.079947471618652,False,True
+validation,2021,sector_graph_3yr,57,ARCUS,PSP,5.070171356201172,False,True
+validation,2021,sector_graph_3yr,58,ALLIANZ,NN,5.062541484832764,False,True
+validation,2021,sector_graph_3yr,59,CARLYLE,CINVEN,5.048776626586914,False,True
+validation,2021,sector_graph_3yr,60,BROOKFIELD,ENGIE,5.02180290222168,False,True
+validation,2021,sector_graph_3yr,61,DV4,OMERS,5.015900611877441,False,True
+validation,2021,sector_graph_3yr,62,NORDIC CAPITAL,NOVO,5.008655071258545,False,True
+validation,2021,sector_graph_3yr,63,GOLDMAN SACHS,MACQUARIE,5.004913806915283,False,True
+validation,2021,sector_graph_3yr,64,CARLYLE,VITOL,5.001942157745361,False,True
+validation,2021,sector_graph_3yr,65,BNP PARIBAS,SOCIETE GENERALE,5.001284599304199,False,True
+validation,2021,sector_graph_3yr,66,ALTICE,OMERS,4.997700214385986,False,True
+validation,2021,sector_graph_3yr,67,AXA,NN,4.996962070465088,False,True
+validation,2021,sector_graph_3yr,68,MACQUARIE,PISTO,4.991992473602295,False,True
+validation,2021,sector_graph_3yr,69,BOREALIS,OTPP,4.968066692352295,False,True
+validation,2021,sector_graph_3yr,70,ALLIANZ,GE,4.960564136505127,False,True
+validation,2021,sector_graph_3yr,71,SANTANDER,WARBURG PINCUS,4.939488410949707,False,True
+validation,2021,sector_graph_3yr,72,ALLIANZ,ALTICE,4.916764259338379,False,True
+validation,2021,sector_graph_3yr,73,ALLIANZ,DALMORE,4.911837577819824,False,True
+validation,2021,sector_graph_3yr,74,ADVENT,BAIN CAPITAL,4.907780647277832,False,True
+validation,2021,sector_graph_3yr,75,BLACKSTONE,PERMIRA,4.896183013916016,False,True
+validation,2021,sector_graph_3yr,76,MACQUARIE,MAGL,4.894391059875488,False,True
+validation,2021,sector_graph_3yr,77,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,4.890971660614014,False,True
+validation,2021,sector_graph_3yr,78,IVANHOE CAMBRIDGE,PSPIB,4.889985084533691,False,True
+validation,2021,sector_graph_3yr,79,GENERAL ATLANTIC,WARBURG PINCUS,4.88794469833374,False,True
+validation,2021,sector_graph_3yr,80,ADVENT INTERNATIONAL,BAIN CAPITAL INVESTORS,4.885165214538574,False,True
+validation,2021,sector_graph_3yr,81,BAIN CAPITAL,VISTA,4.8847761154174805,False,True
+validation,2021,sector_graph_3yr,82,PSPIB,TISHMAN SPEYER,4.87811279296875,False,True
+validation,2021,sector_graph_3yr,83,CINVEN,GOLDMAN SACHS,4.873061180114746,False,True
+validation,2021,sector_graph_3yr,84,DEUTSCHE BANK,LONE STAR,4.858277320861816,False,True
+validation,2021,sector_graph_3yr,85,FORD,PORSCHE,4.854690074920654,False,True
+validation,2021,sector_graph_3yr,86,MAPFRE,SANTANDER,4.847883701324463,True,True
+validation,2021,sector_graph_3yr,87,CPPIB,PGGM,4.847090244293213,False,True
+validation,2021,sector_graph_3yr,88,CINVEN,PERMIRA,4.846005916595459,False,True
+validation,2021,sector_graph_3yr,89,HITACHI,HONDA,4.843057155609131,False,True
+validation,2021,sector_graph_3yr,90,BRIDGEPOINT,PARTNERS GROUP,4.841294765472412,False,True
+validation,2021,sector_graph_3yr,91,CPPIB,PERMIRA,4.833770751953125,False,True
+validation,2021,sector_graph_3yr,92,BLACKSTONE,TPG,4.827629566192627,False,True
+validation,2021,sector_graph_3yr,93,BOREALIS,OMV,4.825508117675781,False,True
+validation,2021,sector_graph_3yr,94,CARLYLE,RIVERSTONE,4.817085266113281,False,True
+validation,2021,sector_graph_3yr,95,BLACKROCK,GOLDMAN SACHS,4.8102312088012695,False,True
+validation,2021,sector_graph_3yr,96,IDEAL,OTPP,4.806851863861084,False,True
+validation,2021,sector_graph_3yr,97,GOLDMAN SACHS,LONE STAR,4.802222728729248,False,True
+validation,2021,sector_graph_3yr,98,GOLDMAN SACHS,PERMIRA,4.799239158630371,False,True
+validation,2021,sector_graph_3yr,99,ENGIE,SOPER,4.794708251953125,False,True
+validation,2021,sector_graph_3yr,100,GE,MIROVA,4.784083366394043,False,True
+validation,2021,pair_mlp,1,PSPIB,SEGRO,8.84286880493164,True,True
+validation,2021,pair_mlp,2,PSPIB,SELP,8.058028221130371,False,True
+validation,2021,pair_mlp,3,SEGRO,SELP,7.840569496154785,False,True
+validation,2021,pair_mlp,4,CPPIB,TPG,7.04270076751709,False,True
+validation,2021,pair_mlp,5,ENGIE,PREDICA,6.7938127517700195,False,True
+validation,2021,pair_mlp,6,MACQUARIE,PGGM,6.759199142456055,False,True
+validation,2021,pair_mlp,7,ENGIE,OMNES CAPITAL,6.5412702560424805,False,True
+validation,2021,pair_mlp,8,GOLDMAN SACHS,TPG LUNDY,6.513330459594727,False,True
+validation,2021,pair_mlp,9,CDC,ENGIE,6.434182167053223,False,True
+validation,2021,pair_mlp,10,AXA,CDC,6.34913444519043,False,True
+validation,2021,pair_mlp,11,CDC,EDF,6.139496803283691,True,True
+validation,2021,pair_mlp,12,BLACKSTONE,CPPIB,6.130712032318115,False,True
+validation,2021,pair_mlp,13,BLACKSTONE,GOLDMAN SACHS,6.087599754333496,False,True
+validation,2021,pair_mlp,14,ALLIANZ,MACQUARIE,6.0476531982421875,False,True
+validation,2021,pair_mlp,15,OMNES CAPITAL,PREDICA,6.037306308746338,False,True
+validation,2021,pair_mlp,16,CPPIB,OTPP,5.957712173461914,False,True
+validation,2021,pair_mlp,17,DEUTSCHE BANK,GOLDMAN SACHS,5.933743476867676,False,True
+validation,2021,pair_mlp,18,ALLIANZ,OMERS,5.871099472045898,False,True
+validation,2021,pair_mlp,19,AVIVA,PSP,5.829071998596191,True,True
+validation,2021,pair_mlp,20,GOLDMAN SACHS,TPG,5.8250274658203125,False,True
+validation,2021,pair_mlp,21,BCI,CINVEN,5.751393795013428,False,True
+validation,2021,pair_mlp,22,GOLDMAN SACHS,GS,5.743966102600098,False,True
+validation,2021,pair_mlp,23,CINVEN,CPPIB,5.692226409912109,False,True
+validation,2021,pair_mlp,24,EQT,OMERS,5.683030128479004,False,True
+validation,2021,pair_mlp,25,ADVENT,CINVEN,5.645496368408203,False,True
+validation,2021,pair_mlp,26,GOLDMAN SACHS,MUBADALA,5.598729133605957,False,True
+validation,2021,pair_mlp,27,HPS,MDP,5.566911697387695,False,True
+validation,2021,pair_mlp,28,CARLYLE,H & F,5.413565158843994,False,True
+validation,2021,pair_mlp,29,ASTORG,NORDIC CAPITAL,5.410219192504883,False,True
+validation,2021,pair_mlp,30,ALLIANZ,GE,5.391025543212891,False,True
+validation,2021,pair_mlp,31,ARCUS,PSP,5.365799903869629,False,True
+validation,2021,pair_mlp,32,STIRLING SQUARE CAPITAL PARTNERS,TA ASSOCIATES,5.310344696044922,False,True
+validation,2021,pair_mlp,33,AIMCO,OMERS,5.292713165283203,True,True
+validation,2021,pair_mlp,34,DAIMLER,FORD,5.291952133178711,False,True
+validation,2021,pair_mlp,35,BLACKROCK,GOLDMAN SACHS,5.271668434143066,False,True
+validation,2021,pair_mlp,36,BRIDGEPOINT,PARTNERS GROUP,5.242010593414307,False,True
+validation,2021,pair_mlp,37,NORDIC CAPITAL,NOVO,5.236072540283203,False,True
+validation,2021,pair_mlp,38,MITSUBISHI,MITSUBISHI ELECTRIC,5.210763931274414,False,True
+validation,2021,pair_mlp,39,MACQUARIE,SWANCOR,5.2096662521362305,False,True
+validation,2021,pair_mlp,40,BMW,DAIMLER,5.199418544769287,True,True
+validation,2021,pair_mlp,41,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.171426296234131,False,True
+validation,2021,pair_mlp,42,CPPIB,OMERS,5.168577194213867,False,True
+validation,2021,pair_mlp,43,APG,PSP,5.146098613739014,False,True
+validation,2021,pair_mlp,44,BPCE,ENGIE,5.144975662231445,False,True
+validation,2021,pair_mlp,45,HITACHI,HONDA,5.106372833251953,False,True
+validation,2021,pair_mlp,46,PSPIB,TISHMAN SPEYER,5.075159072875977,False,True
+validation,2021,pair_mlp,47,MUBADALA,PARTNERS GROUP,5.073253631591797,False,True
+validation,2021,pair_mlp,48,CARLYLE,TA ASSOCIATES,5.068388938903809,False,True
+validation,2021,pair_mlp,49,ALLIANZ,CPPIB,5.060500144958496,False,True
+validation,2021,pair_mlp,50,BOREALIS,OMV,5.048093795776367,False,True
+validation,2021,pair_mlp,51,MACQUARIE,MAGL,5.047861576080322,False,True
+validation,2021,pair_mlp,52,MAPFRE,SANTANDER,5.038477897644043,True,True
+validation,2021,pair_mlp,53,MACQUARIE,OTPP,5.033432483673096,False,True
+validation,2021,pair_mlp,54,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,4.999181270599365,False,True
+validation,2021,pair_mlp,55,ADVENT INTERNATIONAL,BAIN CAPITAL,4.995847225189209,False,True
+validation,2021,pair_mlp,56,BARCLAYS,GOLDMAN SACHS,4.974833011627197,False,True
+validation,2021,pair_mlp,57,COLONY CAPITAL,PSP,4.966482162475586,False,True
+validation,2021,pair_mlp,58,DAIMLER,PORSCHE,4.9417009353637695,False,True
+validation,2021,pair_mlp,59,ENGIE,VATTENFALL,4.897150993347168,False,True
+validation,2021,pair_mlp,60,GOLDMAN SACHS,MACQUARIE,4.884859561920166,False,True
+validation,2021,pair_mlp,61,APG,ARCUS,4.878527641296387,False,True
+validation,2021,pair_mlp,62,AEGON,BANCO SANTANDER,4.876988887786865,False,True
+validation,2021,pair_mlp,63,ALLIANZ,AXA,4.872073173522949,False,True
+validation,2021,pair_mlp,64,ADVENT INTERNATIONAL,OTTO,4.868798732757568,False,True
+validation,2021,pair_mlp,65,ARCUS,PGGM,4.863616466522217,False,True
+validation,2021,pair_mlp,66,AMP,ARCUS,4.861687660217285,False,True
+validation,2021,pair_mlp,67,PERMIRA,SMITH & WILLIAMSON,4.860946178436279,False,True
+validation,2021,pair_mlp,68,ABP,OMERS,4.839836120605469,False,True
+validation,2021,pair_mlp,69,TA,VISTA,4.831894874572754,False,True
+validation,2021,pair_mlp,70,ATLANTIA,PARTNERS GROUP,4.807049751281738,False,True
+validation,2021,pair_mlp,71,APG,MUNICH RE,4.804762363433838,False,True
+validation,2021,pair_mlp,72,DB,DEUTSCHE BANK,4.804014205932617,False,True
+validation,2021,pair_mlp,73,EQT,TA ASSOCIATES,4.802928924560547,False,True
+validation,2021,pair_mlp,74,CPPIB,PGGM,4.802662372589111,False,True
+validation,2021,pair_mlp,75,PERMIRA,WARBURG,4.8004021644592285,False,True
+validation,2021,pair_mlp,76,ALPHA TRAINS,APG,4.789872646331787,False,True
+validation,2021,pair_mlp,77,ALPHA TRAINS,PGGM,4.774961948394775,False,True
+validation,2021,pair_mlp,78,ALPHA TRAINS,ARCUS,4.772402763366699,False,True
+validation,2021,pair_mlp,79,ADVENT,CARLYLE,4.763156890869141,False,True
+validation,2021,pair_mlp,80,GGND,MARUBENI,4.758339881896973,False,True
+validation,2021,pair_mlp,81,MARUBENI,TOHO GAS,4.758339881896973,False,True
+validation,2021,pair_mlp,82,CMA CGM,DIF,4.75593900680542,False,True
+validation,2021,pair_mlp,83,ASTORG,NOVO,4.755451202392578,False,True
+validation,2021,pair_mlp,84,BLACKROCK,MUBADALA,4.749231338500977,False,True
+validation,2021,pair_mlp,85,ALPHA TRAINS,PSP,4.746283054351807,False,True
+validation,2021,pair_mlp,86,CARLYLE,CINVEN,4.74520206451416,False,True
+validation,2021,pair_mlp,87,BLACKSTONE,TPG,4.738763809204102,False,True
+validation,2021,pair_mlp,88,ALLIANZ,DALMORE,4.737098693847656,False,True
+validation,2021,pair_mlp,89,CALISEN,GOLDMAN SACHS,4.73665189743042,False,True
+validation,2021,pair_mlp,90,CHARLESBANK,VISTA,4.733012676239014,False,True
+validation,2021,pair_mlp,91,AIMCO,CPPIB,4.729467391967773,False,True
+validation,2021,pair_mlp,92,ALLIANZ,GENERALI,4.720783710479736,False,True
+validation,2021,pair_mlp,93,GAS DISTRIBUTION BUSINESS OF NATIONAL GRID,MACQUARIE,4.7201247215271,False,True
+validation,2021,pair_mlp,94,APG,PGGM,4.720002174377441,False,True
+validation,2021,pair_mlp,95,FORD,PORSCHE,4.716897010803223,False,True
+validation,2021,pair_mlp,96,CERBERUS,GOLDMAN SACHS,4.716348171234131,False,True
+validation,2021,pair_mlp,97,MAGL,PGGM,4.707653522491455,False,True
+validation,2021,pair_mlp,98,CARLSBERG,HEINEKEN,4.705173492431641,False,True
+validation,2021,pair_mlp,99,AXA,NN,4.702198028564453,False,True
+validation,2021,pair_mlp,100,BROOKFIELD,ENGIE,4.696625709533691,False,True
+validation,2022,logistic,1,PSPIB,SEGRO,25.50694985522202,True,True
+validation,2022,logistic,2,GOLDMAN SACHS,TPG LUNDY,21.158714130641727,False,True
+validation,2022,logistic,3,BLACKSTONE,GOLDMAN SACHS,20.884112395329534,True,True
+validation,2022,logistic,4,PSPIB,SELP,20.657064090681356,False,True
+validation,2022,logistic,5,CDC,EDF,20.651798676097915,True,True
+validation,2022,logistic,6,SEGRO,SELP,19.633081607788522,False,True
+validation,2022,logistic,7,ENGIE,PREDICA,19.538106158732422,False,True
+validation,2022,logistic,8,AXA,CDC,19.165910767768718,False,True
+validation,2022,logistic,9,DEUTSCHE BANK,GOLDMAN SACHS,19.041845486160227,False,True
+validation,2022,logistic,10,GOLDMAN SACHS,TPG,19.027361849528365,False,True
+validation,2022,logistic,11,CDC,ENGIE,18.673997131153303,True,True
+validation,2022,logistic,12,CPPIB,OTPP,18.490921917626935,False,True
+validation,2022,logistic,13,ENGIE,OMNES CAPITAL,18.216283695112462,False,True
+validation,2022,logistic,14,CINVEN,CPPIB,18.119187157524568,False,True
+validation,2022,logistic,15,GOLDMAN SACHS,GS,17.959747542968728,False,True
+validation,2022,logistic,16,MACQUARIE,OTPP,17.897550594229536,False,True
+validation,2022,logistic,17,AIMCO,OMERS,17.855093025551692,False,True
+validation,2022,logistic,18,BLACKSTONE,CPPIB,17.83350099269839,False,True
+validation,2022,logistic,19,ALLIANZ,MACQUARIE,17.44173282140517,False,True
+validation,2022,logistic,20,CERBERUS,GOLDMAN SACHS,17.22379236483174,False,True
+validation,2022,logistic,21,ADVENT,CARLYLE,17.06667300768661,False,True
+validation,2022,logistic,22,BLACKSTONE,MACQUARIE,16.75728195363926,False,True
+validation,2022,logistic,23,ALLIANZ,OMERS,16.749208427793075,False,True
+validation,2022,logistic,24,CPPIB,TPG,16.712959376916473,False,True
+validation,2022,logistic,25,CARLYLE,WARBURG PINCUS,16.698609022187505,False,True
+validation,2022,logistic,26,MACQUARIE,PGGM,16.628190267033233,False,True
+validation,2022,logistic,27,OMERS,OTPP,16.57413928589092,False,True
+validation,2022,logistic,28,MITSUBISHI,MITSUBISHI ELECTRIC,16.529235811281477,False,True
+validation,2022,logistic,29,BMW,DAIMLER,16.51460596888343,False,True
+validation,2022,logistic,30,BARCLAYS,GOLDMAN SACHS,16.182251646736436,False,True
+validation,2022,logistic,31,OMNES CAPITAL,PREDICA,16.000500686506367,False,True
+validation,2022,logistic,32,AVIVA,PSP,15.933200770434926,False,True
+validation,2022,logistic,33,GOLDMAN SACHS,MACQUARIE,15.922704265845667,False,True
+validation,2022,logistic,34,CINVEN,GOLDMAN SACHS,15.827251944241205,False,True
+validation,2022,logistic,35,EURAZEO,GOLDMAN SACHS,15.653587057125652,False,True
+validation,2022,logistic,36,ADVENT INTERNATIONAL,BAIN CAPITAL,15.589086656971158,False,True
+validation,2022,logistic,37,CARLYLE,CINVEN,15.5828687672937,False,True
+validation,2022,logistic,38,BLACKSTONE,CDPQ,15.390325064825745,False,True
+validation,2022,logistic,39,GOLDMAN SACHS,WARBURG PINCUS,15.215252763307536,False,True
+validation,2022,logistic,40,ADVENT,BAIN CAPITAL,15.204890814606348,False,True
+validation,2022,logistic,41,AIMCO,OTPP,15.181664569092153,False,True
+validation,2022,logistic,42,BOREALIS,GOLDMAN SACHS,15.136000837057711,False,True
+validation,2022,logistic,43,OMERS,PGGM,15.047426022960359,False,True
+validation,2022,logistic,44,BLACKSTONE,TPG,15.007283445521974,False,True
+validation,2022,logistic,45,ALLIANZ,CPPIB,14.937319714251402,False,True
+validation,2022,logistic,46,BLACKSTONE,WARBURG PINCUS,14.919843058273376,False,True
+validation,2022,logistic,47,CARLYLE,TA ASSOCIATES,14.775696414967882,False,True
+validation,2022,logistic,48,BLACKSTONE,PERMIRA,14.741426584319331,False,True
+validation,2022,logistic,49,HPS,MDP,14.729566038159732,True,True
+validation,2022,logistic,50,GOLDMAN SACHS,PERMIRA,14.726811424959948,False,True
+validation,2022,logistic,51,ALLIANZ,AXA,14.69126453148387,False,True
+validation,2022,logistic,52,ALLIANZ,GENERALI,14.613744913954964,False,True
+validation,2022,logistic,53,ABP,OMERS,14.554447439776826,True,True
+validation,2022,logistic,54,CARLYLE,GOLDMAN SACHS,14.54134212632491,True,False
+validation,2022,logistic,55,MACQUARIE,WARBURG PINCUS,14.518410788420905,False,True
+validation,2022,logistic,56,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,14.507219673907574,False,True
+validation,2022,logistic,57,CARLYLE,OTPP,14.49461884030993,False,True
+validation,2022,logistic,58,CPPIB,GIP,14.482621110886921,False,True
+validation,2022,logistic,59,BAIN CAPITAL,CINVEN,14.46735344260875,False,True
+validation,2022,logistic,60,BCI,OMERS,14.283671947391234,False,True
+validation,2022,logistic,61,OTPP,PGGM,14.22665353871383,False,True
+validation,2022,logistic,62,ADVENT INTERNATIONAL,GOLDMAN SACHS,14.183059383575898,False,True
+validation,2022,logistic,63,CINVEN,PERMIRA,14.171484487925543,False,True
+validation,2022,logistic,64,APOLLO,GOLDMAN SACHS,14.163253040417313,False,True
+validation,2022,logistic,65,CARLYLE,VITOL,14.06334547059085,False,True
+validation,2022,logistic,66,CPPIB,OMERS,14.034943372297064,False,True
+validation,2022,logistic,67,BRIDGEPOINT,PRIMONIAL,14.034449552876168,False,True
+validation,2022,logistic,68,ADVENT,CINVEN,13.997237619832742,False,True
+validation,2022,logistic,69,CPPIB,PERMIRA,13.986594698328094,False,True
+validation,2022,logistic,70,SANTANDER,WARBURG PINCUS,13.977887607711526,False,True
+validation,2022,logistic,71,BLACKSTONE,GIP,13.951347279907974,False,True
+validation,2022,logistic,72,COLONY CAPITAL,GOLDMAN SACHS,13.7824150617385,False,True
+validation,2022,logistic,73,CDPQ,OTPP,13.77930419908061,False,True
+validation,2022,logistic,74,GOLDMAN SACHS,LONE STAR,13.767979698482822,False,True
+validation,2022,logistic,75,ADVENT,PERMIRA,13.762920995730042,False,True
+validation,2022,logistic,76,BNP PARIBAS,SOCIETE GENERALE,13.741269515961921,False,True
+validation,2022,logistic,77,APAX,CINVEN,13.726083539636242,False,True
+validation,2022,logistic,78,GE,MACQUARIE,13.699042874141153,False,True
+validation,2022,logistic,79,APG,PGGM,13.667888252500294,False,True
+validation,2022,logistic,80,CDPQ,MACQUARIE,13.658516896094937,False,True
+validation,2022,logistic,81,BROOKFIELD,ENGIE,13.639415583396502,False,True
+validation,2022,logistic,82,BAIN CAPITAL,HELLMAN & FRIEDMAN,13.630988222519331,False,True
+validation,2022,logistic,83,BLACKSTONE,DEUTSCHE BANK,13.62824618268608,False,True
+validation,2022,logistic,84,BCI,PGGM,13.625443439098998,False,True
+validation,2022,logistic,85,ADVENT,EURAZEO,13.619083084874042,False,True
+validation,2022,logistic,86,BPCE,ENGIE,13.61368668879231,False,True
+validation,2022,logistic,87,BOREALIS,OTPP,13.604662479898632,False,True
+validation,2022,logistic,88,ALLIANZ,SANTANDER,13.601713406699151,False,True
+validation,2022,logistic,89,ALTOR,GOLDMAN SACHS,13.579530268616399,False,True
+validation,2022,logistic,90,DAIMLER,FORD,13.560179828413393,False,True
+validation,2022,logistic,91,BLACKSTONE,CARLYLE,13.536489562966029,True,False
+validation,2022,logistic,92,MACQUARIE,PREDICA,13.512073422179146,False,True
+validation,2022,logistic,93,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,13.481504108984385,False,True
+validation,2022,logistic,94,DEUTSCHE BANK,LONE STAR,13.472874063981283,False,True
+validation,2022,logistic,95,AIMCO,PGGM,13.450918708495955,False,True
+validation,2022,logistic,96,CLEARLAKE,TA ASSOCIATES,13.382590188515437,True,True
+validation,2022,logistic,97,OTPP,PERMIRA,13.295922883025025,False,True
+validation,2022,logistic,98,ALLIANZ,NN,13.215562896912566,False,True
+validation,2022,logistic,99,CPPIB,GOLDMAN SACHS,13.210438582528049,False,False
+validation,2022,logistic,100,GOLDMAN SACHS,PAI,13.192927175906238,False,True
+validation,2022,pair_memory,1,PSPIB,SEGRO,3.9444389791664403,True,True
+validation,2022,pair_memory,2,PSPIB,SELP,2.9849066497880004,False,True
+validation,2022,pair_memory,3,SEGRO,SELP,2.9849066497880004,False,True
+validation,2022,pair_memory,4,AIMCO,OMERS,2.791759469228055,False,True
+validation,2022,pair_memory,5,CDC,EDF,2.791759469228055,True,True
+validation,2022,pair_memory,6,AVIVA,PSP,2.6094379124341005,False,True
+validation,2022,pair_memory,7,BMW,DAIMLER,2.6094379124341005,False,True
+validation,2022,pair_memory,8,KAUFLAND,SCP REAL ASSETS,2.6094379124341005,True,True
+validation,2022,pair_memory,9,GOLDMAN SACHS,TPG LUNDY,2.509006383909482,False,True
+validation,2022,pair_memory,10,ENGIE,OMNES CAPITAL,2.4127748750131692,False,True
+validation,2022,pair_memory,11,BRIDGEPOINT,PRIMONIAL,2.386294361119891,False,True
+validation,2022,pair_memory,12,CLEARLAKE,TA ASSOCIATES,2.386294361119891,True,True
+validation,2022,pair_memory,13,FORTRESS INVESTMENT,PHILLIPS 66,2.386294361119891,False,True
+validation,2022,pair_memory,14,MAPFRE,SANTANDER,2.386294361119891,False,True
+validation,2022,pair_memory,15,PEEL,PEEL PORTS,2.386294361119891,False,True
+validation,2022,pair_memory,16,PSA,TIL,2.386294361119891,False,True
+validation,2022,pair_memory,17,ENGIE,PREDICA,2.2792434823886465,False,True
+validation,2022,pair_memory,18,HPS,MDP,2.2792434823886465,True,True
+validation,2022,pair_memory,19,MITSUBISHI,MITSUBISHI ELECTRIC,2.2044415416798357,False,True
+validation,2022,pair_memory,20,OMNES CAPITAL,PREDICA,2.1250928025613884,False,True
+validation,2022,pair_memory,21,ABERDEEN,MACQUARIE,2.09861228866811,True,True
+validation,2022,pair_memory,22,ABERTIS,BIP & DRIVE,2.09861228866811,False,True
+validation,2022,pair_memory,23,ABERTIS,CINTRA,2.09861228866811,False,True
+validation,2022,pair_memory,24,ABERTIS,ITINERE,2.09861228866811,False,True
+validation,2022,pair_memory,25,ABRY,CASTIK,2.09861228866811,False,True
+validation,2022,pair_memory,26,ADVENT,EURAZEO,2.09861228866811,False,True
+validation,2022,pair_memory,27,AIMCO,BCI,2.09861228866811,False,True
+validation,2022,pair_memory,28,AIMCO,OTPP,2.09861228866811,False,True
+validation,2022,pair_memory,29,AIMCO,PGGM,2.09861228866811,False,True
+validation,2022,pair_memory,30,AIMCO,PORTERBROOK,2.09861228866811,False,True
+validation,2022,pair_memory,31,AIMCO,PUGET,2.09861228866811,False,True
+validation,2022,pair_memory,32,AMEOS,DR AXEL PAEGER,2.09861228866811,False,True
+validation,2022,pair_memory,33,AP1,AP2,2.09861228866811,False,True
+validation,2022,pair_memory,34,AP1,GPIF,2.09861228866811,False,True
+validation,2022,pair_memory,35,AP1,TIAA,2.09861228866811,False,True
+validation,2022,pair_memory,36,AP2,GPIF,2.09861228866811,False,True
+validation,2022,pair_memory,37,AP2,TIAA,2.09861228866811,False,True
+validation,2022,pair_memory,38,ARES,OTPP,2.09861228866811,False,True
+validation,2022,pair_memory,39,ASSECO POLAND,PENTA INVESTMENTS,2.09861228866811,False,True
+validation,2022,pair_memory,40,AUSTRALIANSUPER,PEEL,2.09861228866811,False,True
+validation,2022,pair_memory,41,AUSTRALIANSUPER,PEEL PORTS,2.09861228866811,False,True
+validation,2022,pair_memory,42,AUSTRALIANSUPER,TRANSURBAN,2.09861228866811,True,True
+validation,2022,pair_memory,43,AVIVA,CNP,2.09861228866811,False,True
+validation,2022,pair_memory,44,AVIVA,UNICREDIT,2.09861228866811,False,True
+validation,2022,pair_memory,45,AVIVA LIFE,CNP,2.09861228866811,False,True
+validation,2022,pair_memory,46,BAIN CAPITAL,HELLMAN & FRIEDMAN,2.09861228866811,False,True
+validation,2022,pair_memory,47,BBC,CHANNEL 4,2.09861228866811,False,True
+validation,2022,pair_memory,48,BBC,ITV,2.09861228866811,False,True
+validation,2022,pair_memory,49,BC PARTNERS,CERAMTEC,2.09861228866811,False,True
+validation,2022,pair_memory,50,BC PARTNERS,VISTA EQUITY PARTNERS,2.09861228866811,False,True
+validation,2022,pair_memory,51,BCI,MIRA,2.09861228866811,False,True
+validation,2022,pair_memory,52,BCI,OMERS,2.09861228866811,False,True
+validation,2022,pair_memory,53,BCI,PGGM,2.09861228866811,False,True
+validation,2022,pair_memory,54,BCI,PUGET,2.09861228866811,False,True
+validation,2022,pair_memory,55,BIP & DRIVE,CINTRA,2.09861228866811,False,True
+validation,2022,pair_memory,56,BIP & DRIVE,ITINERE,2.09861228866811,False,True
+validation,2022,pair_memory,57,BRIDGEPOINT,LATOUR,2.09861228866811,False,True
+validation,2022,pair_memory,58,CARLYLE,WARBURG PINCUS,2.09861228866811,False,True
+validation,2022,pair_memory,59,CDC,NGM,2.09861228866811,False,True
+validation,2022,pair_memory,60,CHANNEL 4,ITV,2.09861228866811,False,True
+validation,2022,pair_memory,61,CINTRA,ITINERE,2.09861228866811,False,True
+validation,2022,pair_memory,62,CNP,UNICREDIT,2.09861228866811,False,True
+validation,2022,pair_memory,63,COCA-COLA,COCA-COLA HBC,2.09861228866811,False,True
+validation,2022,pair_memory,64,COLONY CAPITAL,GOLDMAN SACHS,2.09861228866811,False,True
+validation,2022,pair_memory,65,CPP INVESTMENTS,VOTORANTIM,2.09861228866811,False,True
+validation,2022,pair_memory,66,DANSKE BANK,DNB,2.09861228866811,True,True
+validation,2022,pair_memory,67,DOLE FOOD,TOTAL PRODUCE,2.09861228866811,False,True
+validation,2022,pair_memory,68,EURAZEO,GOLDMAN SACHS,2.09861228866811,False,True
+validation,2022,pair_memory,69,FRANCISCO PARTNERS,TPG,2.09861228866811,False,True
+validation,2022,pair_memory,70,GATEGROUP,TEMASEK,2.09861228866811,False,True
+validation,2022,pair_memory,71,GPIF,TIAA,2.09861228866811,False,True
+validation,2022,pair_memory,72,GREINER,RECTICEL,2.09861228866811,False,True
+validation,2022,pair_memory,73,H & F,ZOOPLUS,2.09861228866811,False,True
+validation,2022,pair_memory,74,INFRACO,TELEFONICA,2.09861228866811,False,True
+validation,2022,pair_memory,75,LATOUR,PRIMONIAL,2.09861228866811,False,True
+validation,2022,pair_memory,76,OMERS,OTPP,2.09861228866811,False,True
+validation,2022,pair_memory,77,OMERS,PGGM,2.09861228866811,False,True
+validation,2022,pair_memory,78,OMERS,PUGET,2.09861228866811,False,True
+validation,2022,pair_memory,79,PGGM,PUGET,2.09861228866811,False,True
+validation,2022,pair_memory,80,RAC,SPHINX,2.09861228866811,False,True
+validation,2022,pair_memory,81,ROTHSCHILD,TA ASSOCIATES,2.09861228866811,False,True
+validation,2022,pair_memory,82,CDC,ENGIE,1.9427712457674335,True,True
+validation,2022,pair_memory,83,SCHIBSTED,TELENOR,1.916759469228055,False,True
+validation,2022,pair_memory,84,MACQUARIE,PGGM,1.8862943611198906,False,True
+validation,2022,pair_memory,85,STIRLING SQUARE CAPITAL PARTNERS,TA ASSOCIATES,1.8862943611198906,False,True
+validation,2022,pair_memory,86,AXA,CDC,1.8594379124341003,False,True
+validation,2022,pair_memory,87,GOLDMAN SACHS,GS,1.7205490235452114,False,True
+validation,2022,pair_memory,88,ALLIANZ,OMERS,1.7196276944532238,False,True
+validation,2022,pair_memory,89,ALTICE,OMERS,1.7196276944532238,False,True
+validation,2022,pair_memory,90,ARCELORMITTAL,CLN,1.7196276944532238,False,True
+validation,2022,pair_memory,91,AXA,KENNEDY WILSON,1.7196276944532238,False,True
+validation,2022,pair_memory,92,BPCE,ENGIE,1.7196276944532238,False,True
+validation,2022,pair_memory,93,COVANTA,GREEN INVESTMENT,1.7196276944532238,False,True
+validation,2022,pair_memory,94,CPPIB,IDEAL,1.7196276944532238,False,True
+validation,2022,pair_memory,95,CPPIB,OTPP,1.7196276944532238,False,True
+validation,2022,pair_memory,96,DIAMOND TRANSMISSION,INFRARED CAPITAL PARTNERS,1.7196276944532238,False,True
+validation,2022,pair_memory,97,IDEAL,OTPP,1.7196276944532238,False,True
+validation,2022,pair_memory,98,IVANHOE CAMBRIDGE,PSPIB,1.7196276944532238,False,True
+validation,2022,pair_memory,99,MACQUARIE,SWANCOR,1.7196276944532238,False,True
+validation,2022,pair_memory,100,10 STATION ROAD,AVIVA,1.6931471805599454,False,True
+validation,2022,previous_graph_3yr,1,PSPIB,SEGRO,9.390730857849121,True,True
+validation,2022,previous_graph_3yr,2,CDC,EDF,7.572521209716797,True,True
+validation,2022,previous_graph_3yr,3,PSPIB,SELP,7.453200817108154,False,True
+validation,2022,previous_graph_3yr,4,SEGRO,SELP,7.204985618591309,False,True
+validation,2022,previous_graph_3yr,5,GOLDMAN SACHS,TPG LUNDY,7.042372703552246,False,True
+validation,2022,previous_graph_3yr,6,AIMCO,OMERS,6.93125581741333,False,True
+validation,2022,previous_graph_3yr,7,ENGIE,PREDICA,6.8742475509643555,False,True
+validation,2022,previous_graph_3yr,8,BLACKSTONE,GOLDMAN SACHS,6.825194835662842,True,True
+validation,2022,previous_graph_3yr,9,ENGIE,OMNES CAPITAL,6.646841526031494,False,True
+validation,2022,previous_graph_3yr,10,AXA,CDC,6.634406089782715,False,True
+validation,2022,previous_graph_3yr,11,CDC,ENGIE,6.528275012969971,True,True
+validation,2022,previous_graph_3yr,12,OMERS,OTPP,6.4885640144348145,False,True
+validation,2022,previous_graph_3yr,13,CPPIB,OTPP,6.477928638458252,False,True
+validation,2022,previous_graph_3yr,14,BMW,DAIMLER,6.425034523010254,False,True
+validation,2022,previous_graph_3yr,15,BLACKSTONE,MACQUARIE,6.276168346405029,False,True
+validation,2022,previous_graph_3yr,16,CARLYLE,WARBURG PINCUS,6.21150541305542,False,True
+validation,2022,previous_graph_3yr,17,GOLDMAN SACHS,TPG,6.117557525634766,False,True
+validation,2022,previous_graph_3yr,18,BLACKSTONE,CPPIB,6.115976333618164,False,True
+validation,2022,previous_graph_3yr,19,AVIVA,PSP,6.069481372833252,False,True
+validation,2022,previous_graph_3yr,20,MACQUARIE,OTPP,6.0608439445495605,False,True
+validation,2022,previous_graph_3yr,21,AIMCO,OTPP,6.039409637451172,False,True
+validation,2022,previous_graph_3yr,22,OMNES CAPITAL,PREDICA,6.007538318634033,False,True
+validation,2022,previous_graph_3yr,23,GOLDMAN SACHS,GS,6.004550457000732,False,True
+validation,2022,previous_graph_3yr,24,EURAZEO,GOLDMAN SACHS,5.980287075042725,False,True
+validation,2022,previous_graph_3yr,25,MACQUARIE,PGGM,5.9733099937438965,False,True
+validation,2022,previous_graph_3yr,26,CINVEN,CPPIB,5.95976448059082,False,True
+validation,2022,previous_graph_3yr,27,OMERS,PGGM,5.952467441558838,False,True
+validation,2022,previous_graph_3yr,28,ALLIANZ,MACQUARIE,5.9468183517456055,False,True
+validation,2022,previous_graph_3yr,29,ALLIANZ,OMERS,5.9450531005859375,False,True
+validation,2022,previous_graph_3yr,30,DEUTSCHE BANK,GOLDMAN SACHS,5.925355434417725,False,True
+validation,2022,previous_graph_3yr,31,BCI,OMERS,5.848934650421143,False,True
+validation,2022,previous_graph_3yr,32,BRIDGEPOINT,PRIMONIAL,5.762357234954834,False,True
+validation,2022,previous_graph_3yr,33,GOLDMAN SACHS,WARBURG PINCUS,5.734066486358643,False,True
+validation,2022,previous_graph_3yr,34,CPPIB,TPG,5.697197914123535,False,True
+validation,2022,previous_graph_3yr,35,HPS,MDP,5.684077262878418,True,True
+validation,2022,previous_graph_3yr,36,OTPP,PGGM,5.681962490081787,False,True
+validation,2022,previous_graph_3yr,37,BLACKSTONE,WARBURG PINCUS,5.671202659606934,False,True
+validation,2022,previous_graph_3yr,38,MITSUBISHI,MITSUBISHI ELECTRIC,5.669712543487549,False,True
+validation,2022,previous_graph_3yr,39,BCI,PGGM,5.633552551269531,False,True
+validation,2022,previous_graph_3yr,40,CLEARLAKE,TA ASSOCIATES,5.581607341766357,True,True
+validation,2022,previous_graph_3yr,41,MACQUARIE,WARBURG PINCUS,5.562232494354248,False,True
+validation,2022,previous_graph_3yr,42,ADVENT,CARLYLE,5.55324125289917,False,True
+validation,2022,previous_graph_3yr,43,CERBERUS,GOLDMAN SACHS,5.53075647354126,False,True
+validation,2022,previous_graph_3yr,44,AIMCO,PGGM,5.494839191436768,False,True
+validation,2022,previous_graph_3yr,45,BAIN CAPITAL,HELLMAN & FRIEDMAN,5.448223114013672,False,True
+validation,2022,previous_graph_3yr,46,ADVENT,EURAZEO,5.423388957977295,False,True
+validation,2022,previous_graph_3yr,47,COLONY CAPITAL,GOLDMAN SACHS,5.421278953552246,False,True
+validation,2022,previous_graph_3yr,48,BLACKSTONE,GIP,5.401607036590576,False,True
+validation,2022,previous_graph_3yr,49,GOLDMAN SACHS,MACQUARIE,5.387633800506592,False,True
+validation,2022,previous_graph_3yr,50,CDPQ,OTPP,5.375593185424805,False,True
+validation,2022,previous_graph_3yr,51,BCI,OTPP,5.3695526123046875,False,True
+validation,2022,previous_graph_3yr,52,DANSKE BANK,DNB,5.364960193634033,True,True
+validation,2022,previous_graph_3yr,53,BAIN CAPITAL,CINVEN,5.36152982711792,False,True
+validation,2022,previous_graph_3yr,54,AIMCO,BCI,5.346146583557129,False,True
+validation,2022,previous_graph_3yr,55,ADVENT INTERNATIONAL,BAIN CAPITAL,5.322455406188965,False,True
+validation,2022,previous_graph_3yr,56,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.310689926147461,False,True
+validation,2022,previous_graph_3yr,57,ADVENT,PERMIRA,5.277891635894775,False,True
+validation,2022,previous_graph_3yr,58,CARLYLE,TA ASSOCIATES,5.269132614135742,False,True
+validation,2022,previous_graph_3yr,59,ABP,OMERS,5.2003092765808105,True,True
+validation,2022,previous_graph_3yr,60,ALLIANZ,SANTANDER,5.199711322784424,False,True
+validation,2022,previous_graph_3yr,61,BARCLAYS,GOLDMAN SACHS,5.158775806427002,False,True
+validation,2022,previous_graph_3yr,62,BROOKFIELD,OTPP,5.155272483825684,False,True
+validation,2022,previous_graph_3yr,63,ADVENT,BAIN CAPITAL,5.139742851257324,False,True
+validation,2022,previous_graph_3yr,64,PSA,TIL,5.139561653137207,False,True
+validation,2022,previous_graph_3yr,65,MAPFRE,SANTANDER,5.13899040222168,False,True
+validation,2022,previous_graph_3yr,66,BLACKSTONE,CDPQ,5.11050271987915,False,True
+validation,2022,previous_graph_3yr,67,CPPIB,OMERS,5.091341018676758,False,True
+validation,2022,previous_graph_3yr,68,FRANCISCO PARTNERS,TPG,5.084207534790039,False,True
+validation,2022,previous_graph_3yr,69,GOLDMAN SACHS,OMERS,5.076941013336182,False,True
+validation,2022,previous_graph_3yr,70,ALLIANZ,CPPIB,5.076000213623047,False,True
+validation,2022,previous_graph_3yr,71,OTPP,PAI PARTNERS,5.066967487335205,False,True
+validation,2022,previous_graph_3yr,72,OMERS,PUGET,5.066548824310303,False,True
+validation,2022,previous_graph_3yr,73,BPCE,ENGIE,5.056010723114014,False,True
+validation,2022,previous_graph_3yr,74,BOREALIS,GOLDMAN SACHS,5.052504062652588,False,True
+validation,2022,previous_graph_3yr,75,BNP PARIBAS,CDC,5.037773132324219,False,True
+validation,2022,previous_graph_3yr,76,CARLYLE,OTPP,5.01878547668457,False,True
+validation,2022,previous_graph_3yr,77,CINVEN,GOLDMAN SACHS,5.006255626678467,False,True
+validation,2022,previous_graph_3yr,78,ARES,OTPP,5.004956245422363,False,True
+validation,2022,previous_graph_3yr,79,ADVENT,CINVEN,4.999302387237549,False,True
+validation,2022,previous_graph_3yr,80,BP,DAIMLER,4.998877048492432,False,True
+validation,2022,previous_graph_3yr,81,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,4.993124961853027,False,True
+validation,2022,previous_graph_3yr,82,CPPIB,GIP,4.9861674308776855,False,True
+validation,2022,previous_graph_3yr,83,BROOKFIELD,OMERS,4.98471212387085,False,True
+validation,2022,previous_graph_3yr,84,MACQUARIE,SWANCOR,4.979650497436523,False,True
+validation,2022,previous_graph_3yr,85,BCI,MIRA,4.971203327178955,False,True
+validation,2022,previous_graph_3yr,86,APG,GIP,4.965976238250732,False,True
+validation,2022,previous_graph_3yr,87,ALLIANZ,AXA,4.962479114532471,False,True
+validation,2022,previous_graph_3yr,88,PGGM,PUGET,4.95599889755249,False,True
+validation,2022,previous_graph_3yr,89,CARLYLE,CINVEN,4.944182872772217,False,True
+validation,2022,previous_graph_3yr,90,FORTRESS INVESTMENT,PHILLIPS 66,4.920127868652344,False,True
+validation,2022,previous_graph_3yr,91,CDC,NGM,4.914900302886963,False,True
+validation,2022,previous_graph_3yr,92,ABERDEEN,MACQUARIE,4.910659313201904,True,True
+validation,2022,previous_graph_3yr,93,ALLIANZ,GENERALI,4.9032769203186035,False,True
+validation,2022,previous_graph_3yr,94,BROOKFIELD,ENGIE,4.900384902954102,False,True
+validation,2022,previous_graph_3yr,95,APG,PGGM,4.894258499145508,False,True
+validation,2022,previous_graph_3yr,96,DAIMLER,FORD,4.894103050231934,False,True
+validation,2022,previous_graph_3yr,97,BCI,CINVEN,4.869599342346191,False,True
+validation,2022,previous_graph_3yr,98,ADVENT INTERNATIONAL,EURAZEO,4.8669657707214355,False,True
+validation,2022,previous_graph_3yr,99,SUMITOMO,TOYOTA MOTOR,4.857422351837158,False,True
+validation,2022,previous_graph_3yr,100,BLACKSTONE,TPG,4.850757598876953,False,True
+validation,2022,sector_graph_3yr,1,PSPIB,SEGRO,9.906362533569336,True,True
+validation,2022,sector_graph_3yr,2,PSPIB,SELP,7.902144432067871,False,True
+validation,2022,sector_graph_3yr,3,CDC,EDF,7.864021301269531,True,True
+validation,2022,sector_graph_3yr,4,SEGRO,SELP,7.65684700012207,False,True
+validation,2022,sector_graph_3yr,5,GOLDMAN SACHS,TPG LUNDY,7.6312360763549805,False,True
+validation,2022,sector_graph_3yr,6,AIMCO,OMERS,7.3584747314453125,False,True
+validation,2022,sector_graph_3yr,7,ENGIE,PREDICA,7.216243267059326,False,True
+validation,2022,sector_graph_3yr,8,ENGIE,OMNES CAPITAL,7.021785736083984,False,True
+validation,2022,sector_graph_3yr,9,BLACKSTONE,GOLDMAN SACHS,6.993036270141602,True,True
+validation,2022,sector_graph_3yr,10,AXA,CDC,6.902074337005615,False,True
+validation,2022,sector_graph_3yr,11,BMW,DAIMLER,6.8090739250183105,False,True
+validation,2022,sector_graph_3yr,12,CDC,ENGIE,6.737218379974365,True,True
+validation,2022,sector_graph_3yr,13,OMERS,OTPP,6.7027812004089355,False,True
+validation,2022,sector_graph_3yr,14,CPPIB,OTPP,6.691161155700684,False,True
+validation,2022,sector_graph_3yr,15,GOLDMAN SACHS,GS,6.535478115081787,False,True
+validation,2022,sector_graph_3yr,16,GOLDMAN SACHS,TPG,6.427025318145752,False,True
+validation,2022,sector_graph_3yr,17,OMNES CAPITAL,PREDICA,6.376279354095459,False,True
+validation,2022,sector_graph_3yr,18,CARLYLE,WARBURG PINCUS,6.371382713317871,False,True
+validation,2022,sector_graph_3yr,19,AIMCO,OTPP,6.3695478439331055,False,True
+validation,2022,sector_graph_3yr,20,AVIVA,PSP,6.356591701507568,False,True
+validation,2022,sector_graph_3yr,21,BLACKSTONE,MACQUARIE,6.319663047790527,False,True
+validation,2022,sector_graph_3yr,22,DEUTSCHE BANK,GOLDMAN SACHS,6.258105278015137,False,True
+validation,2022,sector_graph_3yr,23,MACQUARIE,OTPP,6.240738391876221,False,True
+validation,2022,sector_graph_3yr,24,BLACKSTONE,CPPIB,6.2353105545043945,False,True
+validation,2022,sector_graph_3yr,25,MACQUARIE,PGGM,6.212563991546631,False,True
+validation,2022,sector_graph_3yr,26,EURAZEO,GOLDMAN SACHS,6.192105770111084,False,True
+validation,2022,sector_graph_3yr,27,OMERS,PGGM,6.176723003387451,False,True
+validation,2022,sector_graph_3yr,28,MITSUBISHI,MITSUBISHI ELECTRIC,6.161673545837402,False,True
+validation,2022,sector_graph_3yr,29,ALLIANZ,OMERS,6.140785217285156,False,True
+validation,2022,sector_graph_3yr,30,CINVEN,CPPIB,6.130284309387207,False,True
+validation,2022,sector_graph_3yr,31,BCI,OMERS,6.125189304351807,False,True
+validation,2022,sector_graph_3yr,32,ALLIANZ,MACQUARIE,6.051772117614746,False,True
+validation,2022,sector_graph_3yr,33,BRIDGEPOINT,PRIMONIAL,6.03962516784668,False,True
+validation,2022,sector_graph_3yr,34,HPS,MDP,6.018430709838867,True,True
+validation,2022,sector_graph_3yr,35,CPPIB,TPG,5.9360480308532715,False,True
+validation,2022,sector_graph_3yr,36,BCI,PGGM,5.901869773864746,False,True
+validation,2022,sector_graph_3yr,37,OTPP,PGGM,5.879195690155029,False,True
+validation,2022,sector_graph_3yr,38,CLEARLAKE,TA ASSOCIATES,5.874118804931641,True,True
+validation,2022,sector_graph_3yr,39,GOLDMAN SACHS,WARBURG PINCUS,5.854761600494385,False,True
+validation,2022,sector_graph_3yr,40,DANSKE BANK,DNB,5.804562568664551,True,True
+validation,2022,sector_graph_3yr,41,AIMCO,PGGM,5.790511131286621,False,True
+validation,2022,sector_graph_3yr,42,BLACKSTONE,WARBURG PINCUS,5.785197734832764,False,True
+validation,2022,sector_graph_3yr,43,CERBERUS,GOLDMAN SACHS,5.76915168762207,False,True
+validation,2022,sector_graph_3yr,44,ADVENT,CARLYLE,5.690381050109863,False,True
+validation,2022,sector_graph_3yr,45,MACQUARIE,WARBURG PINCUS,5.680750370025635,False,True
+validation,2022,sector_graph_3yr,46,BAIN CAPITAL,HELLMAN & FRIEDMAN,5.645081996917725,False,True
+validation,2022,sector_graph_3yr,47,AIMCO,BCI,5.642186641693115,False,True
+validation,2022,sector_graph_3yr,48,ADVENT,EURAZEO,5.606011390686035,False,True
+validation,2022,sector_graph_3yr,49,COLONY CAPITAL,GOLDMAN SACHS,5.597631931304932,False,True
+validation,2022,sector_graph_3yr,50,BCI,OTPP,5.585925579071045,False,True
+validation,2022,sector_graph_3yr,51,AXA,CAISSE DES DEPOTS ET CONSIGNATIONS,5.566281795501709,False,True
+validation,2022,sector_graph_3yr,52,BLACKSTONE,GIP,5.562866687774658,False,True
+validation,2022,sector_graph_3yr,53,BARCLAYS,GOLDMAN SACHS,5.51167106628418,False,True
+validation,2022,sector_graph_3yr,54,ABP,OMERS,5.504324913024902,True,True
+validation,2022,sector_graph_3yr,55,ADVENT INTERNATIONAL,BAIN CAPITAL,5.480471611022949,False,True
+validation,2022,sector_graph_3yr,56,OMERS,PUGET,5.452467918395996,False,True
+validation,2022,sector_graph_3yr,57,PSA,TIL,5.439414978027344,False,True
+validation,2022,sector_graph_3yr,58,CDPQ,OTPP,5.437840461730957,False,True
+validation,2022,sector_graph_3yr,59,GOLDMAN SACHS,MACQUARIE,5.419773101806641,False,True
+validation,2022,sector_graph_3yr,60,BAIN CAPITAL,CINVEN,5.375959396362305,False,True
+validation,2022,sector_graph_3yr,61,MAPFRE,SANTANDER,5.372254848480225,False,True
+validation,2022,sector_graph_3yr,62,ADVENT,PERMIRA,5.361183166503906,False,True
+validation,2022,sector_graph_3yr,63,CARLYLE,TA ASSOCIATES,5.356196880340576,False,True
+validation,2022,sector_graph_3yr,64,PGGM,PUGET,5.35093879699707,False,True
+validation,2022,sector_graph_3yr,65,BCI,MIRA,5.33634614944458,False,True
+validation,2022,sector_graph_3yr,66,MACQUARIE,SWANCOR,5.334096431732178,False,True
+validation,2022,sector_graph_3yr,67,ALLIANZ,SANTANDER,5.331033706665039,False,True
+validation,2022,sector_graph_3yr,68,FRANCISCO PARTNERS,TPG,5.324796676635742,False,True
+validation,2022,sector_graph_3yr,69,BOREALIS,GOLDMAN SACHS,5.281678676605225,False,True
+validation,2022,sector_graph_3yr,70,BPCE,ENGIE,5.274467945098877,False,True
+validation,2022,sector_graph_3yr,71,CDC,NGM,5.26188325881958,False,True
+validation,2022,sector_graph_3yr,72,ADVENT,BAIN CAPITAL,5.25090217590332,False,True
+validation,2022,sector_graph_3yr,73,CPPIB,OMERS,5.244266986846924,False,True
+validation,2022,sector_graph_3yr,74,SCHIBSTED,TELENOR,5.221469879150391,False,True
+validation,2022,sector_graph_3yr,75,CPPIB,GIP,5.216562747955322,False,True
+validation,2022,sector_graph_3yr,76,FORTRESS INVESTMENT,PHILLIPS 66,5.213137626647949,False,True
+validation,2022,sector_graph_3yr,77,BLACKSTONE,CDPQ,5.212160587310791,False,True
+validation,2022,sector_graph_3yr,78,CAISSE DES DEPOTS ET CONSIGNATIONS,ENGIE,5.208553791046143,False,True
+validation,2022,sector_graph_3yr,79,DB,DEUTSCHE BANK,5.205681324005127,False,True
+validation,2022,sector_graph_3yr,80,BCI,PUGET,5.1986541748046875,False,True
+validation,2022,sector_graph_3yr,81,ARES,OTPP,5.197564601898193,False,True
+validation,2022,sector_graph_3yr,82,BROOKFIELD,OTPP,5.179618835449219,False,True
+validation,2022,sector_graph_3yr,83,DAIMLER,FORD,5.174622058868408,False,True
+validation,2022,sector_graph_3yr,84,AIMCO,PORTERBROOK,5.1676740646362305,False,True
+validation,2022,sector_graph_3yr,85,ABERDEEN,MACQUARIE,5.147591590881348,True,True
+validation,2022,sector_graph_3yr,86,PEEL,PEEL PORTS,5.145269870758057,False,True
+validation,2022,sector_graph_3yr,87,APG,GIP,5.139151096343994,False,True
+validation,2022,sector_graph_3yr,88,ALLIANZ,GENERALI,5.131941318511963,False,True
+validation,2022,sector_graph_3yr,89,AIMCO,PUGET,5.131513595581055,False,True
+validation,2022,sector_graph_3yr,90,BP,DAIMLER,5.129566192626953,False,True
+validation,2022,sector_graph_3yr,91,ALLIANZ,CPPIB,5.121083736419678,False,True
+validation,2022,sector_graph_3yr,92,OTPP,PAI PARTNERS,5.113309860229492,False,True
+validation,2022,sector_graph_3yr,93,APG,PGGM,5.101539134979248,False,True
+validation,2022,sector_graph_3yr,94,SUMITOMO,TOYOTA MOTOR,5.096596717834473,False,True
+validation,2022,sector_graph_3yr,95,BNP PARIBAS,CDC,5.092031002044678,False,True
+validation,2022,sector_graph_3yr,96,ADVENT,CINVEN,5.081367492675781,False,True
+validation,2022,sector_graph_3yr,97,CINVEN,GOLDMAN SACHS,5.072211265563965,False,True
+validation,2022,sector_graph_3yr,98,ALLIANZ,DALMORE,5.06850004196167,True,True
+validation,2022,sector_graph_3yr,99,BNP PARIBAS,SOCIETE GENERALE,5.064020156860352,False,True
+validation,2022,sector_graph_3yr,100,BOREALIS,OTPP,5.062297821044922,False,True
+validation,2022,pair_mlp,1,PSPIB,SEGRO,9.072641372680664,True,True
+validation,2022,pair_mlp,2,CDC,EDF,7.790864944458008,True,True
+validation,2022,pair_mlp,3,AIMCO,OMERS,7.341610908508301,False,True
+validation,2022,pair_mlp,4,OMERS,OTPP,7.051421165466309,False,True
+validation,2022,pair_mlp,5,BLACKSTONE,MACQUARIE,6.884701728820801,False,True
+validation,2022,pair_mlp,6,BMW,DAIMLER,6.868618011474609,False,True
+validation,2022,pair_mlp,7,PSPIB,SELP,6.863656044006348,False,True
+validation,2022,pair_mlp,8,AIMCO,OTPP,6.805739402770996,False,True
+validation,2022,pair_mlp,9,CARLYLE,WARBURG PINCUS,6.648316383361816,False,True
+validation,2022,pair_mlp,10,SEGRO,SELP,6.6116557121276855,False,True
+validation,2022,pair_mlp,11,GOLDMAN SACHS,TPG LUNDY,6.561216354370117,False,True
+validation,2022,pair_mlp,12,OTPP,PGGM,6.533951759338379,False,True
+validation,2022,pair_mlp,13,OMERS,PGGM,6.518939971923828,False,True
+validation,2022,pair_mlp,14,BCI,OMERS,6.4712233543396,False,True
+validation,2022,pair_mlp,15,EURAZEO,GOLDMAN SACHS,6.459599494934082,False,True
+validation,2022,pair_mlp,16,ENGIE,PREDICA,6.422893524169922,False,True
+validation,2022,pair_mlp,17,GOLDMAN SACHS,WARBURG PINCUS,6.4210309982299805,False,True
+validation,2022,pair_mlp,18,BLACKSTONE,GOLDMAN SACHS,6.387716293334961,True,True
+validation,2022,pair_mlp,19,BLACKSTONE,WARBURG PINCUS,6.3513383865356445,False,True
+validation,2022,pair_mlp,20,DANSKE BANK,DNB,6.332728862762451,True,True
+validation,2022,pair_mlp,21,AVIVA,PSP,6.316238880157471,False,True
+validation,2022,pair_mlp,22,AXA,CDC,6.286489486694336,False,True
+validation,2022,pair_mlp,23,MACQUARIE,WARBURG PINCUS,6.256460666656494,False,True
+validation,2022,pair_mlp,24,CPPIB,OTPP,6.247572898864746,False,True
+validation,2022,pair_mlp,25,BCI,PGGM,6.228329181671143,False,True
+validation,2022,pair_mlp,26,BCI,OTPP,6.190667152404785,False,True
+validation,2022,pair_mlp,27,AIMCO,PGGM,6.164618492126465,False,True
+validation,2022,pair_mlp,28,BLACKSTONE,GIP,6.1472063064575195,False,True
+validation,2022,pair_mlp,29,ENGIE,OMNES CAPITAL,6.118890285491943,False,True
+validation,2022,pair_mlp,30,CDC,ENGIE,6.113924503326416,True,True
+validation,2022,pair_mlp,31,BRIDGEPOINT,PRIMONIAL,6.055760383605957,False,True
+validation,2022,pair_mlp,32,AIMCO,BCI,6.012938022613525,False,True
+validation,2022,pair_mlp,33,GOLDMAN SACHS,GS,5.981327533721924,False,True
+validation,2022,pair_mlp,34,CDPQ,OTPP,5.952319145202637,False,True
+validation,2022,pair_mlp,35,BLACKSTONE,CPPIB,5.942013740539551,False,True
+validation,2022,pair_mlp,36,CPPIB,TPG,5.920446872711182,False,True
+validation,2022,pair_mlp,37,CLEARLAKE,TA ASSOCIATES,5.913647651672363,True,True
+validation,2022,pair_mlp,38,GOLDMAN SACHS,TPG,5.906682968139648,False,True
+validation,2022,pair_mlp,39,ADVENT,PERMIRA,5.892399787902832,False,True
+validation,2022,pair_mlp,40,DEUTSCHE BANK,GOLDMAN SACHS,5.887287616729736,False,True
+validation,2022,pair_mlp,41,ALLIANZ,SANTANDER,5.883611679077148,False,True
+validation,2022,pair_mlp,42,MACQUARIE,PGGM,5.870267868041992,False,True
+validation,2022,pair_mlp,43,BAIN CAPITAL,CINVEN,5.855447292327881,False,True
+validation,2022,pair_mlp,44,BAIN CAPITAL,HELLMAN & FRIEDMAN,5.8508124351501465,False,True
+validation,2022,pair_mlp,45,ADVENT,EURAZEO,5.826222896575928,False,True
+validation,2022,pair_mlp,46,OMERS,PUGET,5.810321807861328,False,True
+validation,2022,pair_mlp,47,ALLIANZ,MACQUARIE,5.748485565185547,False,True
+validation,2022,pair_mlp,48,APG,GIP,5.741551399230957,False,True
+validation,2022,pair_mlp,49,COLONY CAPITAL,GOLDMAN SACHS,5.735758304595947,False,True
+validation,2022,pair_mlp,50,PGGM,PUGET,5.715348243713379,False,True
+validation,2022,pair_mlp,51,BP,DAIMLER,5.694276809692383,False,True
+validation,2022,pair_mlp,52,BCI,MIRA,5.678963661193848,False,True
+validation,2022,pair_mlp,53,OTPP,PUGET,5.677687168121338,False,True
+validation,2022,pair_mlp,54,OMNES CAPITAL,PREDICA,5.651427268981934,False,True
+validation,2022,pair_mlp,55,MIRA,OTPP,5.623180389404297,False,True
+validation,2022,pair_mlp,56,AIMCO,PORTERBROOK,5.609086513519287,False,True
+validation,2022,pair_mlp,57,BROOKFIELD,OTPP,5.607125282287598,False,True
+validation,2022,pair_mlp,58,AUSTRALIANSUPER,CPPIB,5.604653835296631,False,True
+validation,2022,pair_mlp,59,ALLIANZ,OMERS,5.591664791107178,False,True
+validation,2022,pair_mlp,60,BNP PARIBAS,CDC,5.57508659362793,False,True
+validation,2022,pair_mlp,61,BCI,PUGET,5.562707424163818,False,True
+validation,2022,pair_mlp,62,OTPP,PAI PARTNERS,5.559377670288086,False,True
+validation,2022,pair_mlp,63,CDC,NGM,5.536274433135986,False,True
+validation,2022,pair_mlp,64,CINVEN,CPPIB,5.535650253295898,False,True
+validation,2022,pair_mlp,65,FRANCISCO PARTNERS,TPG,5.535099983215332,False,True
+validation,2022,pair_mlp,66,MACQUARIE,OTPP,5.525496482849121,False,True
+validation,2022,pair_mlp,67,ADVENT INTERNATIONAL,EURAZEO,5.516638278961182,False,True
+validation,2022,pair_mlp,68,AIMCO,PUGET,5.494768142700195,False,True
+validation,2022,pair_mlp,69,MIRA,OMERS,5.472144603729248,False,True
+validation,2022,pair_mlp,70,CHARLESBANK,TA ASSOCIATES,5.455509662628174,False,True
+validation,2022,pair_mlp,71,BROOKFIELD,OMERS,5.43453311920166,False,True
+validation,2022,pair_mlp,72,PSA,TIL,5.41817569732666,False,True
+validation,2022,pair_mlp,73,NORDIC CAPITAL,TA ASSOCIATES,5.410836219787598,False,True
+validation,2022,pair_mlp,74,ABP,BCI,5.409049987792969,False,True
+validation,2022,pair_mlp,75,GOLDMAN SACHS,OMERS,5.388525009155273,False,True
+validation,2022,pair_mlp,76,MIRA,PGGM,5.377170562744141,False,True
+validation,2022,pair_mlp,77,DAIMLER,INEOS,5.357163906097412,False,True
+validation,2022,pair_mlp,78,ARES,OTPP,5.346549987792969,False,True
+validation,2022,pair_mlp,79,BLACKSTONE,FRANCISCO PARTNERS,5.345222473144531,False,True
+validation,2022,pair_mlp,80,APG,AUSTRALIANSUPER,5.3386125564575195,False,True
+validation,2022,pair_mlp,81,MAPFRE,SANTANDER,5.337645530700684,False,True
+validation,2022,pair_mlp,82,ABERDEEN,MACQUARIE,5.3112359046936035,True,True
+validation,2022,pair_mlp,83,SUMITOMO,VODAFONE,5.309959411621094,False,True
+validation,2022,pair_mlp,84,GOLDMAN SACHS,MACQUARIE,5.271492004394531,False,True
+validation,2022,pair_mlp,85,PEEL,PEEL PORTS,5.26429557800293,False,True
+validation,2022,pair_mlp,86,BALDER,DNB,5.253175258636475,True,True
+validation,2022,pair_mlp,87,BALDER,DANSKE BANK,5.2485480308532715,True,True
+validation,2022,pair_mlp,88,IFM,OTPP,5.244091033935547,False,True
+validation,2022,pair_mlp,89,PARTNERS GROUP,TA ASSOCIATES,5.221776008605957,False,True
+validation,2022,pair_mlp,90,AVIVA,CNP,5.2168731689453125,False,True
+validation,2022,pair_mlp,91,AEA INVESTORS,GOLDMAN SACHS,5.201516151428223,False,True
+validation,2022,pair_mlp,92,FORTRESS INVESTMENT,PHILLIPS 66,5.19533634185791,False,True
+validation,2022,pair_mlp,93,AUSTRALIANSUPER,GIP,5.182909965515137,False,True
+validation,2022,pair_mlp,94,CNP,UNICREDIT,5.166867256164551,False,True
+validation,2022,pair_mlp,95,CPPIB,OMERS,5.1607770919799805,False,True
+validation,2022,pair_mlp,96,MITSUBISHI,MITSUBISHI ELECTRIC,5.160611152648926,False,True
+validation,2022,pair_mlp,97,AIMCO,MIRA,5.156590938568115,False,True
+validation,2022,pair_mlp,98,ADVENT,CINVEN,5.1525397300720215,False,True
+validation,2022,pair_mlp,99,ROTHSCHILD,TA ASSOCIATES,5.152472496032715,False,True
+validation,2022,pair_mlp,100,AUSTRALIANSUPER,TRANSURBAN,5.143991947174072,True,True
+test,2025,logistic,1,PSPIB,SEGRO,27.85391992992804,True,True
+test,2025,logistic,2,BLACKSTONE,GOLDMAN SACHS,23.820178122016628,False,True
+test,2025,logistic,3,BLACKSTONE,CDPQ,22.264507273279463,False,True
+test,2025,logistic,4,CDC,EDF,22.10761375667733,False,True
+test,2025,logistic,5,GOLDMAN SACHS,TPG LUNDY,21.95321143851576,False,True
+test,2025,logistic,6,BLACKSTONE,VISTA,20.78720775975338,False,True
+test,2025,logistic,7,CDC,ENGIE,20.748510385971755,False,True
+test,2025,logistic,8,MACQUARIE,OTPP,20.678576440823072,False,True
+test,2025,logistic,9,PSPIB,SELP,20.6620383264949,False,True
+test,2025,logistic,10,GOLDMAN SACHS,TPG,20.609171328146815,False,True
+test,2025,logistic,11,CARLYLE,TA ASSOCIATES,20.122995884209637,False,True
+test,2025,logistic,12,CPPIB,OTPP,19.969269319781645,False,True
+test,2025,logistic,13,DEUTSCHE BANK,GOLDMAN SACHS,19.93276966829464,False,True
+test,2025,logistic,14,ENGIE,PREDICA,19.91512629030457,False,True
+test,2025,logistic,15,AXA,CDC,19.814395470119912,False,True
+test,2025,logistic,16,BCI,MACQUARIE,19.63715551770386,False,True
+test,2025,logistic,17,SEGRO,SELP,19.628887280631872,False,True
+test,2025,logistic,18,CARLYLE,GOLDMAN SACHS,19.426179828616625,False,True
+test,2025,logistic,19,CPPIB,GIP,19.367180275138864,False,True
+test,2025,logistic,20,CINVEN,CPPIB,19.133222676387895,False,True
+test,2025,logistic,21,BLACKSTONE,CARLYLE,18.990468228084033,False,True
+test,2025,logistic,22,BLACKSTONE,PERMIRA,18.700331446466343,False,True
+test,2025,logistic,23,ALLIANZ,MACQUARIE,18.60817032831141,False,True
+test,2025,logistic,24,ABERDEEN,MACQUARIE,18.579262909564846,False,True
+test,2025,logistic,25,BLACKSTONE,CPPIB,18.438331373242256,False,True
+test,2025,logistic,26,ABP,OMERS,18.342696786772223,False,True
+test,2025,logistic,27,GOLDMAN SACHS,GS,18.286151305365557,False,True
+test,2025,logistic,28,CARLYLE,WARBURG PINCUS,18.090238173670684,False,True
+test,2025,logistic,29,ENGIE,MACQUARIE,18.060040471219693,False,True
+test,2025,logistic,30,CERBERUS,GOLDMAN SACHS,18.02323670368868,False,True
+test,2025,logistic,31,ADVENT,CARLYLE,17.987494428022096,False,True
+test,2025,logistic,32,HPS,MDP,17.931611228233564,True,True
+test,2025,logistic,33,CARLYLE,MACQUARIE,17.90620295334027,False,True
+test,2025,logistic,34,ENGIE,OMNES CAPITAL,17.86143816944565,False,True
+test,2025,logistic,35,CLEARLAKE,TA ASSOCIATES,17.749508975569867,False,True
+test,2025,logistic,36,MACQUARIE,PGGM,17.67876444670337,False,True
+test,2025,logistic,37,GOLDMAN SACHS,MACQUARIE,17.5437830930746,False,True
+test,2025,logistic,38,OMERS,OTPP,17.497843451442208,False,True
+test,2025,logistic,39,BLACKSTONE,MACQUARIE,17.454190854885724,False,True
+test,2025,logistic,40,ALLIANZ,OMERS,17.403619639578054,False,True
+test,2025,logistic,41,AIMCO,OMERS,17.283441434618553,False,True
+test,2025,logistic,42,CPPIB,TPG,17.210099427101873,False,True
+test,2025,logistic,43,CINVEN,GOLDMAN SACHS,17.137375645677714,False,True
+test,2025,logistic,44,CARLYLE,CINVEN,17.11337840375311,False,True
+test,2025,logistic,45,CDPQ,OTPP,17.0996338264412,False,True
+test,2025,logistic,46,GOLDMAN SACHS,MUBADALA,17.0966474495441,False,True
+test,2025,logistic,47,TA ASSOCIATES,WARBURG PINCUS,17.07800257013517,False,True
+test,2025,logistic,48,MITSUBISHI,MITSUBISHI ELECTRIC,17.061074596389133,False,True
+test,2025,logistic,49,NORDIC CAPITAL,OTPP,17.017214271247532,False,True
+test,2025,logistic,50,CARLYLE,GTCR,16.680616322706086,False,True
+test,2025,logistic,51,BLACKSTONE,TPG,16.578339348383984,True,True
+test,2025,logistic,52,BARCLAYS,GOLDMAN SACHS,16.52035358334446,False,True
+test,2025,logistic,53,CARLYLE,OTPP,16.478768562364067,False,True
+test,2025,logistic,54,GOLDMAN SACHS,PERMIRA,16.390544922523958,False,True
+test,2025,logistic,55,NBIM,PLD,16.34002321972772,True,True
+test,2025,logistic,56,MACQUARIE,TA ASSOCIATES,16.312052114239997,False,True
+test,2025,logistic,57,EDF,ENGIE,16.232150492448156,False,True
+test,2025,logistic,58,BROOKFIELD,OTPP,16.16644897280709,False,True
+test,2025,logistic,59,CDPQ,ENGIE,16.138449489060974,False,True
+test,2025,logistic,60,AIP,MACQUARIE,16.09429953146286,False,True
+test,2025,logistic,61,CINVEN,OTPP,16.093356766599705,False,True
+test,2025,logistic,62,ADVENT,BAIN CAPITAL,15.936367099261917,False,True
+test,2025,logistic,63,ADVENT INTERNATIONAL,BAIN CAPITAL,15.92058275914861,False,True
+test,2025,logistic,64,CINVEN,PERMIRA,15.82086506297532,False,True
+test,2025,logistic,65,GOLDMAN SACHS,WARBURG PINCUS,15.794888284400686,False,True
+test,2025,logistic,66,EURAZEO,GOLDMAN SACHS,15.683858537769892,False,True
+test,2025,logistic,67,BLACKSTONE,WARBURG PINCUS,15.67316572658432,False,True
+test,2025,logistic,68,APOLLO,GOLDMAN SACHS,15.665251000351363,False,True
+test,2025,logistic,69,FRANCISCO PARTNERS,TPG,15.643748349396583,False,True
+test,2025,logistic,70,ALLIANZ,GENERALI,15.593424559701484,False,True
+test,2025,logistic,71,MACQUARIE,WARBURG PINCUS,15.554827855971824,False,True
+test,2025,logistic,72,APOLLO,OAKTREE,15.549167291423315,False,True
+test,2025,logistic,73,OMNES CAPITAL,PREDICA,15.472932805791034,False,True
+test,2025,logistic,74,BLACKROCK,GOLDMAN SACHS,15.465025833862695,False,True
+test,2025,logistic,75,AVIVA,PSP,15.453476758102097,False,True
+test,2025,logistic,76,BCI,OMERS,15.394132691931938,False,True
+test,2025,logistic,77,CDPQ,MACQUARIE,15.383191396551071,False,True
+test,2025,logistic,78,OMERS,PGGM,15.288635055755728,False,True
+test,2025,logistic,79,MACQUARIE,PSP,15.269578624040802,False,True
+test,2025,logistic,80,BMW,DAIMLER,15.236460271862414,False,True
+test,2025,logistic,81,BCI,CINVEN,15.221221323546247,False,True
+test,2025,logistic,82,SANTANDER,WARBURG PINCUS,15.219760211597725,False,True
+test,2025,logistic,83,INEOS,SINOPEC,15.203743179782348,False,True
+test,2025,logistic,84,BOREALIS,GOLDMAN SACHS,15.203006629774547,False,True
+test,2025,logistic,85,CPPIB,OMERS,15.18594765056598,False,True
+test,2025,logistic,86,BCI,PGGM,15.069388113771128,False,True
+test,2025,logistic,87,BCI,OTPP,15.000079734550658,True,True
+test,2025,logistic,88,DV4,OMERS,14.977093270732142,False,True
+test,2025,logistic,89,OTPP,PERMIRA,14.94626388760013,False,True
+test,2025,logistic,90,CARLYLE,VITOL,14.904793406343343,False,True
+test,2025,logistic,91,ALLIANZ,CPPIB,14.90244528050569,False,True
+test,2025,logistic,92,MACQUARIE,PREDICA,14.830174253577015,False,True
+test,2025,logistic,93,APG,PGGM,14.7852575959835,False,True
+test,2025,logistic,94,BROOKFIELD,ENGIE,14.784463654397188,False,True
+test,2025,logistic,95,ADVENT INTERNATIONAL,GOLDMAN SACHS,14.783279773595284,False,True
+test,2025,logistic,96,OAKTREE,TPG,14.753086338740696,False,True
+test,2025,logistic,97,ADVENT,CINVEN,14.735849015989865,False,True
+test,2025,logistic,98,GOLDMAN SACHS,LONE STAR,14.69540292041407,False,True
+test,2025,logistic,99,PAI,PAI PARTNERS,14.691019536089792,False,True
+test,2025,logistic,100,CPPIB,PERMIRA,14.670378262247448,False,True
+test,2025,pair_memory,1,PSPIB,SEGRO,4.091042453358316,True,True
+test,2025,pair_memory,2,NBIM,PLD,2.9459101490553135,True,True
+test,2025,pair_memory,3,ABERDEEN,MACQUARIE,2.791759469228055,False,True
+test,2025,pair_memory,4,BLACKSTONE,VISTA,2.791759469228055,False,True
+test,2025,pair_memory,5,PSPIB,SELP,2.6849066497880005,False,True
+test,2025,pair_memory,6,SEGRO,SELP,2.6849066497880005,False,True
+test,2025,pair_memory,7,ADH,ADRILL,2.6094379124341005,False,True
+test,2025,pair_memory,8,BLACKSTONE,CDPQ,2.6094379124341005,False,True
+test,2025,pair_memory,9,KAUFLAND,SCP REAL ASSETS,2.5794415416798357,False,True
+test,2025,pair_memory,10,GOLDMAN SACHS,TPG LUNDY,2.481228606131704,False,True
+test,2025,pair_memory,11,HPS,MDP,2.4127748750131692,True,True
+test,2025,pair_memory,12,ABERDEEN,AIP,2.386294361119891,False,True
+test,2025,pair_memory,13,AIP,MACQUARIE,2.386294361119891,False,True
+test,2025,pair_memory,14,AUSTRALIANSUPER,DIGITALBRIDGE,2.386294361119891,False,True
+test,2025,pair_memory,15,CARLYLE,GTCR,2.386294361119891,False,True
+test,2025,pair_memory,16,CARLYLE,TA ASSOCIATES,2.386294361119891,False,True
+test,2025,pair_memory,17,CKA,CKI,2.386294361119891,False,True
+test,2025,pair_memory,18,CPPIB,GIP,2.386294361119891,False,True
+test,2025,pair_memory,19,ABP,OMERS,2.291759469228055,False,True
+test,2025,pair_memory,20,INEOS,SINOPEC,2.291759469228055,False,True
+test,2025,pair_memory,21,CDC,EDF,2.2792434823886465,False,True
+test,2025,pair_memory,22,ENGIE,OMNES CAPITAL,2.2461082083465023,False,True
+test,2025,pair_memory,23,MITSUBISHI,MITSUBISHI ELECTRIC,2.1703506325889266,False,True
+test,2025,pair_memory,24,CDC,ENGIE,2.1250928025613884,False,True
+test,2025,pair_memory,25,CLEARLAKE,TA ASSOCIATES,2.1250928025613884,False,True
+test,2025,pair_memory,26,ENGIE,PREDICA,2.11257681572198,False,True
+test,2025,pair_memory,27,BCI,MACQUARIE,2.1094379124341005,False,True
+test,2025,pair_memory,28,APOLLO,OAKTREE,2.09861228866811,False,True
+test,2025,pair_memory,29,AUSTRALIANSUPER,VANTAGE EMEA,2.09861228866811,False,True
+test,2025,pair_memory,30,BARENTZ,CINVEN,2.09861228866811,False,True
+test,2025,pair_memory,31,CAPMAN AIFM,TELIA,2.09861228866811,False,True
+test,2025,pair_memory,32,CD & R,STONE POINT,2.09861228866811,False,True
+test,2025,pair_memory,33,CDPQ,ENGIE,2.09861228866811,False,True
+test,2025,pair_memory,34,CDPQ,OTPP,2.09861228866811,False,True
+test,2025,pair_memory,35,CINVEN,FRESSNAPF,2.09861228866811,False,True
+test,2025,pair_memory,36,CINVEN,PARTNER IN PET FOOD,2.09861228866811,False,True
+test,2025,pair_memory,37,CLEARLAKE,INSIGHT,2.09861228866811,False,True
+test,2025,pair_memory,38,DIGITALBRIDGE,SILVER LAKE,2.09861228866811,False,True
+test,2025,pair_memory,39,DIGITALBRIDGE,SWISS LIFE,2.09861228866811,False,True
+test,2025,pair_memory,40,DIGITALBRIDGE,VANTAGE EMEA,2.09861228866811,False,True
+test,2025,pair_memory,41,ENBRIDGE,ISQ,2.09861228866811,False,True
+test,2025,pair_memory,42,ENBRIDGE,MPLX,2.09861228866811,False,True
+test,2025,pair_memory,43,ENGIE,MACQUARIE,2.09861228866811,False,True
+test,2025,pair_memory,44,EPH,SE,2.09861228866811,False,True
+test,2025,pair_memory,45,FLS,GEOGAS,2.09861228866811,False,True
+test,2025,pair_memory,46,FLS,MARIGOLD,2.09861228866811,False,True
+test,2025,pair_memory,47,FLS,NYK,2.09861228866811,False,True
+test,2025,pair_memory,48,FRANCISCO PARTNERS,TA ASSOCIATES,2.09861228866811,False,True
+test,2025,pair_memory,49,GENSTAR,TA,2.09861228866811,False,True
+test,2025,pair_memory,50,GEOGAS,MARIGOLD,2.09861228866811,False,True
+test,2025,pair_memory,51,GEOGAS,NYK,2.09861228866811,False,True
+test,2025,pair_memory,52,GONVARRI,HIDRIA,2.09861228866811,False,True
+test,2025,pair_memory,53,HKSCAN SWEDEN,LANTMANNEN,2.09861228866811,False,True
+test,2025,pair_memory,54,ILIAD,INFRAVIA,2.09861228866811,False,True
+test,2025,pair_memory,55,ISQ,MPLX,2.09861228866811,False,True
+test,2025,pair_memory,56,LEONI,PIERER,2.09861228866811,False,True
+test,2025,pair_memory,57,MARIGOLD,NYK,2.09861228866811,False,True
+test,2025,pair_memory,58,MORGAN STANLEY,TELE COLUMBUS,2.09861228866811,False,True
+test,2025,pair_memory,59,NORDIC CAPITAL,OTPP,2.09861228866811,False,True
+test,2025,pair_memory,60,R1 RCM,TOWERBROOK CAPITAL PARTNERS,2.09861228866811,False,True
+test,2025,pair_memory,61,AIMCO,OMERS,2.041759469228055,False,True
+test,2025,pair_memory,62,OMNES CAPITAL,PREDICA,1.9584261358947217,False,True
+test,2025,pair_memory,63,ABP,DV4,1.9427712457674335,False,True
+test,2025,pair_memory,64,BLACKSTONE,GOLDMAN SACHS,1.9427712457674335,False,True
+test,2025,pair_memory,65,DV4,OMERS,1.9427712457674335,False,True
+test,2025,pair_memory,66,BMW,FORD,1.8862943611198906,False,True
+test,2025,pair_memory,67,FRANCISCO PARTNERS,TPG,1.8862943611198906,False,True
+test,2025,pair_memory,68,RENAULT,VOLVO,1.8862943611198906,False,True
+test,2025,pair_memory,69,SCHIBSTED,TELENOR,1.8826685601371458,False,True
+test,2025,pair_memory,70,AVIVA,PSP,1.8594379124341003,False,True
+test,2025,pair_memory,71,BMW,DAIMLER,1.8594379124341003,False,True
+test,2025,pair_memory,72,AXA,CDC,1.752295055291243,False,True
+test,2025,pair_memory,73,ALLIANZ,DALMORE,1.7196276944532238,False,True
+test,2025,pair_memory,74,AUSTRALIANSUPER,TRANSURBAN,1.7196276944532238,False,True
+test,2025,pair_memory,75,DANSKE BANK,DNB,1.7196276944532238,False,True
+test,2025,pair_memory,76,GIP,MERIDIAM,1.7196276944532238,False,True
+test,2025,pair_memory,77,SEB,SWEDBANK,1.7196276944532238,False,True
+test,2025,pair_memory,78,2I AEROPORTI,ASTERION,1.6931471805599454,False,True
+test,2025,pair_memory,79,2I AEROPORTI,F2I,1.6931471805599454,False,True
+test,2025,pair_memory,80,A-WARE DAIRY & CREAM,DAIRY FOOD,1.6931471805599454,False,True
+test,2025,pair_memory,81,AAREON,TPG,1.6931471805599454,False,True
+test,2025,pair_memory,82,ABASTIBLE,GASIB PORTUGAL,1.6931471805599454,False,True
+test,2025,pair_memory,83,ABASTIBLE,GASIB SPAIN,1.6931471805599454,False,True
+test,2025,pair_memory,84,ABB,EAGLE JV HOLDCO,1.6931471805599454,False,True
+test,2025,pair_memory,85,ABB,NIEDAX,1.6931471805599454,False,True
+test,2025,pair_memory,86,ABB,WM,1.6931471805599454,False,True
+test,2025,pair_memory,87,ABC TECHNOLOGIES,TI FLUID SYSTEMS,1.6931471805599454,False,True
+test,2025,pair_memory,88,ABERDEEN,CERTAIN DIGI ASSETS IN SPAIN,1.6931471805599454,False,True
+test,2025,pair_memory,89,ABN AMRO,HAL,1.6931471805599454,False,True
+test,2025,pair_memory,90,ABOUT YOU,ZALANDO,1.6931471805599454,False,True
+test,2025,pair_memory,91,ABU DHABI FUTURE ENERGY,MUFG,1.6931471805599454,False,True
+test,2025,pair_memory,92,ABU DHABI FUTURE ENERGY,TERRA-GEN POWER,1.6931471805599454,False,True
+test,2025,pair_memory,93,ACH,ACI,1.6931471805599454,False,True
+test,2025,pair_memory,94,ACH,COMMERZBANK IMMOBILIEN,1.6931471805599454,False,True
+test,2025,pair_memory,95,ACI,COMMERZBANK IMMOBILIEN,1.6931471805599454,False,True
+test,2025,pair_memory,96,ACS,TK,1.6931471805599454,False,True
+test,2025,pair_memory,97,ACS,YORIZON,1.6931471805599454,False,True
+test,2025,pair_memory,98,ADAMANT,ADAMANT ECODEV,1.6931471805599454,False,True
+test,2025,pair_memory,99,ADAMANT,OMV,1.6931471805599454,False,True
+test,2025,pair_memory,100,ADAMANT ECODEV,OMV,1.6931471805599454,False,True
+test,2025,previous_graph_3yr,1,PSPIB,SEGRO,10.229318618774414,True,True
+test,2025,previous_graph_3yr,2,BLACKSTONE,CDPQ,8.410191535949707,False,True
+test,2025,previous_graph_3yr,3,BLACKSTONE,GOLDMAN SACHS,8.277666091918945,False,True
+test,2025,previous_graph_3yr,4,BLACKSTONE,VISTA,7.907306671142578,False,True
+test,2025,previous_graph_3yr,5,CDC,EDF,7.768258094787598,False,True
+test,2025,previous_graph_3yr,6,CARLYLE,TA ASSOCIATES,7.752297401428223,False,True
+test,2025,previous_graph_3yr,7,GOLDMAN SACHS,TPG LUNDY,7.545126914978027,False,True
+test,2025,previous_graph_3yr,8,CPPIB,GIP,7.439154148101807,False,True
+test,2025,previous_graph_3yr,9,PSPIB,SELP,7.381929397583008,False,True
+test,2025,previous_graph_3yr,10,MACQUARIE,OTPP,7.260686874389648,False,True
+test,2025,previous_graph_3yr,11,CDC,ENGIE,7.251879692077637,False,True
+test,2025,previous_graph_3yr,12,BCI,MACQUARIE,7.237881660461426,False,True
+test,2025,previous_graph_3yr,13,ABERDEEN,MACQUARIE,7.206597805023193,False,True
+test,2025,previous_graph_3yr,14,SEGRO,SELP,7.118088722229004,False,True
+test,2025,previous_graph_3yr,15,GOLDMAN SACHS,TPG,7.081769943237305,False,True
+test,2025,previous_graph_3yr,16,ENGIE,PREDICA,6.9230804443359375,False,True
+test,2025,previous_graph_3yr,17,AXA,CDC,6.874218463897705,False,True
+test,2025,previous_graph_3yr,18,CPPIB,OTPP,6.860041618347168,False,True
+test,2025,previous_graph_3yr,19,ABP,OMERS,6.838858604431152,False,True
+test,2025,previous_graph_3yr,20,CARLYLE,GOLDMAN SACHS,6.833150863647461,False,True
+test,2025,previous_graph_3yr,21,BLACKSTONE,PERMIRA,6.790073394775391,False,True
+test,2025,previous_graph_3yr,22,NBIM,PLD,6.78818941116333,True,True
+test,2025,previous_graph_3yr,23,ENGIE,MACQUARIE,6.7824625968933105,False,True
+test,2025,previous_graph_3yr,24,BLACKSTONE,CARLYLE,6.717029094696045,False,True
+test,2025,previous_graph_3yr,25,CDPQ,OTPP,6.704739093780518,False,True
+test,2025,previous_graph_3yr,26,CARLYLE,GTCR,6.624943733215332,False,True
+test,2025,previous_graph_3yr,27,MACQUARIE,TA ASSOCIATES,6.618314266204834,False,True
+test,2025,previous_graph_3yr,28,CLEARLAKE,TA ASSOCIATES,6.580654144287109,False,True
+test,2025,previous_graph_3yr,29,NORDIC CAPITAL,OTPP,6.542061805725098,False,True
+test,2025,previous_graph_3yr,30,CARLYLE,WARBURG PINCUS,6.519304275512695,False,True
+test,2025,previous_graph_3yr,31,ALLIANZ,MACQUARIE,6.510625839233398,False,True
+test,2025,previous_graph_3yr,32,HPS,MDP,6.509581565856934,True,True
+test,2025,previous_graph_3yr,33,CINVEN,CPPIB,6.47320556640625,False,True
+test,2025,previous_graph_3yr,34,GOLDMAN SACHS,GS,6.472265243530273,False,True
+test,2025,previous_graph_3yr,35,DEUTSCHE BANK,GOLDMAN SACHS,6.460353851318359,False,True
+test,2025,previous_graph_3yr,36,AIP,MACQUARIE,6.431513786315918,False,True
+test,2025,previous_graph_3yr,37,TA ASSOCIATES,WARBURG PINCUS,6.422301292419434,False,True
+test,2025,previous_graph_3yr,38,AIMCO,OMERS,6.3814802169799805,False,True
+test,2025,previous_graph_3yr,39,CARLYLE,MACQUARIE,6.365105152130127,False,True
+test,2025,previous_graph_3yr,40,OMERS,OTPP,6.345248222351074,False,True
+test,2025,previous_graph_3yr,41,MACQUARIE,PGGM,6.283397197723389,False,True
+test,2025,previous_graph_3yr,42,BLACKSTONE,CPPIB,6.270725250244141,False,True
+test,2025,previous_graph_3yr,43,BLACKSTONE,MACQUARIE,6.267050743103027,False,True
+test,2025,previous_graph_3yr,44,ALLIANZ,OMERS,6.254898548126221,False,True
+test,2025,previous_graph_3yr,45,GOLDMAN SACHS,MUBADALA,6.245659351348877,False,True
+test,2025,previous_graph_3yr,46,CDPQ,ENGIE,6.243052959442139,False,True
+test,2025,previous_graph_3yr,47,ENGIE,OMNES CAPITAL,6.238883018493652,False,True
+test,2025,previous_graph_3yr,48,ADVENT,CARLYLE,6.180499076843262,False,True
+test,2025,previous_graph_3yr,49,GOLDMAN SACHS,MACQUARIE,6.126568794250488,False,True
+test,2025,previous_graph_3yr,50,AUSTRALIANSUPER,DIGITALBRIDGE,6.122878551483154,False,True
+test,2025,previous_graph_3yr,51,APOLLO,OAKTREE,6.0619025230407715,False,True
+test,2025,previous_graph_3yr,52,BROOKFIELD,OTPP,6.056972980499268,False,True
+test,2025,previous_graph_3yr,53,MITSUBISHI,MITSUBISHI ELECTRIC,6.040379524230957,False,True
+test,2025,previous_graph_3yr,54,FRANCISCO PARTNERS,TPG,6.019413471221924,False,True
+test,2025,previous_graph_3yr,55,CERBERUS,GOLDMAN SACHS,5.996909141540527,False,True
+test,2025,previous_graph_3yr,56,INEOS,SINOPEC,5.988698959350586,False,True
+test,2025,previous_graph_3yr,57,CPPIB,TPG,5.982061386108398,False,True
+test,2025,previous_graph_3yr,58,FRANCISCO PARTNERS,TA ASSOCIATES,5.934939384460449,False,True
+test,2025,previous_graph_3yr,59,CINVEN,OTPP,5.918671607971191,False,True
+test,2025,previous_graph_3yr,60,CARLYLE,CINVEN,5.913866996765137,False,True
+test,2025,previous_graph_3yr,61,CINVEN,GOLDMAN SACHS,5.884195327758789,False,True
+test,2025,previous_graph_3yr,62,CARLYLE,OTPP,5.881539344787598,False,True
+test,2025,previous_graph_3yr,63,BLACKROCK,GOLDMAN SACHS,5.843502521514893,False,True
+test,2025,previous_graph_3yr,64,VISTA,WARBURG PINCUS,5.819322109222412,False,True
+test,2025,previous_graph_3yr,65,BLACKSTONE,TPG,5.813272476196289,True,True
+test,2025,previous_graph_3yr,66,MACQUARIE,PSP,5.798045635223389,False,True
+test,2025,previous_graph_3yr,67,BMW,DAIMLER,5.755990028381348,False,True
+test,2025,previous_graph_3yr,68,BCI,OMERS,5.744410991668701,False,True
+test,2025,previous_graph_3yr,69,GOLDMAN SACHS,WARBURG PINCUS,5.740225315093994,False,True
+test,2025,previous_graph_3yr,70,EDF,ENGIE,5.729074001312256,False,True
+test,2025,previous_graph_3yr,71,ADVENT,BAIN CAPITAL,5.728292465209961,False,True
+test,2025,previous_graph_3yr,72,BLACKSTONE,WARBURG PINCUS,5.718203544616699,False,True
+test,2025,previous_graph_3yr,73,ADH,ADRILL,5.704495906829834,False,True
+test,2025,previous_graph_3yr,74,GOLDMAN SACHS,PERMIRA,5.702404022216797,False,True
+test,2025,previous_graph_3yr,75,BCI,OTPP,5.6928229331970215,True,True
+test,2025,previous_graph_3yr,76,EURAZEO,GOLDMAN SACHS,5.680026054382324,False,True
+test,2025,previous_graph_3yr,77,MACQUARIE,WARBURG PINCUS,5.679879665374756,False,True
+test,2025,previous_graph_3yr,78,OMERS,PGGM,5.679614543914795,False,True
+test,2025,previous_graph_3yr,79,AVIVA,PSP,5.663914680480957,False,True
+test,2025,previous_graph_3yr,80,ARES,MACQUARIE,5.626648902893066,False,True
+test,2025,previous_graph_3yr,81,CINVEN,PERMIRA,5.624079704284668,False,True
+test,2025,previous_graph_3yr,82,BCI,PGGM,5.6233367919921875,False,True
+test,2025,previous_graph_3yr,83,DV4,OMERS,5.623270034790039,False,True
+test,2025,previous_graph_3yr,84,ALLIANZ,DALMORE,5.61599063873291,False,True
+test,2025,previous_graph_3yr,85,BARCLAYS,GOLDMAN SACHS,5.597141265869141,False,True
+test,2025,previous_graph_3yr,86,DIGITALBRIDGE,SWISS LIFE,5.591824531555176,False,True
+test,2025,previous_graph_3yr,87,ABERDEEN,AIP,5.584401607513428,False,True
+test,2025,previous_graph_3yr,88,BCI,CINVEN,5.576929569244385,False,True
+test,2025,previous_graph_3yr,89,OMNES CAPITAL,PREDICA,5.542119979858398,False,True
+test,2025,previous_graph_3yr,90,CD & R,PERMIRA,5.5402984619140625,False,True
+test,2025,previous_graph_3yr,91,ADVENT INTERNATIONAL,BAIN CAPITAL,5.53352689743042,False,True
+test,2025,previous_graph_3yr,92,CPPIB,OMERS,5.453428268432617,False,True
+test,2025,previous_graph_3yr,93,ALLIANZ,GENERALI,5.440135478973389,False,True
+test,2025,previous_graph_3yr,94,CDPQ,MACQUARIE,5.433419227600098,False,True
+test,2025,previous_graph_3yr,95,AIMCO,OTPP,5.427320957183838,False,True
+test,2025,previous_graph_3yr,96,EDF,MITSUI,5.427258491516113,False,True
+test,2025,previous_graph_3yr,97,APG,PGGM,5.425555229187012,False,True
+test,2025,previous_graph_3yr,98,GIP,OTPP,5.401156902313232,False,True
+test,2025,previous_graph_3yr,99,DIGITALBRIDGE,SILVER LAKE,5.396956443786621,False,True
+test,2025,previous_graph_3yr,100,BAIN CAPITAL,CINVEN,5.387880325317383,False,True
+test,2025,sector_graph_3yr,1,PSPIB,SEGRO,10.954983711242676,True,True
+test,2025,sector_graph_3yr,2,BLACKSTONE,CDPQ,8.756688117980957,False,True
+test,2025,sector_graph_3yr,3,BLACKSTONE,GOLDMAN SACHS,8.497151374816895,False,True
+test,2025,sector_graph_3yr,4,BLACKSTONE,VISTA,8.273781776428223,False,True
+test,2025,sector_graph_3yr,5,CDC,EDF,8.157801628112793,False,True
+test,2025,sector_graph_3yr,6,GOLDMAN SACHS,TPG LUNDY,8.138585090637207,False,True
+test,2025,sector_graph_3yr,7,CARLYLE,TA ASSOCIATES,7.985714912414551,False,True
+test,2025,sector_graph_3yr,8,PSPIB,SELP,7.92497444152832,False,True
+test,2025,sector_graph_3yr,9,CPPIB,GIP,7.796289443969727,False,True
+test,2025,sector_graph_3yr,10,SEGRO,SELP,7.69106388092041,False,True
+test,2025,sector_graph_3yr,11,ABERDEEN,MACQUARIE,7.6524763107299805,False,True
+test,2025,sector_graph_3yr,12,CDC,ENGIE,7.618034362792969,False,True
+test,2025,sector_graph_3yr,13,BCI,MACQUARIE,7.5540971755981445,False,True
+test,2025,sector_graph_3yr,14,MACQUARIE,OTPP,7.500322341918945,False,True
+test,2025,sector_graph_3yr,15,ENGIE,PREDICA,7.377749443054199,False,True
+test,2025,sector_graph_3yr,16,GOLDMAN SACHS,TPG,7.338345527648926,False,True
+test,2025,sector_graph_3yr,17,NBIM,PLD,7.313989639282227,True,True
+test,2025,sector_graph_3yr,18,ABP,OMERS,7.289504051208496,False,True
+test,2025,sector_graph_3yr,19,AXA,CDC,7.214438438415527,False,True
+test,2025,sector_graph_3yr,20,CPPIB,OTPP,7.152294158935547,False,True
+test,2025,sector_graph_3yr,21,HPS,MDP,7.060699462890625,True,True
+test,2025,sector_graph_3yr,22,CLEARLAKE,TA ASSOCIATES,6.978592872619629,False,True
+test,2025,sector_graph_3yr,23,GOLDMAN SACHS,GS,6.976686477661133,False,True
+test,2025,sector_graph_3yr,24,BLACKSTONE,PERMIRA,6.948447227478027,False,True
+test,2025,sector_graph_3yr,25,ENGIE,MACQUARIE,6.930429458618164,False,True
+test,2025,sector_graph_3yr,26,CARLYLE,GTCR,6.919964790344238,False,True
+test,2025,sector_graph_3yr,27,CARLYLE,GOLDMAN SACHS,6.900667190551758,False,True
+test,2025,sector_graph_3yr,28,AIMCO,OMERS,6.868694305419922,False,True
+test,2025,sector_graph_3yr,29,CDPQ,OTPP,6.852978706359863,False,True
+test,2025,sector_graph_3yr,30,BLACKSTONE,CARLYLE,6.77877140045166,False,True
+test,2025,sector_graph_3yr,31,ENGIE,OMNES CAPITAL,6.774169921875,False,True
+test,2025,sector_graph_3yr,32,AIP,MACQUARIE,6.757098197937012,False,True
+test,2025,sector_graph_3yr,33,DEUTSCHE BANK,GOLDMAN SACHS,6.745342254638672,False,True
+test,2025,sector_graph_3yr,34,CARLYLE,WARBURG PINCUS,6.72385311126709,False,True
+test,2025,sector_graph_3yr,35,MACQUARIE,TA ASSOCIATES,6.696645736694336,False,True
+test,2025,sector_graph_3yr,36,CINVEN,CPPIB,6.680050849914551,False,True
+test,2025,sector_graph_3yr,37,NORDIC CAPITAL,OTPP,6.6515350341796875,False,True
+test,2025,sector_graph_3yr,38,TA ASSOCIATES,WARBURG PINCUS,6.623906135559082,False,True
+test,2025,sector_graph_3yr,39,ALLIANZ,MACQUARIE,6.597316741943359,False,True
+test,2025,sector_graph_3yr,40,OMERS,OTPP,6.594412803649902,False,True
+test,2025,sector_graph_3yr,41,MITSUBISHI,MITSUBISHI ELECTRIC,6.547764778137207,False,True
+test,2025,sector_graph_3yr,42,MACQUARIE,PGGM,6.53310489654541,False,True
+test,2025,sector_graph_3yr,43,AUSTRALIANSUPER,DIGITALBRIDGE,6.503371238708496,False,True
+test,2025,sector_graph_3yr,44,ALLIANZ,OMERS,6.450647354125977,False,True
+test,2025,sector_graph_3yr,45,BLACKSTONE,CPPIB,6.42474365234375,False,True
+test,2025,sector_graph_3yr,46,GOLDMAN SACHS,MUBADALA,6.421296119689941,False,True
+test,2025,sector_graph_3yr,47,CARLYLE,MACQUARIE,6.3964128494262695,False,True
+test,2025,sector_graph_3yr,48,CDPQ,ENGIE,6.395441055297852,False,True
+test,2025,sector_graph_3yr,49,INEOS,SINOPEC,6.355210304260254,False,True
+test,2025,sector_graph_3yr,50,FRANCISCO PARTNERS,TPG,6.319816589355469,False,True
+test,2025,sector_graph_3yr,51,ADVENT,CARLYLE,6.292658805847168,False,True
+test,2025,sector_graph_3yr,52,BLACKSTONE,MACQUARIE,6.253963470458984,False,True
+test,2025,sector_graph_3yr,53,APOLLO,OAKTREE,6.2455644607543945,False,True
+test,2025,sector_graph_3yr,54,CERBERUS,GOLDMAN SACHS,6.233512878417969,False,True
+test,2025,sector_graph_3yr,55,ADH,ADRILL,6.184050559997559,False,True
+test,2025,sector_graph_3yr,56,CPPIB,TPG,6.175939559936523,False,True
+test,2025,sector_graph_3yr,57,BMW,DAIMLER,6.161062240600586,False,True
+test,2025,sector_graph_3yr,58,FRANCISCO PARTNERS,TA ASSOCIATES,6.149711608886719,False,True
+test,2025,sector_graph_3yr,59,BROOKFIELD,OTPP,6.123608589172363,False,True
+test,2025,sector_graph_3yr,60,GOLDMAN SACHS,MACQUARIE,6.116323471069336,False,True
+test,2025,sector_graph_3yr,61,DV4,OMERS,6.098583221435547,False,True
+test,2025,sector_graph_3yr,62,OMNES CAPITAL,PREDICA,6.066620826721191,False,True
+test,2025,sector_graph_3yr,63,ALLIANZ,DALMORE,6.054654121398926,False,True
+test,2025,sector_graph_3yr,64,BLACKROCK,GOLDMAN SACHS,6.039809226989746,False,True
+test,2025,sector_graph_3yr,65,VISTA,WARBURG PINCUS,6.010654449462891,False,True
+test,2025,sector_graph_3yr,66,ABERDEEN,AIP,5.99345588684082,False,True
+test,2025,sector_graph_3yr,67,BCI,OMERS,5.9922990798950195,False,True
+test,2025,sector_graph_3yr,68,CINVEN,OTPP,5.980700492858887,False,True
+test,2025,sector_graph_3yr,69,MACQUARIE,PSP,5.971877098083496,False,True
+test,2025,sector_graph_3yr,70,CARLYLE,OTPP,5.948431968688965,False,True
+test,2025,sector_graph_3yr,71,CARLYLE,CINVEN,5.943302154541016,False,True
+test,2025,sector_graph_3yr,72,OMERS,PGGM,5.939935684204102,False,True
+test,2025,sector_graph_3yr,73,AVIVA,PSP,5.919919967651367,False,True
+test,2025,sector_graph_3yr,74,BLACKSTONE,TPG,5.914162635803223,True,True
+test,2025,sector_graph_3yr,75,BCI,OTPP,5.90333366394043,True,True
+test,2025,sector_graph_3yr,76,BCI,PGGM,5.891097068786621,False,True
+test,2025,sector_graph_3yr,77,CINVEN,GOLDMAN SACHS,5.889101982116699,False,True
+test,2025,sector_graph_3yr,78,DANSKE BANK,DNB,5.882430076599121,False,True
+test,2025,sector_graph_3yr,79,BARCLAYS,GOLDMAN SACHS,5.874920845031738,False,True
+test,2025,sector_graph_3yr,80,EDF,ENGIE,5.866055488586426,False,True
+test,2025,sector_graph_3yr,81,DIGITALBRIDGE,SWISS LIFE,5.847743034362793,False,True
+test,2025,sector_graph_3yr,82,EURAZEO,GOLDMAN SACHS,5.836064338684082,False,True
+test,2025,sector_graph_3yr,83,GOLDMAN SACHS,WARBURG PINCUS,5.82725715637207,False,True
+test,2025,sector_graph_3yr,84,ARES,MACQUARIE,5.821102142333984,False,True
+test,2025,sector_graph_3yr,85,BLACKSTONE,WARBURG PINCUS,5.8058061599731445,False,True
+test,2025,sector_graph_3yr,86,ADVENT,BAIN CAPITAL,5.798307418823242,False,True
+test,2025,sector_graph_3yr,87,GOLDMAN SACHS,PERMIRA,5.779685974121094,False,True
+test,2025,sector_graph_3yr,88,MACQUARIE,WARBURG PINCUS,5.771963119506836,False,True
+test,2025,sector_graph_3yr,89,AIMCO,OTPP,5.752071380615234,False,True
+test,2025,sector_graph_3yr,90,BCI,CINVEN,5.724677085876465,False,True
+test,2025,sector_graph_3yr,91,BMW,FORD,5.722352027893066,False,True
+test,2025,sector_graph_3yr,92,ADVENT INTERNATIONAL,BAIN CAPITAL,5.718631744384766,False,True
+test,2025,sector_graph_3yr,93,CINVEN,PERMIRA,5.715571403503418,False,True
+test,2025,sector_graph_3yr,94,APG,PGGM,5.689986228942871,False,True
+test,2025,sector_graph_3yr,95,DIGITALBRIDGE,SILVER LAKE,5.680373191833496,False,True
+test,2025,sector_graph_3yr,96,CPPIB,OMERS,5.663962364196777,False,True
+test,2025,sector_graph_3yr,97,ABP,DV4,5.654789924621582,False,True
+test,2025,sector_graph_3yr,98,KIA,OTPP,5.650712013244629,False,True
+test,2025,sector_graph_3yr,99,ALLIANZ,GENERALI,5.644037246704102,False,True
+test,2025,sector_graph_3yr,100,EFMS,HG,5.62099552154541,False,True
+test,2025,pair_mlp,1,PSPIB,SEGRO,9.61507511138916,True,True
+test,2025,pair_mlp,2,BLACKSTONE,CDPQ,8.577141761779785,False,True
+test,2025,pair_mlp,3,BLACKSTONE,VISTA,7.890503406524658,False,True
+test,2025,pair_mlp,4,CARLYLE,TA ASSOCIATES,7.885262966156006,False,True
+test,2025,pair_mlp,5,CPPIB,GIP,7.795227527618408,False,True
+test,2025,pair_mlp,6,BLACKSTONE,GOLDMAN SACHS,7.694002628326416,False,True
+test,2025,pair_mlp,7,ABERDEEN,MACQUARIE,7.272319316864014,False,True
+test,2025,pair_mlp,8,ENGIE,MACQUARIE,7.135372638702393,False,True
+test,2025,pair_mlp,9,MACQUARIE,TA ASSOCIATES,7.079440593719482,False,True
+test,2025,pair_mlp,10,CDC,EDF,7.072349548339844,False,True
+test,2025,pair_mlp,11,CDPQ,OTPP,6.9570536613464355,False,True
+test,2025,pair_mlp,12,CARLYLE,GOLDMAN SACHS,6.829441070556641,False,True
+test,2025,pair_mlp,13,BCI,MACQUARIE,6.816114902496338,False,True
+test,2025,pair_mlp,14,CARLYLE,GTCR,6.7803874015808105,False,True
+test,2025,pair_mlp,15,NORDIC CAPITAL,OTPP,6.762930870056152,False,True
+test,2025,pair_mlp,16,GOLDMAN SACHS,TPG LUNDY,6.739137172698975,False,True
+test,2025,pair_mlp,17,BLACKSTONE,CARLYLE,6.685680866241455,False,True
+test,2025,pair_mlp,18,CDC,ENGIE,6.666053295135498,False,True
+test,2025,pair_mlp,19,BLACKSTONE,PERMIRA,6.648135185241699,False,True
+test,2025,pair_mlp,20,AIP,MACQUARIE,6.648022174835205,False,True
+test,2025,pair_mlp,21,NBIM,PLD,6.626949310302734,True,True
+test,2025,pair_mlp,22,MACQUARIE,OTPP,6.5591044425964355,False,True
+test,2025,pair_mlp,23,CDPQ,ENGIE,6.528087615966797,False,True
+test,2025,pair_mlp,24,ABP,OMERS,6.475101947784424,False,True
+test,2025,pair_mlp,25,GOLDMAN SACHS,TPG,6.47372579574585,False,True
+test,2025,pair_mlp,26,VISTA,WARBURG PINCUS,6.4125189781188965,False,True
+test,2025,pair_mlp,27,CPPIB,OTPP,6.408823490142822,False,True
+test,2025,pair_mlp,28,APOLLO,OAKTREE,6.376767158508301,False,True
+test,2025,pair_mlp,29,AXA,CDC,6.309051990509033,False,True
+test,2025,pair_mlp,30,PSPIB,SELP,6.296130180358887,False,True
+test,2025,pair_mlp,31,AUSTRALIANSUPER,DIGITALBRIDGE,6.285125255584717,False,True
+test,2025,pair_mlp,32,ARES,MACQUARIE,6.284182071685791,False,True
+test,2025,pair_mlp,33,CARLYLE,MACQUARIE,6.269362926483154,False,True
+test,2025,pair_mlp,34,TA ASSOCIATES,WARBURG PINCUS,6.2552666664123535,False,True
+test,2025,pair_mlp,35,ENGIE,PREDICA,6.190428733825684,False,True
+test,2025,pair_mlp,36,FRANCISCO PARTNERS,TA ASSOCIATES,6.164119243621826,False,True
+test,2025,pair_mlp,37,CARLYLE,WARBURG PINCUS,6.161370754241943,False,True
+test,2025,pair_mlp,38,DEUTSCHE BANK,GOLDMAN SACHS,6.129921913146973,False,True
+test,2025,pair_mlp,39,GOLDMAN SACHS,MUBADALA,6.114046573638916,False,True
+test,2025,pair_mlp,40,GOLDMAN SACHS,GS,6.104730606079102,False,True
+test,2025,pair_mlp,41,OMERS,OTPP,6.048803806304932,False,True
+test,2025,pair_mlp,42,SEGRO,SELP,6.006911754608154,False,True
+test,2025,pair_mlp,43,ALLIANZ,MACQUARIE,6.005146503448486,False,True
+test,2025,pair_mlp,44,MACQUARIE,PSP,5.986673831939697,False,True
+test,2025,pair_mlp,45,BLACKSTONE,MACQUARIE,5.970155239105225,False,True
+test,2025,pair_mlp,46,CD & R,PERMIRA,5.933996200561523,False,True
+test,2025,pair_mlp,47,BLACKSTONE,CPPIB,5.885055065155029,False,True
+test,2025,pair_mlp,48,CLEARLAKE,TA ASSOCIATES,5.873940467834473,False,True
+test,2025,pair_mlp,49,AIMCO,OMERS,5.870762348175049,False,True
+test,2025,pair_mlp,50,CINVEN,CPPIB,5.849771499633789,False,True
+test,2025,pair_mlp,51,EFMS,PERMIRA,5.8476362228393555,False,True
+test,2025,pair_mlp,52,DIGITALBRIDGE,SWISS LIFE,5.8185834884643555,False,True
+test,2025,pair_mlp,53,APOLLO,CPP INVESTMENTS,5.8015360832214355,False,True
+test,2025,pair_mlp,54,HPS,MDP,5.790624141693115,True,True
+test,2025,pair_mlp,55,CINVEN,OTPP,5.7729315757751465,False,True
+test,2025,pair_mlp,56,ABERDEEN,AIP,5.772526264190674,False,True
+test,2025,pair_mlp,57,GOLDMAN SACHS,MACQUARIE,5.772459506988525,False,True
+test,2025,pair_mlp,58,MACQUARIE,PGGM,5.763007640838623,False,True
+test,2025,pair_mlp,59,ADH,ADRILL,5.755753517150879,False,True
+test,2025,pair_mlp,60,EDF,GENERALI,5.751957416534424,False,True
+test,2025,pair_mlp,61,BLACKSTONE,MDP,5.727396488189697,False,True
+test,2025,pair_mlp,62,NOVO,TA ASSOCIATES,5.715325832366943,False,True
+test,2025,pair_mlp,63,DIGITALBRIDGE,SILVER LAKE,5.710923671722412,False,True
+test,2025,pair_mlp,64,BROOKFIELD,OTPP,5.668669700622559,False,True
+test,2025,pair_mlp,65,FRANCISCO PARTNERS,TPG,5.661056995391846,False,True
+test,2025,pair_mlp,66,BLACKROCK,GOLDMAN SACHS,5.657072067260742,False,True
+test,2025,pair_mlp,67,BCI,OTPP,5.629095077514648,True,True
+test,2025,pair_mlp,68,CPPIB,TPG,5.623617649078369,False,True
+test,2025,pair_mlp,69,CARLYLE,OTPP,5.585517406463623,False,True
+test,2025,pair_mlp,70,CINVEN,FRESSNAPF,5.568704128265381,False,True
+test,2025,pair_mlp,71,ENGIE,OMNES CAPITAL,5.567129611968994,False,True
+test,2025,pair_mlp,72,GOLDMAN SACHS,WARBURG PINCUS,5.564564228057861,False,True
+test,2025,pair_mlp,73,BLACKSTONE,TPG,5.552810192108154,True,True
+test,2025,pair_mlp,74,ALLIANZ,OMERS,5.55190372467041,False,True
+test,2025,pair_mlp,75,CDC,SOGECAP,5.537686824798584,False,True
+test,2025,pair_mlp,76,BLACKSTONE,WARBURG PINCUS,5.534305095672607,False,True
+test,2025,pair_mlp,77,MACQUARIE,WARBURG PINCUS,5.5056562423706055,False,True
+test,2025,pair_mlp,78,CARLYLE,CINVEN,5.499804973602295,False,True
+test,2025,pair_mlp,79,CINVEN,GOLDMAN SACHS,5.4573163986206055,False,True
+test,2025,pair_mlp,80,ALLIANZ,DALMORE,5.438889026641846,False,True
+test,2025,pair_mlp,81,MONTAGU,TA ASSOCIATES,5.423818588256836,False,True
+test,2025,pair_mlp,82,CLEARLAKE,FRANCISCO PARTNERS,5.406457424163818,False,True
+test,2025,pair_mlp,83,OMERS,PGGM,5.396488666534424,False,True
+test,2025,pair_mlp,84,EDF,ENGIE,5.378916263580322,False,True
+test,2025,pair_mlp,85,CPPIB,OMERS,5.371185302734375,False,True
+test,2025,pair_mlp,86,EDF,MITSUI,5.370932102203369,False,True
+test,2025,pair_mlp,87,BCI,OMERS,5.36530065536499,False,True
+test,2025,pair_mlp,88,GOLDMAN SACHS,PERMIRA,5.363307476043701,False,True
+test,2025,pair_mlp,89,GENSTAR,TA,5.357041358947754,False,True
+test,2025,pair_mlp,90,INEOS,SINOPEC,5.348643779754639,False,True
+test,2025,pair_mlp,91,KIA,OTPP,5.346109390258789,False,True
+test,2025,pair_mlp,92,BCI,PGGM,5.341071605682373,False,True
+test,2025,pair_mlp,93,CINVEN,PERMIRA,5.32806921005249,False,True
+test,2025,pair_mlp,94,OTPP,PGGM,5.321044445037842,False,True
+test,2025,pair_mlp,95,CLEARLAKE,INSIGHT,5.312950134277344,False,True
+test,2025,pair_mlp,96,DOW,MACQUARIE,5.307459354400635,False,True
+test,2025,pair_mlp,97,AIMCO,OTPP,5.298915863037109,False,True
+test,2025,pair_mlp,98,DV4,OMERS,5.295583724975586,False,True
+test,2025,pair_mlp,99,DANSKE BANK,DNB,5.278442859649658,False,True
+test,2025,pair_mlp,100,MITSUBISHI,MITSUBISHI ELECTRIC,5.274501323699951,False,True

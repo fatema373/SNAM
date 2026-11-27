@@ -1,0 +1,12 @@
+{
+  "metric_rows": 504,
+  "prediction_rows": 504000,
+  "checkpoint_loads": 168,
+  "replayed_scores": 5040,
+  "max_score_error": 1.430511474609375e-06,
+  "independently_reconstructed_policy_populations": true,
+  "all_exported_labels_and_metrics_verified": true,
+  "earlier_12_setting_metrics_reproduced": true,
+  "source_hashes_and_frozen_selection_verified": true,
+  "limitation": "Global top1000 completeness not independently rescored."
+}

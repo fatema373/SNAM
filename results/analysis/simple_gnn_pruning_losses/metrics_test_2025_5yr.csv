@@ -1,0 +1,4 @@
+full_candidates,positives,hits100,predictions100,precision100,recall100,first_hits100,repeat_hits100,hits500,predictions500,precision500,recall500,first_hits500,repeat_hits500,hits1000,predictions1000,precision1000,recall1000,first_hits1000,repeat_hits1000,phase,year,window,loss,policy,candidates,candidate_reduction,retained_positives,filter_recall,first_positives,first_retained
+99920316,184,0,100,0.0,0.0,0,0,1,500,0.002,0.005434782608695652,1,0,1,1000,0.001,0.005434782608695652,1,0,test,2025,5,bce,division_or_unknown,93964132,0.05960933910577304,153,0.8315217391304348,151,120
+99920316,184,0,100,0.0,0.0,0,0,2,500,0.004,0.010869565217391304,2,0,3,1000,0.003,0.016304347826086956,3,0,test,2025,5,weighted_bce,division_or_unknown,93964132,0.05960933910577304,153,0.8315217391304348,151,120
+99920316,184,0,100,0.0,0.0,0,0,0,500,0.0,0.0,0,0,0,1000,0.0,0.0,0,0,test,2025,5,focal,division_or_unknown,93964132,0.05960933910577304,153,0.8315217391304348,151,120

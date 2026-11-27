@@ -1,0 +1,17 @@
+{
+  "test_rows": 72,
+  "reference_rows": 18,
+  "forecast_years": [
+    2015,
+    2020,
+    2025
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "activity_checkpoints": 84,
+  "case_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "publication_sha256": "a373d053dec4c5daac56d6c793fbd96c6cf47118a08f92c097f7b722731d293d"
+}

@@ -1,0 +1,18 @@
+{
+  "Version 5 activity \u00d7 pairing": {
+    "validation_recall": 0.034482758620689655,
+    "validation_precision": 0.01444043321299639,
+    "validation_cutoff": -2.916674277932467,
+    "precision_floor": 0.0086,
+    "validation_correct": 4,
+    "validation_alerts": 277
+  },
+  "Version 6 activity \u00d7 pairing": {
+    "validation_recall": 0.3939393939393939,
+    "validation_precision": 0.06598984771573604,
+    "validation_cutoff": -2.1670951736574313,
+    "precision_floor": 0.05085,
+    "validation_correct": 13,
+    "validation_alerts": 197
+  }
+}

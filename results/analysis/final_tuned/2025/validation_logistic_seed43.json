@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 43,
+      "year": 2025,
+      "validation_year": 2024,
+      "threshold": -1.500955581665039,
+      "average_precision": 0.015337111598384384,
+      "candidates": 92677305,
+      "positives": 149,
+      "true_positive": 6,
+      "false_positive": 117,
+      "false_negative": 143,
+      "true_negative": 92677039,
+      "predicted_positive": 123,
+      "precision": 0.04878048780487805,
+      "recall": 0.040268456375838924,
+      "f1": 0.04411764705882353,
+      "roc_auc": 0.9397160690622393,
+      "ap_1to1_random": 0.9485814918557107,
+      "hist_roc_auc": 0.6577217028288216,
+      "hist_ap_1to1": 0.6620914677935672,
+      "hist_roc_first_time": 0.5867874650738678,
+      "hist_roc_repeat": 0.9070662961492656
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 43,
+      "year": 2025,
+      "validation_year": 2024,
+      "threshold": -1.3053226470947266,
+      "average_precision": 0.00951366768708984,
+      "candidates": 92677305,
+      "positives": 149,
+      "true_positive": 8,
+      "false_positive": 242,
+      "false_negative": 141,
+      "true_negative": 92676914,
+      "predicted_positive": 250,
+      "precision": 0.032,
+      "recall": 0.053691275167785234,
+      "f1": 0.040100250626566414,
+      "roc_auc": 0.9304132468648593,
+      "ap_1to1_random": 0.9376742722922082,
+      "hist_roc_auc": 0.7045685452751482,
+      "hist_ap_1to1": 0.6902910143003439,
+      "hist_roc_first_time": 0.6504709799394335,
+      "hist_roc_repeat": 0.8947296840309941
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -1.500955581665039,
+    "logistic_c001": -1.3053226470947266
+  },
+  "activity_source": "gnn",
+  "training_target_years": [
+    1998,
+    2023
+  ],
+  "drift": 0.0,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

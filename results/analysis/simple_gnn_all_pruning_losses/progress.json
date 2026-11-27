@@ -1,0 +1,12 @@
+{
+  "stage": "complete",
+  "seconds": 859.7,
+  "selection": {
+    "window": 1,
+    "policy": "section",
+    "loss": "focal",
+    "hits100": 10,
+    "hits1000": 35,
+    "rule": "validation hits100,hits1000,smaller window,policy name,loss name"
+  }
+}

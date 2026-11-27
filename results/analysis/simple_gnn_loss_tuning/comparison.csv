@@ -1,0 +1,6 @@
+setting,loss,parameters,validation_hits100,test_hits100,precision100,recall100,correct_2025,test_hits1000
+Plain BCE control,bce,BCE positive weight=1,0,1,0.0033333333333333,0.0019493177387914,0,2
+Fixed weighted BCE,weighted_bce,BCE positive weight=5,8,8,0.0266666666666666,0.0155945419103313,2,22
+Tuned weighted BCE,weighted_w50,BCE positive weight=50,10,7,0.0233333333333333,0.0136452241715399,2,17
+Fixed focal,focal,"focal alpha=0.25, gamma=1",10,5,0.0166666666666666,0.0097465886939571,1,20
+Tuned focal,focal_a0.75_g1,"focal alpha=0.75, gamma=1",11,6,0.02,0.0116959064327485,2,21

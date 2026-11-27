@@ -1,0 +1,25 @@
+year,task,company_a,company_b,observed,case_ids,candidate_filing_date,url,metadata_target,metadata_acquirer
+2014,repeat,KOCH INDUSTRIES,MOLEX,False,,2013-09-09,https://www.sec.gov/Archives/edgar/data/67472/000119312513360606/d595454dex21.htm,Molex Inc.,"Koch Industries, Inc."
+2014,repeat,ABB,POWER-ONE,False,,2013-04-22,https://www.sec.gov/Archives/edgar/data/1042825/000110465913031349/a13-10532_1ex2d1.htm,"Power-One, Inc.",ABB Ltd.
+2014,repeat,LIFE TECHNOLOGIES,THERMO FISHER SCIENTIFIC,False,,2013-04-16,https://www.sec.gov/Archives/edgar/data/97745/000119312513157062/d522287dex21.htm,Life Technologies Corp.,Thermo Fisher Scientific Inc.
+2015,repeat,ABBVIE,SHIRE,False,,2014-07-18,https://www.sec.gov/Archives/edgar/data/1551152/000110465914052136/a14-15821_12ex2d2.htm,Shire Plc,AbbVie Inc.
+2015,first_time,AT & T,DIRECTV,False,,2014-05-19,https://www.sec.gov/Archives/edgar/data/732717/000119312514203709/d729946dex101.htm,DIRECTV,"AT&T, Inc."
+2019,repeat,HARRIS,L3 TECHNOLOGIES,False,,2018-10-15,https://www.sec.gov/Archives/edgar/data/1039101/000114036118040659/ex2_1.htm,"L3 Technologies, Inc.",Harris Corp.
+2019,repeat,A SCHULMAN,LYONDELLBASELL INDUSTRIES,False,,2018-02-15,https://www.sec.gov/Archives/edgar/data/87565/000119312518047369/d437735dex21.htm,"A. Schulman, Inc.",LyondellBasell Industries NV
+2019,repeat,ARYSTA LIFESCIENCE,UPL,False,,2018-07-20,https://www.sec.gov/Archives/edgar/data/1590714/000119312518221942/d563563dex21.htm,Arysta LifeScience Inc.,UPL Corporation Ltd.
+2019,repeat,BROADCOM,CA,False,,2018-07-12,https://www.sec.gov/Archives/edgar/data/356028/000119312518216426/d870637dex21.htm,"CA, Inc.",Broadcom Inc.
+2019,repeat,FEDERAL-MOGUL,TENNECO,False,,2018-04-10,https://www.sec.gov/Archives/edgar/data/1024725/000119312518112247/d426168dex21.htm,Federal-Mogul LLC,Tenneco Inc.
+2019,repeat,ALERIS,NOVELIS,False,,2018-07-26,https://www.sec.gov/Archives/edgar/data/1304280/000130428018000031/nvl-8xkxexh21mergeragreeme.htm,Aleris Corp.,Novelis Inc.
+2019,repeat,CONVERGYS,SYNNEX,False,,2018-06-29,https://www.sec.gov/Archives/edgar/data/1177394/000117739418000044/exhibit201d.htm,Convergys Corp.,SYNNEX Corp.
+2020,repeat,ABBVIE,ALLERGAN,False,,2019-06-25,https://www.sec.gov/Archives/edgar/data/1551152/000110465919037446/a19-12093_1ex2d1.htm,Allergan Plc,AbbVie Inc.
+2020,repeat,OMNOVA SOLUTIONS,SYNTHOMER,False,,2019-07-03,https://www.sec.gov/Archives/edgar/data/1090061/000109006119000037/mergeragreement.htm,OMNOVA Solutions Inc.,Synthomer Plc
+2020,repeat,FITBIT,GOOGLE,False,,2019-11-01,https://www.sec.gov/Archives/edgar/data/1447599/000162828019013022/exhibit21-8kmergeragre.htm,"Fitbit, Inc.",Google LLC
+2020,repeat,MYLAN,UPJOHN,False,,2019-07-29,https://www.sec.gov/Archives/edgar/data/1623613/000119312519205031/d775236dex21.htm,Mylan NV,Upjohn Inc.
+2020,first_time,CBS,VIACOM,False,,2019-08-19,https://www.sec.gov/Archives/edgar/data/813828/000119312519224512/d793095dex21.htm,Viacom Inc.,CBS Corp.
+2020,repeat,LORD,PARKER-HANNIFIN,False,,2019-04-29,https://www.sec.gov/Archives/edgar/data/76334/000095015719000495/ex2-1.htm,LORD Corp.,Parker-Hannifin Corp.
+2024,first_time,CISCO SYSTEMS,SPLUNK,False,,2023-09-21,https://www.sec.gov/Archives/edgar/data/858877/000119312523239165/d464532dex21.htm,Splunk Inc.,"Cisco Systems, Inc."
+2024,repeat,BUNGE,VITERRA,False,,2023-06-15,https://www.sec.gov/Archives/edgar/data/1144519/000110465923071337/tm2318462d3_ex2-1.htm,Viterra Ltd.,Bunge Ltd.
+2024,repeat,PFIZER,SEAGEN,False,,2023-03-13,https://www.sec.gov/Archives/edgar/data/78003/000119312523068538/d408093dex21.htm,Seagen Inc.,Pfizer Inc.
+2025,repeat,INFINERA,NOKIA,False,,2024-06-28,https://www.sec.gov/Archives/edgar/data/1138639/000119312524171411/d839163dex21.htm,Infinera Corp.,Nokia Corp.
+2025,repeat,ANSYS,SYNOPSYS,False,,2024-01-16,https://www.sec.gov/Archives/edgar/data/1013462/000119312524008112/d706106dex21.htm,"Ansys, Inc.","Synopsys, Inc."
+2025,repeat,KELLANOVA,MARS,False,,2024-08-14,https://www.sec.gov/Archives/edgar/data/55067/000119312524200233/d884455dex21.htm,Kellanova,"Mars, Inc."

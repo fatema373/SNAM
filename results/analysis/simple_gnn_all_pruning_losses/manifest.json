@@ -1,0 +1,87 @@
+{
+  "architecture": "simple_2layer_GCN_GRUCell_symmetric_MLP",
+  "pair_features": 0,
+  "windows": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "policies": [
+    "none",
+    "section",
+    "division",
+    "class",
+    "jaccard_025",
+    "division_or_unknown",
+    "division_or_repeat"
+  ],
+  "losses": {
+    "bce": {
+      "pos_weight": 1.0
+    },
+    "weighted_bce": {
+      "pos_weight": 5.0
+    },
+    "focal": {
+      "alpha": 0.25,
+      "gamma": 1.0
+    }
+  },
+  "seed": 42,
+  "epochs": 20,
+  "hidden": 16,
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "weight_decay": 0.0001,
+  "threads_per_fit": 2,
+  "workers": 3,
+  "development_targets": [
+    1991,
+    2019
+  ],
+  "validation_years": [
+    2020,
+    2021,
+    2022
+  ],
+  "final_targets": [
+    1991,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "final_refit": "fixed through2022",
+  "selection": {
+    "window": 1,
+    "policy": "section",
+    "loss": "focal",
+    "hits100": 10,
+    "hits1000": 35,
+    "rule": "validation hits100,hits1000,smaller window,policy name,loss name"
+  },
+  "sha256": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "notebooks/temporal_graph_full_history.ipynb": "04021003a94b080e4edd4d1c2a8f71a64d884bbb5af018ad6cfb4902b75b6369",
+    "src/simple_gnn_pruning_losses.py": "b76581b05d5a3a816088b30fe3c87f1165ebedb06e30b327efd9f87a626859f0",
+    "src/simple_gnn_all_pruning_losses.py": "f2800f2afd93619e1a45461615d5b169e873174cbd9773063ab5458e1fd0ecbe",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5",
+    "src/build_sector_graph.py": "a42dc664b8266bc97f9b5e423f25c545e332ee10da7428f6bce134bef7ebb4ff"
+  },
+  "prior_manifest_sha256": "d422d05096481edb5803cb366fcc22ad2388d9bc0a69d918c5d85eead8e56a93",
+  "fitted_models": 144,
+  "reused_models": 24,
+  "seconds": 859.6884129047394,
+  "loss_tuning": false,
+  "limitations": [
+    "Single seed and fixed loss settings",
+    "Reused evaluation years: exploratory",
+    "Case sectors are not verified company industries",
+    "Unknown future companies excluded",
+    "Mixed NACE revisions not harmonized",
+    "No2026 forecast"
+  ]
+}

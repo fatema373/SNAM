@@ -1,0 +1,59 @@
+{
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "source_sha256": {
+    "src/temporal_residual.py": "7fce566f53fa8b3940d69c90aa839590ac9462f791579fa0fe7288b4448ba5d1",
+    "src/temporal_residual_experiment.py": "5e56f415af5f62e607666a5948fd60a5dec99040c5119ce7ac5a9f75570aa7d1",
+    "src/literature_winners.py": "dd45e6cf5ad7e5eebc75935ad6ee52fd25dfeac365b33231fdef73ddaab2f0be",
+    "src/sector_pruning.py": "10cdf1ffc009bb21c30c394fc2958e48e2a071debe9a7175f1b22a66597691c5"
+  },
+  "task": "First-time co-participation among historically known companies",
+  "models": {
+    "logistic": "Logistic Regression",
+    "feature": "Feature-only Neural Network",
+    "graph": "Temporal Graph Neural Network with pair features",
+    "feature_correction": "Logistic Regression plus feature-only correction",
+    "node_correction": "Logistic Regression plus company-history correction",
+    "graph_correction": "Logistic Regression plus temporal graph correction"
+  },
+  "training_first_year": 1991,
+  "development_last_year": 2019,
+  "final_last_year": 2022,
+  "validation": [
+    2020,
+    2021,
+    2022
+  ],
+  "test": [
+    2023,
+    2024,
+    2025
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "hidden": 32,
+  "epochs": 50,
+  "history_choices": [
+    3,
+    5
+  ],
+  "correction_weights": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "negative_sample": "five uniform plus five harder negatives per retained positive; uniform fallback",
+  "learning_rate": 0.001,
+  "weight_decay": 0.001,
+  "correction_penalty": 0.01,
+  "candidate_pool": "All three-year-active pairs, excluding all historically linked pairs",
+  "pair_features": 11,
+  "limitations": [
+    "Test years previously reused: exploratory findings.",
+    "No independent company industries or future unseen-company prediction.",
+    "Annual frozen-origin snapshots; not a reproduction of continuous-time event models."
+  ]
+}

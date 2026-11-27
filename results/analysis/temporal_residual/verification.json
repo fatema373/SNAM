@@ -1,0 +1,101 @@
+{
+  "metric_rows": 126,
+  "prediction_rows": 12600,
+  "shared_pools": true,
+  "labels_replayed": true,
+  "data_unchanged": true,
+  "chronological_offsets": true,
+  "frozen_validation_reproduced": true,
+  "reload_checks": [
+    {
+      "kind": "logistic",
+      "seed": 42,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "feature",
+      "seed": 42,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "graph",
+      "seed": 42,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "feature_correction",
+      "seed": 42,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "node_correction",
+      "seed": 42,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "graph_correction",
+      "seed": 42,
+      "maximum_difference": 8.881784197001252e-16
+    },
+    {
+      "kind": "logistic",
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "feature",
+      "seed": 43,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "graph",
+      "seed": 43,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "feature_correction",
+      "seed": 43,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "node_correction",
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "graph_correction",
+      "seed": 43,
+      "maximum_difference": 8.881784197001252e-16
+    },
+    {
+      "kind": "logistic",
+      "seed": 44,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "feature",
+      "seed": 44,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "graph",
+      "seed": 44,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "feature_correction",
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "node_correction",
+      "seed": 44,
+      "maximum_difference": 4.440892098500626e-16
+    },
+    {
+      "kind": "graph_correction",
+      "seed": 44,
+      "maximum_difference": 4.440892098500626e-16
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+config,hits100,hits500
+pair_memory,22,42
+pair_mlp,21,75
+sector_graph_3yr,21,67
+previous_graph_3yr,20,63
+logistic,20,44

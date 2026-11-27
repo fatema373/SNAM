@@ -1,0 +1,51 @@
+{
+  "evaluations": 81,
+  "checkpoints_reloaded": 15,
+  "runs": [
+    {
+      "year": 2015,
+      "seed": 42,
+      "metrics": 9
+    },
+    {
+      "year": 2015,
+      "seed": 43,
+      "metrics": 9
+    },
+    {
+      "year": 2015,
+      "seed": 44,
+      "metrics": 9
+    },
+    {
+      "year": 2020,
+      "seed": 42,
+      "metrics": 9
+    },
+    {
+      "year": 2020,
+      "seed": 43,
+      "metrics": 9
+    },
+    {
+      "year": 2020,
+      "seed": 44,
+      "metrics": 9
+    },
+    {
+      "year": 2025,
+      "seed": 42,
+      "metrics": 9
+    },
+    {
+      "year": 2025,
+      "seed": 43,
+      "metrics": 9
+    },
+    {
+      "year": 2025,
+      "seed": 44,
+      "metrics": 9
+    }
+  ]
+}

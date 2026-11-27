@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c1e5",
+      "family": "logistic",
+      "seed": 43,
+      "year": 2020,
+      "validation_year": 2019,
+      "threshold": -4.003928184509277,
+      "average_precision": 0.029598252455827367,
+      "candidates": 59672350,
+      "positives": 203,
+      "true_positive": 20,
+      "false_positive": 205,
+      "false_negative": 183,
+      "true_negative": 59671942,
+      "predicted_positive": 225,
+      "precision": 0.08888888888888889,
+      "recall": 0.09852216748768473,
+      "f1": 0.09345794392523364,
+      "roc_auc": 0.9459828785228644,
+      "ap_1to1_random": 0.9533225643416795,
+      "hist_roc_auc": 0.4642294304633062,
+      "hist_ap_1to1": 0.563867859898193,
+      "hist_roc_first_time": 0.31717962741157957,
+      "hist_roc_repeat": 0.9024955101468837
+    },
+    {
+      "config": "logistic_c1e6",
+      "family": "logistic",
+      "seed": 43,
+      "year": 2020,
+      "validation_year": 2019,
+      "threshold": -4.502474784851074,
+      "average_precision": 0.02982462442371983,
+      "candidates": 59672350,
+      "positives": 203,
+      "true_positive": 20,
+      "false_positive": 197,
+      "false_negative": 183,
+      "true_negative": 59671950,
+      "predicted_positive": 217,
+      "precision": 0.09216589861751152,
+      "recall": 0.09852216748768473,
+      "f1": 0.09523809523809523,
+      "roc_auc": 0.9457622549666047,
+      "ap_1to1_random": 0.9528521484670607,
+      "hist_roc_auc": 0.45967237102048664,
+      "hist_ap_1to1": 0.562704379700024,
+      "hist_roc_first_time": 0.3114107266002131,
+      "hist_roc_repeat": 0.9015502132142431
+    }
+  ],
+  "thresholds": {
+    "logistic_c1e5": -4.003928184509277,
+    "logistic_c1e6": -4.502474784851074
+  },
+  "activity_source": "pmp",
+  "training_target_years": [
+    1998,
+    2018
+  ],
+  "drift": 0.0,
+  "settings": {
+    "logistic": {
+      "logistic_c1e5": 1e-05,
+      "logistic_c1e6": 1e-06
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

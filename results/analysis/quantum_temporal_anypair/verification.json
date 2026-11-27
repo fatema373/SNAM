@@ -1,0 +1,34 @@
+{
+  "evaluated_rows": 162,
+  "policy_rows": 162,
+  "selections": {
+    "2015": {
+      "f1": "classical_3yr_ap",
+      "ap": "features_ap",
+      "activity": "pmp"
+    },
+    "2020": {
+      "f1": "quantum_7yr_ap",
+      "ap": "quantum_7yr_ap",
+      "activity": "pmp"
+    },
+    "2025": {
+      "f1": "graph_7yr_ap",
+      "ap": "graph_7yr_ap",
+      "activity": "gnn"
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reference": {
+    "model": "November Temporal Graph Neural Network (reference)",
+    "average_precision": 0.004635948806581595,
+    "precision": 0.05408935719374392,
+    "recall": 0.02034428794992175,
+    "f1": 0.029544745528329256
+  },
+  "candidates_per_seed": 204627573
+}

@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "data/processed/cases_clean.parquet": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+    "../case-data-M.json": "9d5b09b8e7bcff20d7c2e87d19c4c41e2283382504af4a05774a420c7949fb5d",
+    "results/analysis/recall_research/reference_replay.csv": "dec702fb72d74a7db5703072ebccbd4362aa890d428639165b2deb93d35b1f99",
+    "results/analysis/recall_research/registry_date_sensitivity.csv": "7e2922f29377faabce2c2bcc5166557e589e01155e770a6e7ef9b752b2c09044",
+    "results/analysis/recall_research/cma_coverage.csv": "7c82dba0ae2cd5080047e2925e730f1b52cea0a7cb23f3bba693747b2bb672cf",
+    "results/analysis/recall_research/edgar_coverage.csv": "d9b94ab59f4fb6fa0d61f4431ab0b58b4b78030a3fb7d7750f72419591880507"
+  },
+  "threshold_replay_rows": 27
+}

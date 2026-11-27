@@ -1,0 +1,12 @@
+{
+  "stage": "complete",
+  "elapsed_seconds": 635.4,
+  "selection": {
+    "window": 1,
+    "loss": "focal",
+    "policy": "division_or_unknown",
+    "hits100": 9,
+    "hits1000": 29,
+    "rule": "pooled validation hits100, hits1000, smaller window, alphabetical loss"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "validation_settings": 13,
+  "test_settings": 3,
+  "metric_rows": 48,
+  "prediction_rows": 48000,
+  "checkpoint_loads": 16,
+  "replayed_scores": 480,
+  "max_score_error": 7.152557375267321e-07,
+  "all_labels_and_ranking_metrics_verified": true,
+  "validation_only_choices_verified": true,
+  "populations_match_independently_audited_full_sweep": true,
+  "limitation": "Global top1000 completeness not independently rescored."
+}

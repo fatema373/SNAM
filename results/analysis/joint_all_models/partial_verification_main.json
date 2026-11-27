@@ -1,0 +1,323 @@
+{
+  "evaluations": 72,
+  "metric_rows": 216,
+  "verified_origins": [
+    2015,
+    2020,
+    2025
+  ],
+  "verified_models": [
+    "logistic",
+    "feature",
+    "temporal",
+    "temporal_two",
+    "text_graph"
+  ],
+  "known_company_coverage": [
+    {
+      "year": 2015,
+      "known_companies": 8809,
+      "all_observed_future_pairs": 799,
+      "known_company_positive_pairs": 102,
+      "first_time_positive_pairs": 88,
+      "repeated_positive_pairs": 14,
+      "pairs_involving_unseen_companies": 697
+    },
+    {
+      "year": 2020,
+      "known_companies": 11482,
+      "all_observed_future_pairs": 847,
+      "known_company_positive_pairs": 140,
+      "first_time_positive_pairs": 106,
+      "repeated_positive_pairs": 34,
+      "pairs_involving_unseen_companies": 707
+    },
+    {
+      "year": 2025,
+      "known_companies": 14137,
+      "all_observed_future_pairs": 896,
+      "known_company_positive_pairs": 184,
+      "first_time_positive_pairs": 151,
+      "repeated_positive_pairs": 33,
+      "pairs_involving_unseen_companies": 712
+    }
+  ],
+  "exact_identity_grid": true,
+  "full_populations": true,
+  "labels_and_case_assignments": true,
+  "frozen_validation_choices": true,
+  "training_rows_match": true,
+  "final_model_reload_checks": [
+    {
+      "kind": "feature",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "kind": "feature",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 4.76837158203125e-07
+    },
+    {
+      "kind": "feature",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 4.76837158203125e-07
+    },
+    {
+      "kind": "logistic",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2015,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2015,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2015,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "feature",
+      "year": 2020,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "feature",
+      "year": 2020,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "feature",
+      "year": 2020,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2020,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2020,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2020,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2020,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2020,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2020,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2020,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2020,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2020,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2020,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2020,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "text_graph",
+      "year": 2020,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "feature",
+      "year": 2025,
+      "seed": 42,
+      "maximum_difference": 1.4901161193847656e-08
+    },
+    {
+      "kind": "feature",
+      "year": 2025,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "feature",
+      "year": 2025,
+      "seed": 44,
+      "maximum_difference": 1.9073486328125e-06
+    },
+    {
+      "kind": "logistic",
+      "year": 2025,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2025,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "logistic",
+      "year": 2025,
+      "seed": 44,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2025,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2025,
+      "seed": 43,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal",
+      "year": 2025,
+      "seed": 44,
+      "maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2025,
+      "seed": 42,
+      "maximum_difference": 0.0
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2025,
+      "seed": 43,
+      "maximum_difference": 2.9802322387695312e-08
+    },
+    {
+      "kind": "temporal_two",
+      "year": 2025,
+      "seed": 44,
+      "maximum_difference": 9.5367431640625e-07
+    },
+    {
+      "kind": "text_graph",
+      "year": 2025,
+      "seed": 42,
+      "maximum_difference": 1.4901161193847656e-08
+    },
+    {
+      "kind": "text_graph",
+      "year": 2025,
+      "seed": 43,
+      "maximum_difference": 2.9802322387695312e-08
+    },
+    {
+      "kind": "text_graph",
+      "year": 2025,
+      "seed": 44,
+      "maximum_difference": 2.9802322387695312e-08
+    }
+  ],
+  "transformer_exact_cache_checks": []
+}

@@ -1,0 +1,3 @@
+phase,task,model,kind,seeds,correct_top100_mean,correct_top100_min,correct_top100_max,precision_top100,recall_top100,correct_top500_mean,correct_top1000_mean,positives,positives_in_scope,scored_candidates,average_precision_in_scope,coverage_adjusted_average_precision
+validation,any_pair,Logistic Regression with historical pair features,logistic,1,20.0,20,20,0.06666666666666667,0.0338409475465313,46.0,67.0,591,391,8368886,0.023738084323640357,0.015881007253469952
+validation,first_time,Logistic Regression with historical pair features,logistic,1,7.0,7,7,0.023333333333333334,0.016587677725118485,22.0,27.0,422,222,8315374,0.013916898243439344,0.007847387626550097

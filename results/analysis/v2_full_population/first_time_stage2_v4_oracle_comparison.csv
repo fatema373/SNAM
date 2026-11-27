@@ -1,0 +1,37 @@
+config,year,role,oracle_ap
+"v3 (34 features, 120 trees)",2012,validation,0.015773420289529216
+"v3 (34 features, 120 trees)",2013,validation,0.02042973776361175
+"v3 (34 features, 120 trees)",2014,validation,0.010955617229881337
+"v3 (34 features, 120 trees)",2017,validation,0.020948643342136645
+"v3 (34 features, 120 trees)",2018,validation,0.013616357979637476
+"v3 (34 features, 120 trees)",2019,validation,0.00781492430760275
+"v3 (34 features, 120 trees)",2022,validation,0.02297218987558917
+"v3 (34 features, 120 trees)",2023,validation,0.008415460704534286
+"v3 (34 features, 120 trees)",2024,validation,0.014246689916483589
+"v3 (34 features, 120 trees)",2015,test,0.018066280363503773
+"v3 (34 features, 120 trees)",2020,test,0.010978848700989816
+"v3 (34 features, 120 trees)",2025,test,0.020409356632954696
+"v4 (44 features, 120 trees)",2012,validation,0.017212252648782234
+"v4 (44 features, 120 trees)",2013,validation,0.015862059331401387
+"v4 (44 features, 120 trees)",2014,validation,0.020050057590142074
+"v4 (44 features, 120 trees)",2017,validation,0.0249252274884976
+"v4 (44 features, 120 trees)",2018,validation,0.01749174448149622
+"v4 (44 features, 120 trees)",2019,validation,0.008710203111745736
+"v4 (44 features, 120 trees)",2022,validation,0.040456745307797456
+"v4 (44 features, 120 trees)",2023,validation,0.008481172668595709
+"v4 (44 features, 120 trees)",2024,validation,0.020868459101823767
+"v4 (44 features, 120 trees)",2015,test,0.020933977515092236
+"v4 (44 features, 120 trees)",2020,test,0.02022207453418137
+"v4 (44 features, 120 trees)",2025,test,0.025624332804587893
+"v4 (44 features, 400 trees, slower)",2012,validation,0.029116916636114078
+"v4 (44 features, 400 trees, slower)",2013,validation,0.018204910075963004
+"v4 (44 features, 400 trees, slower)",2014,validation,0.017629622816759404
+"v4 (44 features, 400 trees, slower)",2017,validation,0.0339639163693506
+"v4 (44 features, 400 trees, slower)",2018,validation,0.018194386211451165
+"v4 (44 features, 400 trees, slower)",2019,validation,0.009783768098188919
+"v4 (44 features, 400 trees, slower)",2022,validation,0.03127171166894598
+"v4 (44 features, 400 trees, slower)",2023,validation,0.00816418791446303
+"v4 (44 features, 400 trees, slower)",2024,validation,0.015539087605213645
+"v4 (44 features, 400 trees, slower)",2015,test,0.05277180089364272
+"v4 (44 features, 400 trees, slower)",2020,test,0.014800665480811923
+"v4 (44 features, 400 trees, slower)",2025,test,0.018932307357594907

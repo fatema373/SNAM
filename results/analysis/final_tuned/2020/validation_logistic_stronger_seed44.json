@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c00001",
+      "family": "logistic",
+      "seed": 44,
+      "year": 2020,
+      "validation_year": 2019,
+      "threshold": -2.705465078353882,
+      "average_precision": 0.03014816143956301,
+      "candidates": 59672350,
+      "positives": 203,
+      "true_positive": 19,
+      "false_positive": 178,
+      "false_negative": 184,
+      "true_negative": 59671969,
+      "predicted_positive": 197,
+      "precision": 0.09644670050761421,
+      "recall": 0.09359605911330049,
+      "f1": 0.095,
+      "roc_auc": 0.9466275090518234,
+      "ap_1to1_random": 0.9527865515400898,
+      "hist_roc_auc": 0.5282960161553871,
+      "hist_ap_1to1": 0.6024886139033986,
+      "hist_roc_first_time": 0.4012388680465505,
+      "hist_roc_repeat": 0.9069761438523124
+    }
+  ],
+  "thresholds": {
+    "logistic_c00001": -2.705465078353882
+  },
+  "activity_source": "pmp",
+  "training_target_years": [
+    1998,
+    2018
+  ],
+  "drift": 0.0,
+  "settings": {
+    "logistic": {
+      "logistic_c00001": 0.0001
+    },
+    "limit": null
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

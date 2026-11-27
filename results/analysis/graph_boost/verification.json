@@ -1,0 +1,49 @@
+{
+  "evaluated_rows": 243,
+  "selections": {
+    "2015": {
+      "f1": "features_pairwise",
+      "ap": "graph_10yr_ap",
+      "activity": "pmp"
+    },
+    "2020": {
+      "f1": "features_pairwise",
+      "ap": "ensemble_top3",
+      "activity": "pmp"
+    },
+    "2025": {
+      "f1": "features_pairwise_spectral",
+      "ap": "features_pairwise_spectral",
+      "activity": "gnn"
+    }
+  },
+  "top3_members": {
+    "2015": [
+      "graph_10yr_ap",
+      "features_pairwise",
+      "graph_7yr_ap_spectral"
+    ],
+    "2020": [
+      "graph_7yr_ap_spectral",
+      "features_pairwise_spectral",
+      "graph_10yr_ap"
+    ],
+    "2025": [
+      "features_pairwise_spectral",
+      "features_pairwise",
+      "graph_7yr_ap_spectral_wide"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reference": {
+    "model": "November Temporal Graph Neural Network (reference)",
+    "average_precision": 0.004635948806581595,
+    "precision": 0.05408935719374392,
+    "recall": 0.02034428794992175,
+    "f1": 0.029544745528329256
+  }
+}

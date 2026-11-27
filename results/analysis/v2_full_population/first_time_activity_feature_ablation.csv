@@ -1,0 +1,37 @@
+model,setting,year,pair_ap,auc
+lr,all 42 features,2015,0.0005118462102238835,0.8202478212382801
+lr,all 42 features,2020,0.00042767077367944826,0.8424409511144884
+lr,all 42 features,2025,0.0008392291710915148,0.8327712763973387
+lr,"without one-hop graph (degree, partners' activity)",2015,0.0004410008000483234,0.8158132666969559
+lr,"without one-hop graph (degree, partners' activity)",2020,0.00038629772842797616,0.8443287740628166
+lr,"without one-hop graph (degree, partners' activity)",2025,0.0007465130133698328,0.8313033124647855
+lr,"without sector (profile shares, heat)",2015,0.00052231257460251,0.8245318243773492
+lr,"without sector (profile shares, heat)",2020,0.0004670284985819745,0.8476154065349545
+lr,"without sector (profile shares, heat)",2025,0.000813580700079621,0.8346341329344162
+lr,without role proxy (first-listed share),2015,0.0004224979827610618,0.8073654537193837
+lr,without role proxy (first-listed share),2020,0.0004049750283597273,0.8309636208206687
+lr,without role proxy (first-listed share),2025,0.0011358785222275905,0.8197479676233217
+lr,"without case complexity (phase 2/remedies/simplified, size)",2015,0.00047359631767103874,0.815306059229276
+lr,"without case complexity (phase 2/remedies/simplified, size)",2020,0.00041349918785747736,0.8432277418946302
+lr,"without case complexity (phase 2/remedies/simplified, size)",2025,0.0008570928684116473,0.8327773622391186
+lr,"without recent-activity counts (1/2/3/5/10y, ratio)",2015,0.00044986336908927666,0.8240018999628268
+lr,"without recent-activity counts (1/2/3/5/10y, ratio)",2020,0.00044017877223165503,0.8432043123100303
+lr,"without recent-activity counts (1/2/3/5/10y, ratio)",2025,0.0009680827185031427,0.832265758894654
+trees,all 42 features,2015,0.00046341614725377284,0.8242051133782166
+trees,all 42 features,2020,0.0004435440487720798,0.8457978723404256
+trees,all 42 features,2025,0.0015982963256162832,0.8315822795992768
+trees,"without one-hop graph (degree, partners' activity)",2015,0.0004798773409253626,0.8211298583288589
+trees,"without one-hop graph (degree, partners' activity)",2020,0.0004510503977668581,0.8456060030395137
+trees,"without one-hop graph (degree, partners' activity)",2025,0.0014593062667491925,0.8302424128203165
+trees,"without sector (profile shares, heat)",2015,0.00038670260176583573,0.8213014745363677
+trees,"without sector (profile shares, heat)",2020,0.0004944387738941173,0.8467809650455927
+trees,"without sector (profile shares, heat)",2025,0.0016248948233868329,0.8322913783253727
+trees,without role proxy (first-listed share),2015,0.0004301551524572778,0.8062428235099748
+trees,without role proxy (first-listed share),2020,0.0003959354322197781,0.8350413183890577
+trees,without role proxy (first-listed share),2025,0.0014386693907811015,0.8169742961527664
+trees,"without case complexity (phase 2/remedies/simplified, size)",2015,0.00043109730597418964,0.8228683243153938
+trees,"without case complexity (phase 2/remedies/simplified, size)",2020,0.0004174231865032835,0.8446278178824722
+trees,"without case complexity (phase 2/remedies/simplified, size)",2025,0.0017986056559960305,0.8311478290231832
+trees,"without recent-activity counts (1/2/3/5/10y, ratio)",2015,0.0004240248308523873,0.8228191731031349
+trees,"without recent-activity counts (1/2/3/5/10y, ratio)",2020,0.0005332826251664287,0.8458600873860183
+trees,"without recent-activity counts (1/2/3/5/10y, ratio)",2025,0.003006337642458512,0.8316414693185232
