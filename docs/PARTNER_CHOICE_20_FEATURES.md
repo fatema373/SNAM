@@ -4,6 +4,8 @@ The task is to predict whether two companies already known at the start of a yea
 
 ## How a score is made
 
+![Architecture of the 20-feature Partner-Choice Temporal Graph Neural Network, from annual merger graphs and company memory to a 2025 pair prediction](figures/partner-choice-20-features.svg)
+
 1. **Read the history.** Build a company–case–sector graph for each year from 1990 through the year before prediction. Companies connect to the cases they appeared in, and cases connect to their sector divisions. Sparse mean aggregation passes messages along company → case → sector → case → company. A 32-dimensional gated recurrent unit carries a state for each company forward through the annual graphs.
 2. **Estimate company activity.** A rolling activity model scores each known company's chance of appearing in a case. The activity head adds a learned correction from the company state. A second head estimates the company's tendency to have a partner.
 3. **Score the pairing.** The decoder joins the 20 standardized pair inputs with the 32 elementwise products and 32 absolute differences of the company states. It maps the resulting 84 inputs through a 32-unit hidden layer with a rectified linear activation to get a compatibility score. Products, absolute differences and pair features are symmetric in the two companies.

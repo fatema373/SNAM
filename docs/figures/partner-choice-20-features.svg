@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 1365" width="1540" height="1365" role="img" aria-labelledby="title description">
+  <title id="title">Partner-Choice Temporal Graph Neural Network with 20 pair features</title>
+  <desc id="description">Historical EU merger records feed a company activity graph, an annual company–case–sector graph, and 20 pair features. The annual graph passes messages in four steps and sends 32 learned numbers per company to the Gated Recurrent Unit. Three scoring branches produce a pair score. The 2025 example predicts no joint case for Deutsche Bank and SAP.</desc>
+  <rect width="1540" height="1365" fill="#FFFFFF" />
+  <text x="30" y="62.5" fill="#142f40" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Partner-Choice Temporal Graph Neural Network</text>
+  <text x="32" y="101" fill="#395363" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400">20 pair features   ·   Will two companies appear in the same EU merger case in 2025?</text>
+  <rect x="386" y="130" width="768" height="136" rx="11" fill="#F4F7F9" stroke="#627c8b" stroke-width="1" />
+  <text x="770" y="157.5" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Input data  ·  Two real records from 2000</text>
+  <text x="463" y="193.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Case ID</text>
+  <rect x="407" y="203" width="112" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="463" y="220.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">M.2027</text>
+  <rect x="407" y="230" width="112" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="463" y="247.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">M.2006</text>
+  <text x="598.5" y="193.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Date</text>
+  <rect x="526" y="203" width="145" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="598.5" y="220.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">09 Jun 2000</text>
+  <rect x="526" y="230" width="145" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="598.5" y="247.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">26 May 2000</text>
+  <text x="833" y="193.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Participating companies</text>
+  <rect x="678" y="203" width="310" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="833" y="220.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Deutsche Bank  /  SAP</text>
+  <rect x="678" y="230" width="310" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="833" y="247.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Enron  /  MG</text>
+  <text x="1062.5" y="193.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Sector</text>
+  <rect x="994" y="203" width="137" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="1062.5" y="220.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">G.46</text>
+  <rect x="994" y="230" width="137" height="24" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="1062.5" y="247.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">G.46</text>
+  <rect x="27" y="318" width="315" height="318" rx="11" fill="#F3F9FC" stroke="#627c8b" stroke-width="1" />
+  <text x="184.5" y="348" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Historical company graph</text>
+  <rect x="370" y="318" width="800" height="318" rx="11" fill="#F2F9F5" stroke="#627c8b" stroke-width="1" />
+  <text x="770" y="348" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Annual company–case–sector graph</text>
+  <rect x="1198" y="318" width="315" height="318" rx="11" fill="#FCF8EE" stroke="#627c8b" stroke-width="1" />
+  <text x="1355.5" y="348" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Historical pair features</text>
+  <polyline points="470.5,266 470.5,288 184.5,288 184.5,318" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="184.5,318 180.5,309 188.5,309" fill="#627c8b" />
+  <polyline points="770,266 770,318" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="770,318 766,309 774,309" fill="#627c8b" />
+  <polyline points="1069.5,266 1069.5,288 1355.5,288 1355.5,318" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="1355.5,318 1351.5,309 1359.5,309" fill="#627c8b" />
+  <text x="184.5" y="374" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Edges are prior shared cases</text>
+  <ellipse cx="107" cy="421" rx="65" ry="20" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="107" y="426.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Deutsche Bank</text>
+  <ellipse cx="277.5" cy="421" rx="48.5" ry="20" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="277.5" y="426.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">SAP</text>
+  <polyline points="172,421 229,421" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <text x="185" y="467.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">Company features + weighted neighbors</text>
+  <text x="184.5" y="546" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Trained first with binary cross-entropy</text>
+  <rect x="56" y="482" width="256" height="39" rx="11" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="184" y="507" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">One graph layer  ·  32 values</text>
+  <rect x="61" y="566" width="246" height="44" rx="11" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="184" y="594" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Base activity logit  bᵢ</text>
+  <polyline points="184,521 184,566" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="184,566 180,557 188,557" fill="#627c8b" />
+  <text x="769.5" y="371" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400">2000 snapshot  ·  Rebuild for each year from 1990 to 2024</text>
+  <text x="477.5" y="396" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Company nodes</text>
+  <text x="710" y="396" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Case nodes</text>
+  <text x="1031.5" y="396" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Sector node</text>
+  <ellipse cx="475.5" cy="423.5" rx="76.5" ry="16.5" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="475.5" y="429" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Deutsche Bank</text>
+  <ellipse cx="475.5" cy="462.5" rx="76.5" ry="16.5" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="475.5" y="468" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">SAP</text>
+  <ellipse cx="475.5" cy="505.5" rx="76.5" ry="16.5" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="475.5" y="511" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Enron</text>
+  <ellipse cx="475.5" cy="544.5" rx="76.5" ry="16.5" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="475.5" y="550" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">MG</text>
+  <rect x="650" y="423" width="121" height="39" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="710.5" y="448" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">M.2027</text>
+  <rect x="650" y="507" width="121" height="39" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="710.5" y="532" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">M.2006</text>
+  <polygon points="958,455 1103,455 1126,488 1103,521 958,521 935,488" fill="#D7EEE6" />
+  <polyline points="958,455 1103,455 1126,488 1103,521 958,521 935,488 958,455" fill="none" stroke="#627c8b" stroke-width="1" stroke-linejoin="round" />
+  <text x="1030.5" y="483.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">G.46</text>
+  <text x="1030.5" y="503.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Wholesale trade</text>
+  <polyline points="552,423.5 650,442.5" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="552,462.5 650,442.5" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="552,505.5 650,526.5" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="552,544.5 650,526.5" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="771,442.5 935,488" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="771,526.5 935,488" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <text x="769" y="586" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Graph neural network  ·  Learned node features, 12 → 32 values</text>
+  <ellipse cx="456" cy="615" rx="57" ry="14" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="456" y="620.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Company</text>
+  <rect x="553" y="601" width="114" height="28" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="610" y="620.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Case</text>
+  <polygon points="720.5,601 807.5,601 821,615 807.5,629 720.5,629 707,615" fill="#D7EEE6" />
+  <polyline points="720.5,601 807.5,601 821,615 807.5,629 720.5,629 707,615 720.5,601" fill="none" stroke="#627c8b" stroke-width="1" stroke-linejoin="round" />
+  <text x="764" y="620.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Sector</text>
+  <rect x="861" y="601" width="114" height="28" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="918" y="620.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Case</text>
+  <ellipse cx="1072" cy="615" rx="57" ry="14" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="1072" y="620.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Company</text>
+  <polyline points="513,615 553,615" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="553,615 544,619 544,611" fill="#627c8b" />
+  <text x="533" y="605" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">1</text>
+  <polyline points="667,615 707,615" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="707,615 698,619 698,611" fill="#627c8b" />
+  <text x="687" y="605" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">2</text>
+  <polyline points="821,615 861,615" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="861,615 852,619 852,611" fill="#627c8b" />
+  <text x="841" y="605" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">3</text>
+  <polyline points="975,615 1015,615" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="1015,615 1006,619 1006,611" fill="#627c8b" />
+  <text x="995" y="605" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">4</text>
+  <text x="1355" y="379" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Example pair · Deutsche Bank and SAP</text>
+  <rect x="1221" y="407" width="268" height="34" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="1355" y="429.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400">Earlier shared cases     1</text>
+  <rect x="1221" y="447" width="268" height="34" rx="11" fill="#FFFFFF" stroke="#627c8b" stroke-width="1" />
+  <text x="1355" y="469.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400">Last shared case     2000</text>
+  <text x="1355.5" y="518" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">20 selected historical features</text>
+  <rect x="1231" y="550" width="249" height="48" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="1355.5" y="579.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">▪  ▪  ▪  ▪   …   ▪  ▪  ▪     20 values</text>
+  <text x="1355.5" y="625.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400">Includes the base activity logits</text>
+  <rect x="516" y="666" width="508" height="56" rx="11" fill="#D7EEE6" stroke="#627c8b" stroke-width="1" />
+  <text x="770" y="689.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Graph output  ·  32 learned numbers per company</text>
+  <text x="770" y="710.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">A summary of that year’s activity and graph connections</text>
+  <polyline points="770,636 770,666" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="770,666 766,657 774,657" fill="#627c8b" />
+  <rect x="370" y="746" width="800" height="103" rx="11" fill="#F7F3FC" stroke="#627c8b" stroke-width="1" />
+  <text x="388" y="772.5" fill="#142f40" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Yearly memory update  ·  SAP in 2000</text>
+  <rect x="387" y="789" width="216" height="42" rx="11" fill="#E9E3F7" stroke="#627c8b" stroke-width="1" />
+  <text x="495" y="815.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">SAP’s memory through 1999</text>
+  <rect x="657" y="789" width="226" height="42" rx="11" fill="#E9E3F7" stroke="#627c8b" stroke-width="1" />
+  <text x="770" y="816" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">Gated Recurrent Unit</text>
+  <rect x="936" y="789" width="216" height="42" rx="11" fill="#E9E3F7" stroke="#627c8b" stroke-width="1" />
+  <text x="1044" y="815.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">SAP’s updated memory</text>
+  <polyline points="770,722 770,789" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="770,789 766,780 774,780" fill="#627c8b" />
+  <polyline points="603,810 657,810" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="657,810 648,814 648,806" fill="#627c8b" />
+  <polyline points="883,810 936,810" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="936,810 927,814 927,806" fill="#627c8b" />
+  <text x="770" y="844.5" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">Repeat for each company every year. The final memory has 32 numbers.</text>
+  <rect x="27" y="895" width="431" height="201" rx="11" fill="#F3F9FC" stroke="#627c8b" stroke-width="1" />
+  <text x="242.5" y="925" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Activity head</text>
+  <rect x="486" y="895" width="460" height="201" rx="11" fill="#F2F9F5" stroke="#627c8b" stroke-width="1" />
+  <text x="716" y="925" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Partner tendency head</text>
+  <rect x="974" y="895" width="539" height="201" rx="11" fill="#FCF8EE" stroke="#627c8b" stroke-width="1" />
+  <text x="1243.5" y="925" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Pair fit network</text>
+  <polyline points="184,610 184,856 117.5,856 117.5,895" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="117.5,895 113.5,886 121.5,886" fill="#627c8b" />
+  <polyline points="498,849 498,856 290,856 290,895" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="290,895 285.5,886 294,886" fill="#627c8b" />
+  <polyline points="770,849 770,876 771,876 771,895" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="771,895 767,886 775.5,886" fill="#627c8b" />
+  <polyline points="1042,849 1042,856 1130.5,856 1130.5,895" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="1130.5,895 1126,886 1134.5,886" fill="#627c8b" />
+  <polyline points="1455,598 1455,868 1432,868 1432,895" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="1432,895 1428,886 1436.5,886" fill="#627c8b" />
+  <text x="80" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">hᵢ · 32</text>
+  <rect x="48" y="964" width="64" height="36" rx="11" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="80" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">● ● ● ●</text>
+  <text x="185" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">32 · ReLU</text>
+  <rect x="153" y="964" width="64" height="36" rx="11" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="185" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">● ● ● ●</text>
+  <text x="296" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">1 + bᵢ</text>
+  <rect x="264" y="964" width="64" height="36" rx="11" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="296" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">●</text>
+  <text x="400" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Sigmoid → pᵢ</text>
+  <rect x="368" y="964" width="64" height="36" rx="11" fill="#DDEEF9" stroke="#627c8b" stroke-width="1" />
+  <text x="400" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">●</text>
+  <polyline points="112,982 153,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="153,982 144,986 144,978" fill="#627c8b" />
+  <polyline points="217,982 264,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="264,982 255,986 255,978" fill="#627c8b" />
+  <polyline points="328,982 368,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="368,982 359,986 359,978" fill="#627c8b" />
+  <text x="555" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">hᵢ · 32</text>
+  <rect x="514" y="964" width="82" height="36" rx="11" fill="#D7EEE6" stroke="#627c8b" stroke-width="1" />
+  <text x="555" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">● ● ● ●</text>
+  <text x="709" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">32 · ReLU</text>
+  <rect x="668" y="964" width="82" height="36" rx="11" fill="#D7EEE6" stroke="#627c8b" stroke-width="1" />
+  <text x="709" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">● ● ● ●</text>
+  <text x="868" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">1 → Sigmoid → qᵢ</text>
+  <rect x="827" y="964" width="82" height="36" rx="11" fill="#D7EEE6" stroke="#627c8b" stroke-width="1" />
+  <text x="868" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">●</text>
+  <polyline points="596,982 668,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="668,982 659,986 659,978" fill="#627c8b" />
+  <polyline points="750,982 827,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="827,982 818,986 818,978" fill="#627c8b" />
+  <text x="1064" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">84 = 20 + 32 + 32</text>
+  <rect x="1023" y="964" width="82" height="36" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="1064" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">● ● ● ●</text>
+  <text x="1244" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">32 · ReLU</text>
+  <rect x="1203" y="964" width="82" height="36" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="1244" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">● ● ● ●</text>
+  <text x="1421" y="954" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Fit</text>
+  <rect x="1380" y="964" width="82" height="36" rx="11" fill="#FAE8BF" stroke="#627c8b" stroke-width="1" />
+  <text x="1421" y="986.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">●</text>
+  <polyline points="1105,982 1203,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="1203,982 1194,986 1194,978" fill="#627c8b" />
+  <polyline points="1285,982 1380,982" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="1380,982 1371,986 1371,978" fill="#627c8b" />
+  <text x="241.5" y="1045" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">pᵢ = chance company i appears in any case</text>
+  <text x="717.5" y="1045" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">qᵢ = chance an active company i shares a case</text>
+  <text x="1244" y="1045" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">Pair features + memory products + absolute differences</text>
+  <text x="242.5" y="1065" fill="#574371" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Training loss</text>
+  <rect x="58" y="1071" width="369" height="23" rx="11" fill="#F3EDF9" stroke="#627c8b" stroke-width="1" />
+  <text x="242.5" y="1087.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Binary cross-entropy · Company activity</text>
+  <text x="716" y="1065" fill="#574371" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Training loss</text>
+  <rect x="513" y="1071" width="406" height="23" rx="11" fill="#F3EDF9" stroke="#627c8b" stroke-width="1" />
+  <text x="716" y="1087.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Binary cross-entropy · Has a partner</text>
+  <text x="1242.5" y="1065" fill="#574371" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Training loss</text>
+  <rect x="1001" y="1071" width="483" height="23" rx="11" fill="#F3EDF9" stroke="#627c8b" stroke-width="1" />
+  <text x="1242.5" y="1087.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Listwise softmax loss · Ranks actual partners</text>
+  <rect x="524" y="1145" width="492" height="52" rx="11" fill="#E9E3F7" stroke="#627c8b" stroke-width="1" />
+  <text x="770" y="1178.5" fill="#192F40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Pair scoring</text>
+  <polyline points="242.5,1096 242.5,1120 598,1120 598,1145" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="598,1145 593.5,1136 602,1136" fill="#627c8b" />
+  <polyline points="716,1096 716,1120 770,1120 770,1145" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="770,1145 766,1136 774,1136" fill="#627c8b" />
+  <polyline points="1243.5,1096 1243.5,1120 942,1120 942,1145" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="942,1145 938,1136 946.5,1136" fill="#627c8b" />
+  <text x="1034" y="1176.5" fill="#574371" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400">Training loss  ·  Pairwise ranking loss</text>
+  <rect x="350" y="1230" width="840" height="106" rx="11" fill="#F4F7F9" stroke="#627c8b" stroke-width="1" />
+  <text x="770" y="1260" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">2025 prediction  ·  Deutsche Bank and SAP</text>
+  <polyline points="770,1197 770,1230" fill="none" stroke="#627c8b" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="770,1230 766,1221 774,1221" fill="#627c8b" />
+  <text x="770" y="1297.5" fill="#142f40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Score below the cutoff  →  No joint case predicted</text>
+  <text x="770" y="1323" fill="#395363" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400">Cutoff selected on 2024 data  ·  No joint case observed in 2025</text>
+  <rect x="375" y="558" width="784" height="80" rx="39" fill="none" stroke="#D51F35" stroke-width="4" />
+</svg>
