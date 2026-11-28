@@ -1,0 +1,111 @@
+{
+ "best_epoch": 9,
+ "validation": {
+  "random": {
+   "ap": 56.36006331994777,
+   "auc": 58.347941284312235
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 55.79583205020459,
+   "auc": 58.047522985846854
+  },
+  "historical": {
+   "ap": 55.31788660342942,
+   "auc": 58.51745972653768
+  },
+  "inductive": {
+   "ap": 48.989006402995535,
+   "auc": 49.96388387726983
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.6290389346423269,
+   "seconds": 1146,
+   "improved": true,
+   "val_random_ap": 53.005931052779076,
+   "val_random_auc": 54.50487607637634
+  },
+  {
+   "epoch": 1,
+   "loss": 0.6264027243289422,
+   "seconds": 1139,
+   "improved": false,
+   "val_random_ap": 52.953957096985285,
+   "val_random_auc": 54.51202680274775
+  },
+  {
+   "epoch": 2,
+   "loss": 0.625584742381895,
+   "seconds": 1146,
+   "improved": true,
+   "val_random_ap": 53.11205574275832,
+   "val_random_auc": 54.54096402394497
+  },
+  {
+   "epoch": 3,
+   "loss": 0.625187393991653,
+   "seconds": 1110,
+   "improved": true,
+   "val_random_ap": 53.18230202444995,
+   "val_random_auc": 54.62286149388764
+  },
+  {
+   "epoch": 4,
+   "loss": 0.6234207020441848,
+   "seconds": 1087,
+   "improved": true,
+   "val_random_ap": 55.06186410451376,
+   "val_random_auc": 56.8480298183241
+  },
+  {
+   "epoch": 5,
+   "loss": 0.6188523842906701,
+   "seconds": 1099,
+   "improved": true,
+   "val_random_ap": 55.61148907737889,
+   "val_random_auc": 57.49068435296224
+  },
+  {
+   "epoch": 6,
+   "loss": 0.6170526472582748,
+   "seconds": 1062,
+   "improved": true,
+   "val_random_ap": 55.63767846432756,
+   "val_random_auc": 57.542397050988725
+  },
+  {
+   "epoch": 7,
+   "loss": 0.6161216531643091,
+   "seconds": 992,
+   "improved": true,
+   "val_random_ap": 56.1164111643979,
+   "val_random_auc": 58.204127032403406
+  },
+  {
+   "epoch": 8,
+   "loss": 0.6148996292430116,
+   "seconds": 858,
+   "improved": true,
+   "val_random_ap": 56.26518378103569,
+   "val_random_auc": 58.208392864063896
+  },
+  {
+   "epoch": 9,
+   "loss": 0.6128837561767715,
+   "seconds": 890,
+   "improved": true,
+   "val_random_ap": 56.36006331994777,
+   "val_random_auc": 58.347941284312235
+  }
+ ],
+ "dataset": "UNvote",
+ "model": "dygformer",
+ "seed": 1,
+ "epochs": 10,
+ "patience": 3,
+ "smoke": 0
+}

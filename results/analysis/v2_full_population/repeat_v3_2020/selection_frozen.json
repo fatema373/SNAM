@@ -1,0 +1,36 @@
+{
+  "Logistic Regression, 11 baseline features": {
+    "params": {
+      "C": 0.01
+    },
+    "validation_threshold": -3.285595655441284,
+    "validation_ap": 0.1308386246301642
+  },
+  "Logistic Regression, 34 pair features": {
+    "params": {
+      "C": 0.01
+    },
+    "validation_threshold": -3.4928741455078125,
+    "validation_ap": 0.16282287638288045
+  },
+  "Logistic Regression, 34 pair + 3 activity features": {
+    "params": {
+      "C": 0.01
+    },
+    "validation_threshold": -3.4454405307769775,
+    "validation_ap": 0.1637960967725914
+  },
+  "Boosted Trees, 34 pair + 3 activity features": {
+    "params": {
+      "min_child_samples": 50,
+      "num_leaves": 8
+    },
+    "validation_threshold": -2.952307857987461,
+    "validation_ap": 0.17832943266101417
+  },
+  "Activity-only factorized score (no fitted pair parameters)": {
+    "params": {},
+    "validation_threshold": 1.209036111831665,
+    "validation_ap": 0.049216097682839736
+  }
+}

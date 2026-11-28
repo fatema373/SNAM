@@ -1,0 +1,80 @@
+[
+ {
+  "forecast_year":2025,
+  "model":"Activity-only factorized (no pair information)",
+  "seed":42,
+  "average_precision":0.0008390743,
+  "positives":151,
+  "candidates":99898816,
+  "prevalence":0.0000015115,
+  "task":null,
+  "year":null,
+  "validation_threshold":null,
+  "validation_f1":null
+ },
+ {
+  "forecast_year":2025,
+  "model":"Activity-only factorized (no pair information)",
+  "seed":43,
+  "average_precision":0.0008390743,
+  "positives":151,
+  "candidates":99898816,
+  "prevalence":0.0000015115,
+  "task":null,
+  "year":null,
+  "validation_threshold":null,
+  "validation_f1":null
+ },
+ {
+  "forecast_year":2025,
+  "model":"Activity-only factorized (no pair information)",
+  "seed":44,
+  "average_precision":0.0008390743,
+  "positives":151,
+  "candidates":99898816,
+  "prevalence":0.0000015115,
+  "task":null,
+  "year":null,
+  "validation_threshold":null,
+  "validation_f1":null
+ },
+ {
+  "forecast_year":2025,
+  "model":"Activity x pairing product",
+  "seed":42,
+  "average_precision":0.0025124004,
+  "positives":151,
+  "candidates":99898816,
+  "prevalence":0.0000015115,
+  "task":"first_time",
+  "year":2025.0,
+  "validation_threshold":-2.7978797544,
+  "validation_f1":0.0371747212
+ },
+ {
+  "forecast_year":2025,
+  "model":"Activity x pairing product",
+  "seed":43,
+  "average_precision":0.0026943948,
+  "positives":151,
+  "candidates":99898816,
+  "prevalence":0.0000015115,
+  "task":"first_time",
+  "year":2025.0,
+  "validation_threshold":-2.9163559824,
+  "validation_f1":0.0346020761
+ },
+ {
+  "forecast_year":2025,
+  "model":"Activity x pairing product",
+  "seed":44,
+  "average_precision":0.002656114,
+  "positives":151,
+  "candidates":99898816,
+  "prevalence":0.0000015115,
+  "task":"first_time",
+  "year":2025.0,
+  "validation_threshold":-2.7665020006,
+  "validation_f1":0.0354609929
+ }
+]

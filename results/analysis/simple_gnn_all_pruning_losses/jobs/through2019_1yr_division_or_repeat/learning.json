@@ -1,0 +1,47 @@
+[
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "d40f97eca36b444772a8ecc85fabb1247c356f896758e94b9d6970fdfdf974be",
+    "graph_gradient_l1": 30.24512131139636,
+    "parameter_change_l1": 346.7841868698597,
+    "initial_loss": 0.4323574783546584,
+    "final_loss": 0.18544674611517362,
+    "window": 1,
+    "policy": "division_or_repeat",
+    "loss": "bce",
+    "last_year": 2019,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_1yr_division_or_repeat/model_through2019_1yr_division_or_repeat_bce.pt",
+    "seconds": 2.2318830490112305
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "d40f97eca36b444772a8ecc85fabb1247c356f896758e94b9d6970fdfdf974be",
+    "graph_gradient_l1": 19.2594793131575,
+    "parameter_change_l1": 343.88476994633675,
+    "initial_loss": 0.6934775412082672,
+    "final_loss": 0.5698938987084797,
+    "window": 1,
+    "policy": "division_or_repeat",
+    "loss": "weighted_bce",
+    "last_year": 2019,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_1yr_division_or_repeat/model_through2019_1yr_division_or_repeat_weighted_bce.pt",
+    "seconds": 1.7949669361114502
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "d40f97eca36b444772a8ecc85fabb1247c356f896758e94b9d6970fdfdf974be",
+    "graph_gradient_l1": 12.315062938956544,
+    "parameter_change_l1": 321.03851783275604,
+    "initial_loss": 0.1269791875300663,
+    "final_loss": 0.03134890133515,
+    "window": 1,
+    "policy": "division_or_repeat",
+    "loss": "focal",
+    "last_year": 2019,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_1yr_division_or_repeat/model_through2019_1yr_division_or_repeat_focal.pt",
+    "seconds": 1.3512797355651855
+  }
+]

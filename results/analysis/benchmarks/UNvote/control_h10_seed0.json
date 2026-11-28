@@ -1,0 +1,88 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 60.087910981290285,
+   "auc": 65.45554289371674
+  },
+  "historical": {
+   "ap": 94.55902134282536,
+   "auc": 96.07280559491153
+  },
+  "inductive": {
+   "ap": 76.90391240876346,
+   "auc": 84.52896273755334
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 59.86215895398712,
+   "auc": 65.08992880737043
+  },
+  "historical": {
+   "ap": 94.51803413095277,
+   "auc": 96.17671417665005
+  },
+  "inductive": {
+   "ap": 80.51247693821307,
+   "auc": 86.46653008978757
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 3.2566233334422425,
+   "seconds": 62,
+   "improved": true,
+   "val_random_ap": 60.087910981290285,
+   "val_random_auc": 65.45554289371674,
+   "val_historical_ap": 94.55902134282536,
+   "val_historical_auc": 96.07280559491153,
+   "val_inductive_ap": 76.90391240876346,
+   "val_inductive_auc": 84.52896273755334
+  },
+  {
+   "epoch": 1,
+   "loss": 3.2252933890644333,
+   "seconds": 62,
+   "improved": false,
+   "val_random_ap": 59.88534300239432,
+   "val_random_auc": 65.37552124084192,
+   "val_historical_ap": 95.43894321238623,
+   "val_historical_auc": 96.49336868346954,
+   "val_inductive_ap": 77.2519184047036,
+   "val_inductive_auc": 84.57991486114537
+  },
+  {
+   "epoch": 2,
+   "loss": 3.220579498748141,
+   "seconds": 61,
+   "improved": false,
+   "val_random_ap": 60.01725170710874,
+   "val_random_auc": 65.4833504803513,
+   "val_historical_ap": 93.58714016012438,
+   "val_historical_auc": 95.67286348022765,
+   "val_inductive_ap": 77.13765143905836,
+   "val_inductive_auc": 84.46822013322858
+  },
+  {
+   "epoch": 3,
+   "loss": 3.2188608481736947,
+   "seconds": 65,
+   "improved": false,
+   "val_random_ap": 59.73552536600272,
+   "val_random_auc": 65.32358657258762,
+   "val_historical_ap": 95.68230811502829,
+   "val_historical_auc": 96.46495969337,
+   "val_inductive_ap": 77.68210012560613,
+   "val_inductive_auc": 84.88553903408045
+  }
+ ],
+ "dataset": "UNvote",
+ "model": "control_h10",
+ "seed": 0,
+ "hard": 1.0,
+ "graph": false,
+ "epochs": 10,
+ "patience": 3
+}

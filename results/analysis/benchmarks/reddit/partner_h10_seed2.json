@@ -1,0 +1,112 @@
+{
+ "best_epoch": 2,
+ "validation": {
+  "random": {
+   "ap": 98.4141332855078,
+   "auc": 98.34852413821244
+  },
+  "historical": {
+   "ap": 89.32256827752032,
+   "auc": 87.99215657195035
+  },
+  "inductive": {
+   "ap": 89.19941982914459,
+   "auc": 85.87252270015374
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 98.53694696297616,
+   "auc": 98.42583285600224
+  },
+  "historical": {
+   "ap": 90.43082763270742,
+   "auc": 89.122482382678
+  },
+  "inductive": {
+   "ap": 90.60659723028577,
+   "auc": 87.4253927333923
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.2081401753119934,
+   "seconds": 603,
+   "improved": true,
+   "val_random_ap": 98.37215290661385,
+   "val_random_auc": 98.24405393326701,
+   "val_historical_ap": 88.64504272773918,
+   "val_historical_auc": 87.51149736980825,
+   "val_inductive_ap": 89.28354707196812,
+   "val_inductive_auc": 85.34190478485363
+  },
+  {
+   "epoch": 1,
+   "loss": 1.0530066089752392,
+   "seconds": 579,
+   "improved": false,
+   "val_random_ap": 98.24816133391123,
+   "val_random_auc": 98.17303819733164,
+   "val_historical_ap": 89.21256617923864,
+   "val_historical_auc": 88.08623790497785,
+   "val_inductive_ap": 90.36481081405535,
+   "val_inductive_auc": 86.85650890515649
+  },
+  {
+   "epoch": 2,
+   "loss": 1.0281072849188095,
+   "seconds": 561,
+   "improved": true,
+   "val_random_ap": 98.4141332855078,
+   "val_random_auc": 98.34852413821244,
+   "val_historical_ap": 89.32256827752032,
+   "val_historical_auc": 87.99215657195035,
+   "val_inductive_ap": 89.19941982914459,
+   "val_inductive_auc": 85.87252270015374
+  },
+  {
+   "epoch": 3,
+   "loss": 1.0142456075778374,
+   "seconds": 571,
+   "improved": false,
+   "val_random_ap": 98.32440621770537,
+   "val_random_auc": 98.31347755073458,
+   "val_historical_ap": 89.26176012941902,
+   "val_historical_auc": 87.88086228768232,
+   "val_inductive_ap": 88.54768846602927,
+   "val_inductive_auc": 85.18580143265496
+  },
+  {
+   "epoch": 4,
+   "loss": 1.004855468089764,
+   "seconds": 554,
+   "improved": false,
+   "val_random_ap": 98.26898618871691,
+   "val_random_auc": 98.28725610513267,
+   "val_historical_ap": 89.46667531772461,
+   "val_historical_auc": 88.15403908674449,
+   "val_inductive_ap": 89.06426987076004,
+   "val_inductive_auc": 86.11205540661551
+  },
+  {
+   "epoch": 5,
+   "loss": 0.9982202282013037,
+   "seconds": 577,
+   "improved": false,
+   "val_random_ap": 98.23035836242553,
+   "val_random_auc": 98.26533557717545,
+   "val_historical_ap": 89.51773676215147,
+   "val_historical_auc": 88.1713362945506,
+   "val_inductive_ap": 88.7317004313417,
+   "val_inductive_auc": 85.76797938028933
+  }
+ ],
+ "dataset": "reddit",
+ "model": "partner_h10",
+ "seed": 2,
+ "hard": 1.0,
+ "graph": true,
+ "epochs": 10,
+ "patience": 3
+}

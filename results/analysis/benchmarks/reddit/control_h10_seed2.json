@@ -1,0 +1,88 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 98.04770861679516,
+   "auc": 97.83598648125562
+  },
+  "historical": {
+   "ap": 88.48550494376912,
+   "auc": 86.97330738394623
+  },
+  "inductive": {
+   "ap": 89.20134671903656,
+   "auc": 85.47086525478122
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 98.18834662939192,
+   "auc": 97.95796900068154
+  },
+  "historical": {
+   "ap": 89.71894620129255,
+   "auc": 88.20765679251151
+  },
+  "inductive": {
+   "ap": 90.28357734461203,
+   "auc": 86.81462345965605
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.2918419178021259,
+   "seconds": 26,
+   "improved": true,
+   "val_random_ap": 98.04770861679516,
+   "val_random_auc": 97.83598648125562,
+   "val_historical_ap": 88.48550494376912,
+   "val_historical_auc": 86.97330738394623,
+   "val_inductive_ap": 89.20134671903656,
+   "val_inductive_auc": 85.47086525478122
+  },
+  {
+   "epoch": 1,
+   "loss": 1.1377618648150027,
+   "seconds": 29,
+   "improved": false,
+   "val_random_ap": 97.62808480279884,
+   "val_random_auc": 97.58485405854576,
+   "val_historical_ap": 88.96028370738335,
+   "val_historical_auc": 87.58778837433196,
+   "val_inductive_ap": 89.27383749845687,
+   "val_inductive_auc": 86.10754054906494
+  },
+  {
+   "epoch": 2,
+   "loss": 1.1154378076700064,
+   "seconds": 28,
+   "improved": false,
+   "val_random_ap": 97.81121239675862,
+   "val_random_auc": 97.73396031608618,
+   "val_historical_ap": 88.98861408824523,
+   "val_historical_auc": 87.57991735132524,
+   "val_inductive_ap": 87.80535045739421,
+   "val_inductive_auc": 85.13829267417164
+  },
+  {
+   "epoch": 3,
+   "loss": 1.1048420125704546,
+   "seconds": 21,
+   "improved": false,
+   "val_random_ap": 97.75151985764974,
+   "val_random_auc": 97.65798595301165,
+   "val_historical_ap": 88.96102308469655,
+   "val_historical_auc": 87.62674541067382,
+   "val_inductive_ap": 87.19095271493792,
+   "val_inductive_auc": 84.76690317586004
+  }
+ ],
+ "dataset": "reddit",
+ "model": "control_h10",
+ "seed": 2,
+ "hard": 1.0,
+ "graph": false,
+ "epochs": 10,
+ "patience": 3
+}

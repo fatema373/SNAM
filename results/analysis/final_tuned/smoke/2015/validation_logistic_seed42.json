@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "config": "logistic_c0001",
+      "family": "logistic",
+      "seed": 42,
+      "year": 2015,
+      "validation_year": 2014,
+      "threshold": -2.544961452484131,
+      "average_precision": 0.004429443884924814,
+      "candidates": 405134,
+      "positives": 97,
+      "true_positive": 4,
+      "false_positive": 177,
+      "false_negative": 93,
+      "true_negative": 404860,
+      "predicted_positive": 181,
+      "precision": 0.022099447513812154,
+      "recall": 0.041237113402061855,
+      "f1": 0.02877697841726619,
+      "roc_auc": 0.8978796744265873,
+      "ap_1to1_random": 0.8859136146198644
+    },
+    {
+      "config": "logistic_c001",
+      "family": "logistic",
+      "seed": 42,
+      "year": 2015,
+      "validation_year": 2014,
+      "threshold": -1.7643301486968994,
+      "average_precision": 0.0038217225289353006,
+      "candidates": 405134,
+      "positives": 97,
+      "true_positive": 3,
+      "false_positive": 74,
+      "false_negative": 94,
+      "true_negative": 404963,
+      "predicted_positive": 77,
+      "precision": 0.03896103896103896,
+      "recall": 0.030927835051546393,
+      "f1": 0.034482758620689655,
+      "roc_auc": 0.8815814179531873,
+      "ap_1to1_random": 0.8711279895897847
+    }
+  ],
+  "thresholds": {
+    "logistic_c0001": -2.544961452484131,
+    "logistic_c001": -1.7643301486968994
+  },
+  "activity_source": "pmp",
+  "training_target_years": [
+    1998,
+    2013
+  ],
+  "drift": 0.0,
+  "settings": {
+    "logistic": {
+      "logistic_c0001": 0.001,
+      "logistic_c001": 0.01
+    },
+    "limit": 3
+  },
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6"
+}

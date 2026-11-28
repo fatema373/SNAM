@@ -1,0 +1,134 @@
+{
+  "features_normalized_seed42": [
+    "features_normalized",
+    42
+  ],
+  "features_raw_seed42": [
+    "features_raw",
+    42
+  ],
+  "features_spectral_normalized_seed42": [
+    "features_spectral_normalized",
+    42
+  ],
+  "features_spectral_raw_seed42": [
+    "features_spectral_raw",
+    42
+  ],
+  "graph_10yr_normalized_seed42": [
+    "graph_10yr_normalized",
+    42
+  ],
+  "graph_10yr_raw_seed42": [
+    "graph_10yr_raw",
+    42
+  ],
+  "graph_10yr_spectral_normalized_seed42": [
+    "graph_10yr_spectral_normalized",
+    42
+  ],
+  "graph_10yr_spectral_raw_seed42": [
+    "graph_10yr_spectral_raw",
+    42
+  ],
+  "temporal_7yr_ap_seed42": [
+    "temporal_7yr_ap",
+    42
+  ],
+  "ensemble_partner_seed42": [
+    "ensemble_partner",
+    42
+  ],
+  "ensemble_partner_temporal_seed42": [
+    "ensemble_partner_temporal",
+    42
+  ],
+  "features_normalized_seed43": [
+    "features_normalized",
+    43
+  ],
+  "features_raw_seed43": [
+    "features_raw",
+    43
+  ],
+  "features_spectral_normalized_seed43": [
+    "features_spectral_normalized",
+    43
+  ],
+  "features_spectral_raw_seed43": [
+    "features_spectral_raw",
+    43
+  ],
+  "graph_10yr_normalized_seed43": [
+    "graph_10yr_normalized",
+    43
+  ],
+  "graph_10yr_raw_seed43": [
+    "graph_10yr_raw",
+    43
+  ],
+  "graph_10yr_spectral_normalized_seed43": [
+    "graph_10yr_spectral_normalized",
+    43
+  ],
+  "graph_10yr_spectral_raw_seed43": [
+    "graph_10yr_spectral_raw",
+    43
+  ],
+  "temporal_7yr_ap_seed43": [
+    "temporal_7yr_ap",
+    43
+  ],
+  "ensemble_partner_seed43": [
+    "ensemble_partner",
+    43
+  ],
+  "ensemble_partner_temporal_seed43": [
+    "ensemble_partner_temporal",
+    43
+  ],
+  "features_normalized_seed44": [
+    "features_normalized",
+    44
+  ],
+  "features_raw_seed44": [
+    "features_raw",
+    44
+  ],
+  "features_spectral_normalized_seed44": [
+    "features_spectral_normalized",
+    44
+  ],
+  "features_spectral_raw_seed44": [
+    "features_spectral_raw",
+    44
+  ],
+  "graph_10yr_normalized_seed44": [
+    "graph_10yr_normalized",
+    44
+  ],
+  "graph_10yr_raw_seed44": [
+    "graph_10yr_raw",
+    44
+  ],
+  "graph_10yr_spectral_normalized_seed44": [
+    "graph_10yr_spectral_normalized",
+    44
+  ],
+  "graph_10yr_spectral_raw_seed44": [
+    "graph_10yr_spectral_raw",
+    44
+  ],
+  "temporal_7yr_ap_seed44": [
+    "temporal_7yr_ap",
+    44
+  ],
+  "ensemble_partner_seed44": [
+    "ensemble_partner",
+    44
+  ],
+  "ensemble_partner_temporal_seed44": [
+    "ensemble_partner_temporal",
+    44
+  ]
+}

@@ -1,0 +1,12 @@
+model,result_source,cutoffs,draws,macro_average_precision_pct,macro_ap_sd,macro_roc_auc_pct,macro_roc_auc_sd,pooled_average_precision_pct,pooled_roc_auc_pct,source
+"Classical Partner-Choice Temporal Graph Neural Network, 20 features",New quick screen,4,20,85.07940351273136,6.791527660782726,85.2950291141976,5.529152389893174,94.53877570650623,94.88672375252459,OLD201k/
+"Quantum Partner-Choice Temporal Graph Neural Network, 20 features",New quick screen,4,20,84.85067965610101,6.931403085297424,85.10589097457003,5.528055183053656,94.16518549500026,94.9797406414044,OLD201k/
+Text-only stochastic gradient descent,Published,4,20,72.1,0.88,72.6,1.11,,,https://arxiv.org/pdf/2506.22165
+Graph Attention Network,Published,4,20,79.6,2.75,81.2,2.04,,,https://arxiv.org/pdf/2506.22165
+Graph Convolutional Network,Published,4,20,80.4,1.8,81.7,1.62,,,https://arxiv.org/pdf/2506.22165
+Variational Graph Autoencoder,Published,4,20,82.9,1.04,82.7,1.21,,,https://arxiv.org/pdf/2506.22165
+Relational Graph Convolutional Network,Published,4,20,85.9,1.46,82.8,1.99,,,https://arxiv.org/pdf/2506.22165
+Heterogeneous Graph Enrichment,Published,4,20,88.1,1.33,85.9,1.55,,,https://arxiv.org/pdf/2506.22165
+Earlier citation feature-only control,Earlier local run,4,60,88.0075384338648,,87.12500043589186,,95.47329879871907,94.06758744281889,results/analysis/benchmarks/legal/summary.csv
+"Earlier classical graph adapter, 17 citation features",Earlier local run,4,60,85.21395973446405,,85.5181775865397,,93.66941539776694,93.24736025238923,results/analysis/benchmarks/legal/summary.csv
+Earlier validation-selected citation adapter,Earlier local run,4,60,86.60700334616426,,86.68834559653655,,94.40232231224839,94.26395708162242,results/analysis/benchmarks/legal/summary.csv

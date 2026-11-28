@@ -1,0 +1,88 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 98.24898360475616,
+   "auc": 98.02347693647177
+  },
+  "historical": {
+   "ap": 87.74499229611212,
+   "auc": 85.72574092666562
+  },
+  "inductive": {
+   "ap": 89.12020692980028,
+   "auc": 83.8053229478439
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 98.40108348552906,
+   "auc": 98.12139606993111
+  },
+  "historical": {
+   "ap": 89.07710919895543,
+   "auc": 87.10535792002013
+  },
+  "inductive": {
+   "ap": 89.94529859621677,
+   "auc": 84.9757572393684
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.0431610231216137,
+   "seconds": 44,
+   "improved": true,
+   "val_random_ap": 98.24898360475616,
+   "val_random_auc": 98.02347693647177,
+   "val_historical_ap": 87.74499229611212,
+   "val_historical_auc": 85.72574092666562,
+   "val_inductive_ap": 89.12020692980028,
+   "val_inductive_auc": 83.8053229478439
+  },
+  {
+   "epoch": 1,
+   "loss": 0.8947067157885967,
+   "seconds": 43,
+   "improved": false,
+   "val_random_ap": 97.94997622746226,
+   "val_random_auc": 97.80754447450202,
+   "val_historical_ap": 88.39942176573776,
+   "val_historical_auc": 86.65396889536358,
+   "val_inductive_ap": 87.76186694085933,
+   "val_inductive_auc": 83.82287720699001
+  },
+  {
+   "epoch": 2,
+   "loss": 0.8734656040332256,
+   "seconds": 43,
+   "improved": false,
+   "val_random_ap": 97.97268941793418,
+   "val_random_auc": 97.91227829634155,
+   "val_historical_ap": 88.55011988645863,
+   "val_historical_auc": 86.78677529781268,
+   "val_inductive_ap": 87.66262590176346,
+   "val_inductive_auc": 84.34883539190407
+  },
+  {
+   "epoch": 3,
+   "loss": 0.8639864527720671,
+   "seconds": 52,
+   "improved": false,
+   "val_random_ap": 97.82289005126096,
+   "val_random_auc": 97.67221809803502,
+   "val_historical_ap": 88.70468373619413,
+   "val_historical_auc": 87.10820263118426,
+   "val_inductive_ap": 86.86039956582839,
+   "val_inductive_auc": 83.99899592678692
+  }
+ ],
+ "dataset": "reddit",
+ "model": "control_h05",
+ "seed": 0,
+ "hard": 0.5,
+ "graph": false,
+ "epochs": 10,
+ "patience": 3
+}

@@ -1,0 +1,18 @@
+{
+  "graph_gradient_l1": 31.2721165176481,
+  "parameter_change_l1": 366.35807687044144,
+  "initial_loss": 0.419428305279824,
+  "final_loss": 0.1826554517592153,
+  "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+  "samples_sha256": "19cce8d49a727a62b85501f456f9aeb682e9f89be08144dd039ef98a6117bf56",
+  "last_year": 2022,
+  "window": 1,
+  "policy": "section",
+  "loss": "bce",
+  "loss_spec": {
+    "pos_weight": 1.0
+  },
+  "reused": true,
+  "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_1yr_section/model_through2022_1yr_section_bce.pt",
+  "seconds": 0.0053310394287109375
+}

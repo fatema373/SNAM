@@ -1,0 +1,111 @@
+{
+ "best_epoch": 9,
+ "validation": {
+  "random": {
+   "ap": 98.39361046702089,
+   "auc": 98.3341004286606
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 98.52732165972111,
+   "auc": 98.48877424242758
+  },
+  "historical": {
+   "ap": 80.09302815273863,
+   "auc": 80.40400675358246
+  },
+  "inductive": {
+   "ap": 87.52264678367136,
+   "auc": 84.13761834925417
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.25887924602016427,
+   "seconds": 783,
+   "improved": true,
+   "val_random_ap": 97.552625517087,
+   "val_random_auc": 97.54884822360049
+  },
+  {
+   "epoch": 1,
+   "loss": 0.19634685992048337,
+   "seconds": 650,
+   "improved": true,
+   "val_random_ap": 97.86063879342089,
+   "val_random_auc": 97.82252502266266
+  },
+  {
+   "epoch": 2,
+   "loss": 0.18430404833112007,
+   "seconds": 592,
+   "improved": true,
+   "val_random_ap": 98.00217297471019,
+   "val_random_auc": 97.96401264642502
+  },
+  {
+   "epoch": 3,
+   "loss": 0.17922410221054003,
+   "seconds": 589,
+   "improved": false,
+   "val_random_ap": 98.00092149127404,
+   "val_random_auc": 97.96220465924404
+  },
+  {
+   "epoch": 4,
+   "loss": 0.17882729871532857,
+   "seconds": 604,
+   "improved": true,
+   "val_random_ap": 98.09390533117896,
+   "val_random_auc": 98.03835865283453
+  },
+  {
+   "epoch": 5,
+   "loss": 0.17257318269747954,
+   "seconds": 603,
+   "improved": true,
+   "val_random_ap": 98.16073928728673,
+   "val_random_auc": 98.12319378778488
+  },
+  {
+   "epoch": 6,
+   "loss": 0.16974725478352645,
+   "seconds": 595,
+   "improved": true,
+   "val_random_ap": 98.2558062666452,
+   "val_random_auc": 98.18576096960888
+  },
+  {
+   "epoch": 7,
+   "loss": 0.16599259422757687,
+   "seconds": 612,
+   "improved": true,
+   "val_random_ap": 98.33521592061068,
+   "val_random_auc": 98.28415011171423
+  },
+  {
+   "epoch": 8,
+   "loss": 0.162824173252552,
+   "seconds": 592,
+   "improved": true,
+   "val_random_ap": 98.36462698841292,
+   "val_random_auc": 98.30821508847811
+  },
+  {
+   "epoch": 9,
+   "loss": 0.16051401731677545,
+   "seconds": 629,
+   "improved": true,
+   "val_random_ap": 98.39361046702089,
+   "val_random_auc": 98.3341004286606
+  }
+ ],
+ "dataset": "reddit",
+ "model": "tgn",
+ "seed": 1,
+ "epochs": 10,
+ "patience": 3,
+ "smoke": 0
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "453e89cdfcee05b0ebc89081d06592e863876887aa6fc6ac6bc1ceb731ebb38b",
+    "graph_gradient_l1": 32.5617768317461,
+    "parameter_change_l1": 350.1836314201355,
+    "initial_loss": 0.4119997361013966,
+    "final_loss": 0.18618288924617152,
+    "window": 1,
+    "policy": "division_or_repeat",
+    "loss": "bce",
+    "last_year": 2022,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_1yr_division_or_repeat/model_through2022_1yr_division_or_repeat_bce.pt",
+    "seconds": 2.184793710708618
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "453e89cdfcee05b0ebc89081d06592e863876887aa6fc6ac6bc1ceb731ebb38b",
+    "graph_gradient_l1": 20.761759136803448,
+    "parameter_change_l1": 357.5010252892971,
+    "initial_loss": 0.6851326573279596,
+    "final_loss": 0.5700403413464946,
+    "window": 1,
+    "policy": "division_or_repeat",
+    "loss": "weighted_bce",
+    "last_year": 2022,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_1yr_division_or_repeat/model_through2022_1yr_division_or_repeat_weighted_bce.pt",
+    "seconds": 1.8189680576324463
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "453e89cdfcee05b0ebc89081d06592e863876887aa6fc6ac6bc1ceb731ebb38b",
+    "graph_gradient_l1": 13.170617699390277,
+    "parameter_change_l1": 323.4918564558029,
+    "initial_loss": 0.11898633729546301,
+    "final_loss": 0.03140046417472824,
+    "window": 1,
+    "policy": "division_or_repeat",
+    "loss": "focal",
+    "last_year": 2022,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_1yr_division_or_repeat/model_through2022_1yr_division_or_repeat_focal.pt",
+    "seconds": 1.672240972518921
+  }
+]

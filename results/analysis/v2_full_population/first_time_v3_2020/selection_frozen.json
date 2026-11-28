@@ -1,0 +1,16 @@
+{
+  "forecast_year": 2020,
+  "stage1": "Trees(7 leaves), 42 company features",
+  "stage1_validation_pair_ap": {
+    "LR, 42 company features": 0.0014837731941822103,
+    "Trees(7 leaves), 42 company features": 0.0015339283072760012,
+    "Trees(15 leaves), 42 company features": 0.0015156377110820138,
+    "Trees, 11 company features": 0.0011535887847744363,
+    "LR, 11 company features": 0.0010286667561894274
+  },
+  "stage2": "16 leaves",
+  "stage2_validation_oracle_ap": {
+    "8 leaves": 0.012937348822429742,
+    "16 leaves": 0.014974153342952275
+  }
+}

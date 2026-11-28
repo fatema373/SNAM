@@ -1,0 +1,1 @@
+export PYTHONPATH=. PYTHONHASHSEED=0; .venv/bin/python -m src.matched20_baselines --extension --year 2025 --seed 43 --out results/analysis/quantum_partner_choice_20_three_forecasts/2025/baselines > results/analysis/quantum_partner_choice_20_three_forecasts/2025/baselines/ext_seed43.log 2>&1

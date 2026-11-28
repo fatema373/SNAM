@@ -1,0 +1,1 @@
+.venv/bin/python -m src.matched20_baselines --year 2020 --seed 43 --out results/analysis/quantum_partner_choice_20_three_forecasts/2020/baselines > results/analysis/quantum_partner_choice_20_three_forecasts/2020/baselines/seed43.log 2>&1

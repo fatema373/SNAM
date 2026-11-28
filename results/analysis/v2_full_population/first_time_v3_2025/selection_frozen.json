@@ -1,0 +1,16 @@
+{
+  "forecast_year": 2025,
+  "stage1": "LR, 42 company features",
+  "stage1_validation_pair_ap": {
+    "LR, 42 company features": 0.00824522506189182,
+    "Trees(7 leaves), 42 company features": 0.0035381909755287425,
+    "Trees(15 leaves), 42 company features": 0.0069866369897107206,
+    "Trees, 11 company features": 0.002859449435443716,
+    "LR, 11 company features": 0.008120070275216435
+  },
+  "stage2": "8 leaves",
+  "stage2_validation_oracle_ap": {
+    "8 leaves": 0.015046837425106081,
+    "16 leaves": 0.013200852218696301
+  }
+}

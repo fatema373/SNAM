@@ -1,0 +1,15 @@
+model,population,ap,precision,recall,correct,false_alerts
+Quantum Full-History Partner-Choice Temporal Graph Network (6 qubits),first_time,0.0011500518891506733,0.0,0.0,0.0,31.0
+Quantum Full-History Partner-Choice Temporal Graph Network (6 qubits),repeat,0.05382678514822366,0.04615282027094372,0.08595761536938008,2.888888888888889,59.22222222222222
+Classical-memory Full-History Partner-Choice Temporal Graph Network (matched control),first_time,0.001522510392779569,0.0,0.0,0.0,23.11111111111111
+Classical-memory Full-History Partner-Choice Temporal Graph Network (matched control),repeat,0.045246845954114934,0.02979680012496621,0.07952069716775599,2.6666666666666665,66.0
+"Full-History Partner-Choice Temporal Graph Network (merged, reference)",first_time,0.0009795860475536556,0.0,0.0,0.0,36.44444444444444
+"Full-History Partner-Choice Temporal Graph Network (merged, reference)",repeat,0.05049883291671491,0.03367820959081522,0.07288571994454346,2.4444444444444446,53.333333333333336
+Feature-only partner-choice network (reference control),first_time,0.0011240992760883223,0.0008481764206955,0.0010482180293500999,0.1111111111111111,32.666666666666664
+Feature-only partner-choice network (reference control),repeat,0.0491386646356866,0.026487122247815558,0.08595761536938007,2.888888888888889,80.22222222222223
+"Partner-Choice Temporal GNN, 10-year, spectral (reference)",first_time,0.0014478415029360444,0.016505636070853456,0.0029433406916850443,0.4444444444444444,17.0
+"Partner-Choice Temporal GNN, 10-year, spectral (reference)",repeat,0.047798544375003624,0.026696107724659454,0.10932857991681519,3.6666666666666665,107.33333333333333
+Joint Logistic Regression (reference),first_time,0.0009167864630017555,0.0,0.0,0.0,13.0
+Joint Logistic Regression (reference),repeat,0.02739097025457478,0.021676771414567156,0.0796197266785502,2.6666666666666665,103.88888888888889
+Number of earlier joint cases (reference),first_time,1.796407137191808e-06,0.0,0.0,0.0,0.0
+Number of earlier joint cases (reference),repeat,0.04168543760173133,0.033366755793226364,0.07932263814616752,2.6666666666666665,190.66666666666666

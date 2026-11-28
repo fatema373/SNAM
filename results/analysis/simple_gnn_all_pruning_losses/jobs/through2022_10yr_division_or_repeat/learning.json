@@ -1,0 +1,47 @@
+[
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "0f4bc9c3f368f7951b2ba8de16116e99c0d9316bbde1a8a425d0ffbb5b41ab44",
+    "graph_gradient_l1": 28.219024828154943,
+    "parameter_change_l1": 393.6279493421316,
+    "initial_loss": 0.32864821149456885,
+    "final_loss": 0.1569367788972393,
+    "window": 10,
+    "policy": "division_or_repeat",
+    "loss": "bce",
+    "last_year": 2022,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_10yr_division_or_repeat/model_through2022_10yr_division_or_repeat_bce.pt",
+    "seconds": 19.52431631088257
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "0f4bc9c3f368f7951b2ba8de16116e99c0d9316bbde1a8a425d0ffbb5b41ab44",
+    "graph_gradient_l1": 23.39453536493238,
+    "parameter_change_l1": 502.15287156775594,
+    "initial_loss": 0.6476017775074128,
+    "final_loss": 0.44801421223148225,
+    "window": 10,
+    "policy": "division_or_repeat",
+    "loss": "weighted_bce",
+    "last_year": 2022,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_10yr_division_or_repeat/model_through2022_10yr_division_or_repeat_weighted_bce.pt",
+    "seconds": 19.570603132247925
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "0f4bc9c3f368f7951b2ba8de16116e99c0d9316bbde1a8a425d0ffbb5b41ab44",
+    "graph_gradient_l1": 13.270327029651526,
+    "parameter_change_l1": 326.2552043944597,
+    "initial_loss": 0.08544353852348943,
+    "final_loss": 0.029036751557742397,
+    "window": 10,
+    "policy": "division_or_repeat",
+    "loss": "focal",
+    "last_year": 2022,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2022_10yr_division_or_repeat/model_through2022_10yr_division_or_repeat_focal.pt",
+    "seconds": 15.717185020446777
+  }
+]

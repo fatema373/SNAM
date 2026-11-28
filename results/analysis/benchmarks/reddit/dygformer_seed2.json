@@ -1,0 +1,111 @@
+{
+ "best_epoch": 8,
+ "validation": {
+  "random": {
+   "ap": 99.22041483656554,
+   "auc": 99.14688623069814
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 99.24982541110002,
+   "auc": 99.1849699529543
+  },
+  "historical": {
+   "ap": 79.73258265511461,
+   "auc": 80.28275979953196
+  },
+  "inductive": {
+   "ap": 91.57503872548207,
+   "auc": 86.65370306017569
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.16520387866749214,
+   "seconds": 521,
+   "improved": true,
+   "val_random_ap": 99.05095287061492,
+   "val_random_auc": 98.9196697355913
+  },
+  {
+   "epoch": 1,
+   "loss": 0.14642856877201643,
+   "seconds": 519,
+   "improved": true,
+   "val_random_ap": 99.1034407278637,
+   "val_random_auc": 98.99108469272522
+  },
+  {
+   "epoch": 2,
+   "loss": 0.1420180815267257,
+   "seconds": 461,
+   "improved": true,
+   "val_random_ap": 99.11443001455524,
+   "val_random_auc": 99.02772374881174
+  },
+  {
+   "epoch": 3,
+   "loss": 0.13989250974586376,
+   "seconds": 658,
+   "improved": true,
+   "val_random_ap": 99.15215865939334,
+   "val_random_auc": 99.07593299627915
+  },
+  {
+   "epoch": 4,
+   "loss": 0.13663858352945402,
+   "seconds": 664,
+   "improved": true,
+   "val_random_ap": 99.19324000693597,
+   "val_random_auc": 99.11446676529425
+  },
+  {
+   "epoch": 5,
+   "loss": 0.1349284550604912,
+   "seconds": 578,
+   "improved": true,
+   "val_random_ap": 99.20107190045866,
+   "val_random_auc": 99.12655994024999
+  },
+  {
+   "epoch": 6,
+   "loss": 0.13343536904989145,
+   "seconds": 662,
+   "improved": false,
+   "val_random_ap": 99.20074559436863,
+   "val_random_auc": 99.13587765638337
+  },
+  {
+   "epoch": 7,
+   "loss": 0.13212248718318267,
+   "seconds": 579,
+   "improved": true,
+   "val_random_ap": 99.21168406587961,
+   "val_random_auc": 99.1449208841635
+  },
+  {
+   "epoch": 8,
+   "loss": 0.13066812591675,
+   "seconds": 663,
+   "improved": true,
+   "val_random_ap": 99.22041483656554,
+   "val_random_auc": 99.14688623069814
+  },
+  {
+   "epoch": 9,
+   "loss": 0.12911651517718267,
+   "seconds": 625,
+   "improved": false,
+   "val_random_ap": 99.21390626294725,
+   "val_random_auc": 99.14899602603944
+  }
+ ],
+ "dataset": "reddit",
+ "model": "dygformer",
+ "seed": 2,
+ "epochs": 10,
+ "patience": 3,
+ "smoke": 0
+}
