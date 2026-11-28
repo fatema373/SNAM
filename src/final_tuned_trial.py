@@ -272,11 +272,12 @@ def listwise(model, rows, z, h, hist, act, base, ready):
     return loss + F.binary_cross_entropy_with_logits(q, torch.from_numpy(rows['has_partner']))
 
 
-def fit_partner(data, evidence, config, years, seed, epochs):
+def fit_partner(data, evidence, config, years, seed, epochs, *, view=None):
     from src import case_partner_graph as cp
 
     cfg = PARTNER[config]
-    view = View(data, evidence, cfg['ready'], cfg['evidence'])
+    if view is None:
+        view = View(data, evidence, cfg['ready'], cfg['evidence'])
     rows = {t: cp.year_rows(view, t) for t in years}
     rows = {t: r for t, r in rows.items() if r['y'].any()}
     scaler = StandardScaler().fit(np.concatenate([r['x'] for r in rows.values()]))
