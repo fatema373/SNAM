@@ -1,0 +1,41 @@
+[
+ {
+  "task":"first_time",
+  "year":2015,
+  "model":"Unified boosted pair model (v4)",
+  "candidates":38782176,
+  "positives":88,
+  "average_precision":0.0000519751,
+  "prevalence":0.0000022691,
+  "validation_threshold":0.5577355645,
+  "validation_f1":0.0008067769,
+  "seed":42,
+  "forecast_year":2015
+ },
+ {
+  "task":"first_time",
+  "year":2015,
+  "model":"Unified boosted pair model (v4)",
+  "candidates":38782176,
+  "positives":88,
+  "average_precision":0.0000482531,
+  "prevalence":0.0000022691,
+  "validation_threshold":0.4922405539,
+  "validation_f1":0.0005972824,
+  "seed":43,
+  "forecast_year":2015
+ },
+ {
+  "task":"first_time",
+  "year":2015,
+  "model":"Unified boosted pair model (v4)",
+  "candidates":38782176,
+  "positives":88,
+  "average_precision":0.0000664853,
+  "prevalence":0.0000022691,
+  "validation_threshold":0.8562415305,
+  "validation_f1":0.0013495277,
+  "seed":44,
+  "forecast_year":2015
+ }
+]

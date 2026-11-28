@@ -1,0 +1,98 @@
+{
+  "source_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "configs": {
+    "cross_entropy_48": {
+      "specification": [
+        "cross_entropy",
+        "activity",
+        1.0
+      ],
+      "epochs": 48,
+      "hidden": 24
+    },
+    "cross_entropy_96": {
+      "specification": [
+        "cross_entropy",
+        "activity",
+        1.0
+      ],
+      "epochs": 96,
+      "hidden": 64,
+      "learning_rate": 0.001
+    },
+    "weighted_48": {
+      "specification": [
+        "cross_entropy",
+        "activity",
+        4.0
+      ],
+      "epochs": 48,
+      "hidden": 64,
+      "learning_rate": 0.001
+    },
+    "focal_48": {
+      "specification": [
+        "focal",
+        "activity",
+        4.0
+      ],
+      "epochs": 48,
+      "hidden": 64,
+      "learning_rate": 0.001
+    },
+    "pairwise_48": {
+      "specification": [
+        "pairwise",
+        "activity",
+        1.0
+      ],
+      "epochs": 48,
+      "hidden": 24,
+      "learning_rate": 0.001
+    },
+    "pairwise_96": {
+      "specification": [
+        "pairwise",
+        "activity",
+        1.0
+      ],
+      "epochs": 96,
+      "hidden": 64,
+      "learning_rate": 0.001
+    },
+    "ap_48": {
+      "specification": [
+        "average_precision",
+        "activity",
+        0.2
+      ],
+      "epochs": 48,
+      "hidden": 24,
+      "learning_rate": 0.001
+    },
+    "ap_96": {
+      "specification": [
+        "average_precision",
+        "activity",
+        1.0
+      ],
+      "epochs": 96,
+      "hidden": 64,
+      "learning_rate": 0.001
+    }
+  },
+  "negative_batch": 4096,
+  "source_and_checkpoints": {
+    "src/any_pair_extended_search.py": "a74bcf363b4b9dc0da6403f4d4127c08af85e57db6df9079628208aedd2f9dc8",
+    "src/any_pair_loss_trial.py": "cb2290abe97be2b440588f9801711ffd8d914fe428bad06d37ab92471a1863e8",
+    "src/any_pair_loss_metrics.py": "19ff1bd3191c3e849c999c24faf9407951a90d14f63a6ca70f31e57b424dcd97",
+    "src/any_pair_tree_scores.py": "72bb5f4c7926d8aa569323e04a3368f6044393c2ec9627502b57a94a069d21fe",
+    "src/v4_experiment.py": "b13e187662eeb1d8077b6198fc285500dc88f08ad6cb2e9daa731b9fa7bea314",
+    "src/v4_features.py": "2aa2d4fde824d729e6a97c05b07c407a834d58b28004d0feb4844fd75e0826b9",
+    "src/v5_experiment.py": "6e58975ab1bad4055c3942c42e7f920f0e63cd38fde86978056f50213339157d",
+    "src/v6_anypair.py": "3ae56e5ce29357c882cbb5b78479899ea33c43518a97193b39d60439fc517219",
+    "results/analysis/any_pair_losses/2025/trees_1_seed42.txt": "c8d75a33ba6c2b36926a92585053824eb0aad26445c534c9d079d94733acf8aa",
+    "results/analysis/any_pair_losses/2025/trees_3_seed43.txt": "c787a495428e6d129f2e9bd7566a25e9e6d9f6ba41c043efcc24aa526bc4ddda",
+    "results/analysis/any_pair_losses/2025/trees_5_seed44.txt": "44288dcb0d620e02222988b14ca7c690f4241efa5975df9c345a41df2e3e8663"
+  }
+}

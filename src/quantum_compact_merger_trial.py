@@ -1,4 +1,4 @@
-"""Short, matched classical and six-qubit partner-choice trials on the 2025 merger forecast."""
+"""Short, matched classical and six-qubit partner-choice trials on the annual merger forecasts."""
 
 import argparse
 import time
@@ -10,7 +10,8 @@ from torch import nn
 
 from src import partner_feature_reduction as compact, quantum_temporal as quantum
 
-YEAR, VALIDATION, WIDTH = 2025, 2024, 20
+YEAR, WIDTH = 2025, 20
+YEARS = (2015, 2020, 2025)
 N_QUBITS, LAYERS = 6, 2
 
 
@@ -28,7 +29,8 @@ class QuantumMergerModel(compact.ft.PartnerModel):
         nn.init.zeros_(self.activity[-1].bias)
 
 
-def run(model, seed, epochs, out):
+def run(model, seed, epochs, out, year=YEAR):
+    VALIDATION = year - 1
     started = time.monotonic()
     def log(*values):
         print(model, f'{time.monotonic() - started:.1f}s', *values, flush=True)
@@ -64,12 +66,12 @@ def run(model, seed, epochs, out):
     threshold = fp.best_threshold(validation_curve)['threshold']
     assert validation['any']['threshold'] == threshold
     log('frozen validation threshold', threshold)
-    test_curve, test, test_extra = evaluate(YEAR, {WIDTH: dict.fromkeys(('any',) + compact.TASKS, threshold)})
+    test_curve, test, test_extra = evaluate(year, {WIDTH: dict.fromkeys(('any',) + compact.TASKS, threshold)})
     fp.atomic_json(out / f'{model}_seed{seed}.json', dict(
         model=model, n_qubits=N_QUBITS if model == 'quantum' else None,
         layers=LAYERS if model == 'quantum' else None, seed=seed, epochs=epochs,
         input_sha256=data.base.source_sha256, pair_feature_columns=[col + 1 for col in compact.FEATURES[WIDTH]],
-        test_year=YEAR, validation_year=VALIDATION, training_target_years=[years[0], years[-1]],
+        test_year=year, validation_year=VALIDATION, training_target_years=[years[0], years[-1]],
         activity=activity, activity_validation_ap=activity_validation, config=model_config, training_loss=fit['loss'],
         validation=validation['any'] | validation_extra, test=test['any'] | test_extra,
         test_diagnostics={task: test[task] for task in compact.TASKS},
@@ -84,6 +86,7 @@ def main():
     parser.add_argument('--seed', type=int, default=42)
     parser.add_argument('--epochs', type=int, default=5)
     parser.add_argument('--threads', type=int, default=2)
+    parser.add_argument('--year', type=int, choices=YEARS, default=YEAR)
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     if args.epochs < 1 or args.threads < 1:
@@ -91,7 +94,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(args.threads)
     with threadpool_limits(limits=args.threads):
-        run(args.model, args.seed, args.epochs, args.out)
+        run(args.model, args.seed, args.epochs, args.out, args.year)
 
 
 if __name__ == '__main__':

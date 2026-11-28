@@ -1,0 +1,19 @@
+{
+  "graph_gradient_l1": 11.992539023514835,
+  "parameter_change_l1": 335.0092680156231,
+  "initial_loss": 0.1296395735282983,
+  "final_loss": 0.0291053817740508,
+  "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+  "samples_sha256": "ee81f768429545364e376bfd54b607937ed08f67e11f85b909d341887cb14285",
+  "last_year": 2019,
+  "window": 1,
+  "policy": "section",
+  "loss": "focal",
+  "loss_spec": {
+    "alpha": 0.25,
+    "gamma": 1.0
+  },
+  "reused": true,
+  "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_1yr_section/model_through2019_1yr_section_focal.pt",
+  "seconds": 0.005655765533447266
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "09c13b712489c192238fd2d7bbf376e2ca100146a314d2c8dbfe1f03ad07a09f",
+    "graph_gradient_l1": 30.009235703619197,
+    "parameter_change_l1": 401.7832230627537,
+    "initial_loss": 0.3609583755689008,
+    "final_loss": 0.15846601713980948,
+    "window": 3,
+    "policy": "section",
+    "loss": "bce",
+    "last_year": 2019,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_3yr_section/model_through2019_3yr_section_bce.pt",
+    "seconds": 5.156095027923584
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "09c13b712489c192238fd2d7bbf376e2ca100146a314d2c8dbfe1f03ad07a09f",
+    "graph_gradient_l1": 28.253613399574533,
+    "parameter_change_l1": 448.66374254226685,
+    "initial_loss": 0.6614906191825867,
+    "final_loss": 0.46337658379759106,
+    "window": 3,
+    "policy": "section",
+    "loss": "weighted_bce",
+    "last_year": 2019,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_3yr_section/model_through2019_3yr_section_weighted_bce.pt",
+    "seconds": 5.189790964126587
+  },
+  {
+    "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+    "samples_sha256": "09c13b712489c192238fd2d7bbf376e2ca100146a314d2c8dbfe1f03ad07a09f",
+    "graph_gradient_l1": 13.814237470855005,
+    "parameter_change_l1": 324.96661011874676,
+    "initial_loss": 0.0992297629958817,
+    "final_loss": 0.028317318430968692,
+    "window": 3,
+    "policy": "section",
+    "loss": "focal",
+    "last_year": 2019,
+    "reused": false,
+    "checkpoint": "results/analysis/simple_gnn_all_pruning_losses/jobs/through2019_3yr_section/model_through2019_3yr_section_focal.pt",
+    "seconds": 5.312820911407471
+  }
+]

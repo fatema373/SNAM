@@ -1,0 +1,88 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 59.99357940012251,
+   "auc": 65.315323530416
+  },
+  "historical": {
+   "ap": 93.85945692187782,
+   "auc": 95.43991705973077
+  },
+  "inductive": {
+   "ap": 75.37498140851008,
+   "auc": 83.67949691229096
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 59.90578505704177,
+   "auc": 65.00160383555331
+  },
+  "historical": {
+   "ap": 94.07650536681457,
+   "auc": 95.61922919903255
+  },
+  "inductive": {
+   "ap": 80.37875902263843,
+   "auc": 86.23813474070646
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 2.9212927264491406,
+   "seconds": 177,
+   "improved": true,
+   "val_random_ap": 59.99357940012251,
+   "val_random_auc": 65.315323530416,
+   "val_historical_ap": 93.85945692187782,
+   "val_historical_auc": 95.43991705973077,
+   "val_inductive_ap": 75.37498140851008,
+   "val_inductive_auc": 83.67949691229096
+  },
+  {
+   "epoch": 1,
+   "loss": 2.8948342245551233,
+   "seconds": 170,
+   "improved": false,
+   "val_random_ap": 59.76661561332857,
+   "val_random_auc": 65.23411223136347,
+   "val_historical_ap": 94.95471178048498,
+   "val_historical_auc": 96.11524452975956,
+   "val_inductive_ap": 75.61287982461072,
+   "val_inductive_auc": 83.69988642180111
+  },
+  {
+   "epoch": 2,
+   "loss": 2.887483124188551,
+   "seconds": 191,
+   "improved": false,
+   "val_random_ap": 59.62290275711265,
+   "val_random_auc": 65.23509865719417,
+   "val_historical_ap": 94.64336642337288,
+   "val_historical_auc": 95.96590305953269,
+   "val_inductive_ap": 76.01666273950381,
+   "val_inductive_auc": 83.97413818220744
+  },
+  {
+   "epoch": 3,
+   "loss": 2.8843170264026936,
+   "seconds": 173,
+   "improved": false,
+   "val_random_ap": 59.722013523189645,
+   "val_random_auc": 65.2436623157387,
+   "val_historical_ap": 95.35619171389874,
+   "val_historical_auc": 96.25665265180619,
+   "val_inductive_ap": 76.42757392019374,
+   "val_inductive_auc": 84.25920585080566
+  }
+ ],
+ "dataset": "UNvote",
+ "model": "partner_h05",
+ "seed": 0,
+ "hard": 0.5,
+ "graph": true,
+ "epochs": 10,
+ "patience": 3
+}

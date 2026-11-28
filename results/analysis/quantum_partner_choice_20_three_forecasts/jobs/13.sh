@@ -1,0 +1,1 @@
+.venv/bin/python -m src.quantum_compact_merger_trial --model classical --seed 43 --epochs 5 --threads 2 --year 2020 --out results/analysis/quantum_partner_choice_20_three_forecasts/2020 > results/analysis/quantum_partner_choice_20_three_forecasts/2020/classical_seed43.log 2>&1

@@ -1,0 +1,22 @@
+{
+  "config_digest": "648759ebee2b2d44826f72f04b0c84d3df42a49351b734c91e09305231375f76",
+  "fold": {
+    "test_year": 2015,
+    "validation_year": 2014,
+    "development_last": 2013,
+    "final_last": 2014
+  },
+  "kind": "transformer",
+  "choice": {
+    "window": 0,
+    "regularization": 0.01,
+    "repeat_offset": 9.0,
+    "thresholds": {
+      "combined": 7.080787658691406,
+      "first_time": 2.592618703842163,
+      "repeat": 7.522817969322205
+    }
+  },
+  "frozen_before_test": true,
+  "validation_combined_average_precision": 0.0011802388828321972
+}

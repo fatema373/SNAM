@@ -1,0 +1,112 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 96.663749285944,
+   "auc": 95.52170761161608
+  },
+  "historical": {
+   "ap": 87.26355641215058,
+   "auc": 80.88423238342955
+  },
+  "inductive": {
+   "ap": 81.81886356498723,
+   "auc": 73.20009915871111
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 96.74479722546198,
+   "auc": 95.70946002210405
+  },
+  "historical": {
+   "ap": 85.97664331466495,
+   "auc": 79.06899578879172
+  },
+  "inductive": {
+   "ap": 79.86126286876718,
+   "auc": 69.66685293164888
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.193968689720619,
+   "seconds": 7,
+   "improved": true,
+   "val_random_ap": 96.663749285944,
+   "val_random_auc": 95.52170761161608,
+   "val_historical_ap": 87.26355641215058,
+   "val_historical_auc": 80.88423238342955,
+   "val_inductive_ap": 81.81886356498723,
+   "val_inductive_auc": 73.20009915871111
+  },
+  {
+   "epoch": 1,
+   "loss": 0.8697519781701083,
+   "seconds": 8,
+   "improved": false,
+   "val_random_ap": 96.12501772035587,
+   "val_random_auc": 94.62483724442156,
+   "val_historical_ap": 87.49685801344921,
+   "val_historical_auc": 81.03302866384651,
+   "val_inductive_ap": 81.42962635228393,
+   "val_inductive_auc": 72.89206313477771
+  },
+  {
+   "epoch": 2,
+   "loss": 0.8504946316991534,
+   "seconds": 5,
+   "improved": false,
+   "val_random_ap": 95.88027939605114,
+   "val_random_auc": 94.13080363097619,
+   "val_historical_ap": 87.731756339106,
+   "val_historical_auc": 81.348516120734,
+   "val_inductive_ap": 81.79325481497605,
+   "val_inductive_auc": 73.52437010518493
+  },
+  {
+   "epoch": 3,
+   "loss": 0.8437636739074303,
+   "seconds": 4,
+   "improved": false,
+   "val_random_ap": 96.06549005014261,
+   "val_random_auc": 94.43847793879455,
+   "val_historical_ap": 87.92789370284345,
+   "val_historical_auc": 81.59481240115093,
+   "val_inductive_ap": 82.11015681763946,
+   "val_inductive_auc": 74.02505942853332
+  },
+  {
+   "epoch": 4,
+   "loss": 0.8391253830030047,
+   "seconds": 4,
+   "improved": false,
+   "val_random_ap": 96.46062834834278,
+   "val_random_auc": 95.1379674965224,
+   "val_historical_ap": 88.05972953383944,
+   "val_historical_auc": 81.6585729053526,
+   "val_inductive_ap": 82.28934813594934,
+   "val_inductive_auc": 74.28989988852685
+  },
+  {
+   "epoch": 5,
+   "loss": 0.8350984266972894,
+   "seconds": 3,
+   "improved": false,
+   "val_random_ap": 96.65040007259013,
+   "val_random_auc": 95.47782896491927,
+   "val_historical_ap": 88.2699147055109,
+   "val_historical_auc": 81.86329355551746,
+   "val_inductive_ap": 83.14717459509,
+   "val_inductive_auc": 75.39498682806455
+  }
+ ],
+ "dataset": "wikipedia",
+ "model": "control_h00",
+ "seed": 2,
+ "hard": 0.0,
+ "graph": false,
+ "epochs": 20,
+ "patience": 5
+}

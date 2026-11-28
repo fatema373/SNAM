@@ -1,0 +1,110 @@
+{
+  "graph_7yr_ap_seed42": [
+    "graph_7yr_ap",
+    42
+  ],
+  "graph_10yr_ap_seed42": [
+    "graph_10yr_ap",
+    42
+  ],
+  "graph_7yr_ap_wide_seed42": [
+    "graph_7yr_ap_wide",
+    42
+  ],
+  "graph_7yr_ap_spectral_seed42": [
+    "graph_7yr_ap_spectral",
+    42
+  ],
+  "graph_7yr_ap_spectral_wide_seed42": [
+    "graph_7yr_ap_spectral_wide",
+    42
+  ],
+  "features_pairwise_seed42": [
+    "features_pairwise",
+    42
+  ],
+  "features_pairwise_spectral_seed42": [
+    "features_pairwise_spectral",
+    42
+  ],
+  "ensemble_all_seed42": [
+    "ensemble_all",
+    42
+  ],
+  "ensemble_top3_seed42": [
+    "ensemble_top3",
+    42
+  ],
+  "graph_7yr_ap_seed43": [
+    "graph_7yr_ap",
+    43
+  ],
+  "graph_10yr_ap_seed43": [
+    "graph_10yr_ap",
+    43
+  ],
+  "graph_7yr_ap_wide_seed43": [
+    "graph_7yr_ap_wide",
+    43
+  ],
+  "graph_7yr_ap_spectral_seed43": [
+    "graph_7yr_ap_spectral",
+    43
+  ],
+  "graph_7yr_ap_spectral_wide_seed43": [
+    "graph_7yr_ap_spectral_wide",
+    43
+  ],
+  "features_pairwise_seed43": [
+    "features_pairwise",
+    43
+  ],
+  "features_pairwise_spectral_seed43": [
+    "features_pairwise_spectral",
+    43
+  ],
+  "ensemble_all_seed43": [
+    "ensemble_all",
+    43
+  ],
+  "ensemble_top3_seed43": [
+    "ensemble_top3",
+    43
+  ],
+  "graph_7yr_ap_seed44": [
+    "graph_7yr_ap",
+    44
+  ],
+  "graph_10yr_ap_seed44": [
+    "graph_10yr_ap",
+    44
+  ],
+  "graph_7yr_ap_wide_seed44": [
+    "graph_7yr_ap_wide",
+    44
+  ],
+  "graph_7yr_ap_spectral_seed44": [
+    "graph_7yr_ap_spectral",
+    44
+  ],
+  "graph_7yr_ap_spectral_wide_seed44": [
+    "graph_7yr_ap_spectral_wide",
+    44
+  ],
+  "features_pairwise_seed44": [
+    "features_pairwise",
+    44
+  ],
+  "features_pairwise_spectral_seed44": [
+    "features_pairwise_spectral",
+    44
+  ],
+  "ensemble_all_seed44": [
+    "ensemble_all",
+    44
+  ],
+  "ensemble_top3_seed44": [
+    "ensemble_top3",
+    44
+  ]
+}
