@@ -12,6 +12,8 @@ It builds a graph of companies, cases and sectors for each historical year. A ne
 
 [Model architecture, the 20 features and reproduction steps](docs/PARTNER_CHOICE_20_FEATURES.md)
 
+[Six-qubit quantum model with 20 features, architecture and preliminary 2025 results](docs/QUANTUM_PARTNER_CHOICE_20_FEATURES.md)
+
 ## Three-year comparison
 
 All connections are evaluated together, with one score and one threshold per model and forecast seed. The test years were **2015, 2020 and 2025**, covering **204,627,573 eligible pair-years** and **426 observed connections**. The table weights each forecast year equally and averages three training seeds for fitted models. EdgeBank is deterministic.
