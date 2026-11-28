@@ -1,0 +1,103 @@
+{
+ "best_epoch": 3,
+ "validation": {
+  "random": {
+   "ap": 65.84588663669099,
+   "auc": 70.01490610536888
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 64.04540904024658,
+   "auc": 67.5583477980353
+  },
+  "historical": {
+   "ap": 56.9654422028799,
+   "auc": 61.80408193836079
+  },
+  "inductive": {
+   "ap": 60.74621091722761,
+   "auc": 65.01412824888787
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.6222186169374622,
+   "seconds": 306,
+   "improved": true,
+   "val_random_ap": 64.33771143070992,
+   "val_random_auc": 69.06769192613088
+  },
+  {
+   "epoch": 1,
+   "loss": 0.623716075716265,
+   "seconds": 305,
+   "improved": true,
+   "val_random_ap": 65.04496349349111,
+   "val_random_auc": 69.34813335564685
+  },
+  {
+   "epoch": 2,
+   "loss": 0.6188851015554097,
+   "seconds": 343,
+   "improved": false,
+   "val_random_ap": 64.91714161560213,
+   "val_random_auc": 69.2328637339184
+  },
+  {
+   "epoch": 3,
+   "loss": 0.6136018696055351,
+   "seconds": 357,
+   "improved": true,
+   "val_random_ap": 65.84588663669099,
+   "val_random_auc": 70.01490610536888
+  },
+  {
+   "epoch": 4,
+   "loss": 0.6176673120670716,
+   "seconds": 378,
+   "improved": false,
+   "val_random_ap": 64.51441409396185,
+   "val_random_auc": 68.9087331742929
+  },
+  {
+   "epoch": 5,
+   "loss": 0.6128433464119047,
+   "seconds": 379,
+   "improved": false,
+   "val_random_ap": 65.65810436821383,
+   "val_random_auc": 69.17958127006351
+  },
+  {
+   "epoch": 6,
+   "loss": 0.6146164137544043,
+   "seconds": 366,
+   "improved": false,
+   "val_random_ap": 64.1650040581485,
+   "val_random_auc": 69.24671400493087
+  },
+  {
+   "epoch": 7,
+   "loss": 0.6162969135015219,
+   "seconds": 394,
+   "improved": false,
+   "val_random_ap": 65.14986864917806,
+   "val_random_auc": 68.95085262571868
+  },
+  {
+   "epoch": 8,
+   "loss": 0.6089689883602571,
+   "seconds": 402,
+   "improved": false,
+   "val_random_ap": 65.80743039641771,
+   "val_random_auc": 69.78844174683985
+  }
+ ],
+ "dataset": "UNtrade",
+ "model": "tgn",
+ "seed": 0,
+ "epochs": 20,
+ "patience": 5,
+ "smoke": 0
+}

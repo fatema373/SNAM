@@ -1,0 +1,16 @@
+{
+ "partner": {
+  "UNtrade": "partner_h05",
+  "UNvote": "partner_h00",
+  "lastfm": "partner_h10",
+  "reddit": "partner_h00",
+  "wikipedia": "partner_h10"
+ },
+ "control": {
+  "UNtrade": "control_h00",
+  "UNvote": "control_h10",
+  "lastfm": "control_h00",
+  "reddit": "control_h00",
+  "wikipedia": "control_h05"
+ }
+}

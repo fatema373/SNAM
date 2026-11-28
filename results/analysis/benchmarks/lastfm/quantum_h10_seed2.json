@@ -1,0 +1,89 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 86.91990635377019,
+   "auc": 86.40870803513107
+  },
+  "historical": {
+   "ap": 88.98549022155787,
+   "auc": 88.81821446896329
+  },
+  "inductive": {
+   "ap": 69.45470638920742,
+   "auc": 66.432864781839
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 88.48289369465299,
+   "auc": 87.86136281637543
+  },
+  "historical": {
+   "ap": 90.68241300113297,
+   "auc": 90.45735309315764
+  },
+  "inductive": {
+   "ap": 73.17784119890895,
+   "auc": 69.11192598109491
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 2.0266465284115847,
+   "seconds": 1887,
+   "improved": true,
+   "val_random_ap": 86.91990635377019,
+   "val_random_auc": 86.40870803513107,
+   "val_historical_ap": 88.98549022155787,
+   "val_historical_auc": 88.81821446896329,
+   "val_inductive_ap": 69.45470638920742,
+   "val_inductive_auc": 66.432864781839
+  },
+  {
+   "epoch": 1,
+   "loss": 1.92487720593472,
+   "seconds": 1875,
+   "improved": false,
+   "val_random_ap": 86.65568485554235,
+   "val_random_auc": 86.12892857345716,
+   "val_historical_ap": 89.14216308575404,
+   "val_historical_auc": 88.90394109558567,
+   "val_inductive_ap": 69.54832939983237,
+   "val_inductive_auc": 67.04620672043774
+  },
+  {
+   "epoch": 2,
+   "loss": 1.9098002505882972,
+   "seconds": 1827,
+   "improved": false,
+   "val_random_ap": 86.73581874397134,
+   "val_random_auc": 86.26064106505542,
+   "val_historical_ap": 89.22773600144316,
+   "val_historical_auc": 88.97661510252478,
+   "val_inductive_ap": 70.07110921213653,
+   "val_inductive_auc": 67.68060581210416
+  },
+  {
+   "epoch": 3,
+   "loss": 1.9011080277909478,
+   "seconds": 1735,
+   "improved": false,
+   "val_random_ap": 86.85361868486788,
+   "val_random_auc": 86.3488420356328,
+   "val_historical_ap": 89.36011169001853,
+   "val_historical_auc": 89.11400247673548,
+   "val_inductive_ap": 70.5247504769647,
+   "val_inductive_auc": 67.98900722430491
+  }
+ ],
+ "dataset": "lastfm",
+ "model": "quantum_h10",
+ "seed": 2,
+ "hard": 1.0,
+ "graph": true,
+ "quantum_qubits": 6,
+ "epochs": 10,
+ "patience": 3
+}

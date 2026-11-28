@@ -30,6 +30,10 @@ The 20-feature model achieved **4.92 times the full-population average precision
 
 [Three-year averages](results/analysis/partner_choice_20_features/all_connections_three_year_average.csv) · [Results by year](results/analysis/partner_choice_20_features/all_connections_by_year.csv) · [Per-seed metrics and thresholds](results/analysis/partner_choice_20_features/all_connections_by_year_and_seed.csv)
 
+## Classical and quantum benchmarks
+
+The 20-feature models were also tested on Wikipedia, Reddit, LastFM, UN Trade, UN Vote and OLD201k. The [benchmark guide and results](docs/BENCHMARKS_20_FEATURES.md) include the preliminary 2025 quantum merger forecast, published comparison values, raw run records and commands to reproduce the quick screens.
+
 ## Start working
 
 Install the project environment and run the tests from the repository root.

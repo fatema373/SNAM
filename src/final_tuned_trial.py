@@ -272,7 +272,8 @@ def listwise(model, rows, z, h, hist, act, base, ready):
     return loss + F.binary_cross_entropy_with_logits(q, torch.from_numpy(rows['has_partner']))
 
 
-def fit_partner(data, evidence, config, years, seed, epochs, *, view=None):
+def fit_partner(data, evidence, config, years, seed, epochs, *, view=None, log_epoch=None,
+                model_class=None):
     from src import case_partner_graph as cp
 
     cfg = PARTNER[config]
@@ -302,10 +303,11 @@ def fit_partner(data, evidence, config, years, seed, epochs, *, view=None):
                         (torch.from_numpy(x) - mean) / scale, torch.from_numpy(evidence.pair(t, keys)))
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
-    model = PartnerModel(z[next(iter(z))].shape[1], cfg)
+    model_type = PartnerModel if model_class is None else model_class
+    model = model_type(z[next(iter(z))].shape[1], cfg)
     optimizer = torch.optim.AdamW(model.parameters(), lr=fm.PARTNER_LR, weight_decay=.001)
     history = []
-    for _ in range(epochs):
+    for epoch in range(epochs):
         model.train()
         total = 0.
         for t in rng.permutation(list(rows)):
@@ -331,6 +333,8 @@ def fit_partner(data, evidence, config, years, seed, epochs, *, view=None):
             optimizer.step()
             total += loss.item()
         history.append(total / len(rows))
+        if log_epoch is not None:
+            log_epoch(epoch + 1, history[-1])
     return dict(model=model.eval(), mean=mean, scale=scale, cfg=cfg, loss=history)
 
 

@@ -8,6 +8,7 @@ The three forecasts for 2015, 2020 and 2025 cover **204.6 million eligible pair-
 
 - [Project overview and literature comparison](README.md)
 - [Architecture, feature definitions and setup commands](docs/PARTNER_CHOICE_20_FEATURES.md)
+- [Classical and quantum benchmarks, results and setup](docs/BENCHMARKS_20_FEATURES.md)
 - [Results by year and seed](results/analysis/partner_choice_20_features/all_connections_by_year_and_seed.csv)
 - [Checkpoints and evaluation records](results/analysis/partner_choice_20_features/)
 - [Cleaned merger dataset and preparation workflow](docs/PREPROCESSING_AND_GRAPH.md)
