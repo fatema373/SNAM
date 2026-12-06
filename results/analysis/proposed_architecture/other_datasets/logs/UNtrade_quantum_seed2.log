@@ -1,0 +1,4 @@
+UNtrade quantum 27.4 epoch 0 loss 2.8324 val {'random': 64.41, 'historical': 91.69, 'inductive': 90.77} improved
+UNtrade quantum 58.2 epoch 1 loss 2.5347 val {'random': 65.35, 'historical': 91.78, 'inductive': 90.67} improved
+UNtrade quantum 89.5 epoch 2 loss 2.4914 val {'random': 65.41, 'historical': 92.49, 'inductive': 90.69} improved
+UNtrade quantum 91.3 test {'random': {'ap': 64.50930135313766, 'auc': 70.12519935193012}, 'historical': {'ap': 93.25380987977273, 'auc': 93.48617014395859}, 'inductive': {'ap': 89.08886754606065, 'auc': 89.89855826331788}}

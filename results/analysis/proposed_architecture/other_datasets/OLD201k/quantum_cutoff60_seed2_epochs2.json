@@ -1,0 +1,131 @@
+{
+  "model": "quantum",
+  "dataset": "OLD201k",
+  "cutoff": 0.6,
+  "cutoff_year": 2013.483606557377,
+  "seed": 2,
+  "pair_features": [
+    "pop",
+    "pop_type",
+    "pop_court",
+    "pop_state",
+    "pop_recent",
+    "book_type",
+    "gap",
+    "after",
+    "same_court",
+    "same_type",
+    "same_state",
+    "u_out",
+    "u_in",
+    "chain",
+    "cocite",
+    "u_visible",
+    "is_case",
+    "target_outdegree",
+    "recent_citation_share",
+    "same_court_citation_share"
+  ],
+  "training_negatives_per_positive": 4,
+  "max_epochs": 2,
+  "best_validation": {
+    "CC_ap": 80.91859125196208,
+    "CC_auc": 81.8012884471083,
+    "CL_ap": 97.97266736320354,
+    "CL_auc": 97.90055969705736,
+    "macro_ap": 89.4456293075828,
+    "macro_auc": 89.85092407208283,
+    "micro_ap": 97.19424117172233,
+    "micro_auc": 97.12527024930748,
+    "epoch": 1
+  },
+  "epoch_history": [
+    {
+      "epoch": 0,
+      "loss": 0.8760474949287047,
+      "val_CC_ap": 79.82431641440274,
+      "val_CC_auc": 80.97362667522411,
+      "val_CL_ap": 97.97145585344057,
+      "val_CL_auc": 97.91113981973827,
+      "val_macro_ap": 88.89788613392166,
+      "val_macro_auc": 89.44238324748119,
+      "val_micro_ap": 97.28350087152108,
+      "val_micro_auc": 97.22422985041553
+    },
+    {
+      "epoch": 1,
+      "loss": 0.2860614470164945,
+      "val_CC_ap": 80.91859125196208,
+      "val_CC_auc": 81.8012884471083,
+      "val_CL_ap": 97.97266736320354,
+      "val_CL_auc": 97.90055969705736,
+      "val_macro_ap": 89.4456293075828,
+      "val_macro_auc": 89.85092407208283,
+      "val_micro_ap": 97.19424117172233,
+      "val_micro_auc": 97.12527024930748
+    }
+  ],
+  "test_draws": [
+    {
+      "draw": 0,
+      "held_out_citations": 620493,
+      "CC_ap": 79.48740627485718,
+      "CC_auc": 78.51610302154415,
+      "CL_ap": 97.53248058866798,
+      "CL_auc": 97.60839010785492,
+      "macro_ap": 88.50994343176258,
+      "macro_auc": 88.06224656469954,
+      "micro_ap": 96.53108981103995,
+      "micro_auc": 96.57811627781597
+    },
+    {
+      "draw": 1,
+      "held_out_citations": 620493,
+      "CC_ap": 79.38205654024135,
+      "CC_auc": 78.3841853747012,
+      "CL_ap": 97.55283359204452,
+      "CL_auc": 97.62992752243898,
+      "macro_ap": 88.46744506614294,
+      "macro_auc": 88.0070564485701,
+      "micro_ap": 96.54585667530567,
+      "micro_auc": 96.59129987147172
+    },
+    {
+      "draw": 2,
+      "held_out_citations": 620493,
+      "CC_ap": 79.27548908648103,
+      "CC_auc": 78.23601511446341,
+      "CL_ap": 97.56966811609456,
+      "CL_auc": 97.64605617100321,
+      "macro_ap": 88.4225786012878,
+      "macro_auc": 87.94103564273331,
+      "micro_ap": 96.56347304573293,
+      "micro_auc": 96.60834111822815
+    },
+    {
+      "draw": 3,
+      "held_out_citations": 620493,
+      "CC_ap": 79.58098062897105,
+      "CC_auc": 78.55090927017446,
+      "CL_ap": 97.55016779184258,
+      "CL_auc": 97.6213663980579,
+      "macro_ap": 88.56557421040682,
+      "macro_auc": 88.08613783411619,
+      "micro_ap": 96.54510058590698,
+      "micro_auc": 96.58588258326488
+    },
+    {
+      "draw": 4,
+      "held_out_citations": 620493,
+      "CC_ap": 79.1307205486616,
+      "CC_auc": 78.11373598832476,
+      "CL_ap": 97.56622022381995,
+      "CL_auc": 97.64311877107524,
+      "macro_ap": 88.34847038624078,
+      "macro_auc": 87.8784273797,
+      "micro_ap": 96.5592581326147,
+      "micro_auc": 96.60446846869473
+    }
+  ],
+  "qubits": 6
+}

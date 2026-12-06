@@ -1,0 +1,8 @@
+classical 0.2 0.4 training citations 11122 validation citations 2775
+classical 0.2 1.3 epoch 0 loss 1.544 val macro AP 81.46
+classical 0.2 1.4 epoch 1 loss 1.2975 val macro AP 85.56
+classical 0.2 4.0 draw 0 80.96253777586202 81.6846544504636
+classical 0.2 6.4 draw 1 80.83253319143104 81.56812040867483
+classical 0.2 8.9 draw 2 80.97507638025505 81.71837150468065
+classical 0.2 11.4 draw 3 80.94387431928659 81.69827408721073
+classical 0.2 13.9 draw 4 81.0105781408991 81.66978740868578

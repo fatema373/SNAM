@@ -1,0 +1,9 @@
+Model,Cut-off,Macro average precision (%),Macro ROC-AUC (%),Pooled average precision (%),Pooled ROC-AUC (%)
+Classical Partner-Choice Temporal Graph Neural Network (new),20%,75.89 ± 4.44,78.69 ± 2.71,87.30 ± 7.94,91.71 ± 3.21
+Classical Partner-Choice Temporal Graph Neural Network (new),40%,86.03 ± 0.61,86.03 ± 0.35,96.60 ± 0.26,96.58 ± 0.25
+Classical Partner-Choice Temporal Graph Neural Network (new),60%,89.16 ± 0.12,88.54 ± 0.19,96.17 ± 0.29,95.93 ± 0.54
+Classical Partner-Choice Temporal Graph Neural Network (new),80%,90.83 ± 0.39,90.03 ± 0.30,96.31 ± 0.20,96.15 ± 0.32
+Quantum Partner-Choice Temporal Graph Neural Network (new),20%,75.67 ± 4.44,78.52 ± 2.59,86.25 ± 6.98,91.24 ± 2.62
+Quantum Partner-Choice Temporal Graph Neural Network (new),40%,85.90 ± 1.09,85.81 ± 0.70,96.49 ± 0.25,96.50 ± 0.22
+Quantum Partner-Choice Temporal Graph Neural Network (new),60%,88.92 ± 0.43,88.47 ± 0.46,96.42 ± 0.29,96.45 ± 0.27
+Quantum Partner-Choice Temporal Graph Neural Network (new),80%,90.87 ± 0.24,89.95 ± 0.23,96.51 ± 0.21,96.41 ± 0.31

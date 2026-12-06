@@ -1,0 +1,4 @@
+wikipedia quantum 39.5 epoch 0 loss 3.2259 val {'random': 94.12, 'historical': 89.31, 'inductive': 81.41} improved
+wikipedia quantum 71.3 epoch 1 loss 2.4033 val {'random': 95.65, 'historical': 89.4, 'inductive': 83.12} improved
+wikipedia quantum 111.3 epoch 2 loss 2.1235 val {'random': 96.03, 'historical': 89.91, 'inductive': 84.8} improved
+wikipedia quantum 116.9 test {'random': {'ap': 95.68858644833527, 'auc': 94.01891713828388}, 'historical': {'ap': 88.68658022502004, 'auc': 85.55321804912444}, 'inductive': {'ap': 83.94595279722652, 'auc': 77.48403966348447}}

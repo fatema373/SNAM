@@ -1,0 +1,9 @@
+quantum_nolegal 2015 42 19.5 epoch 1 loss 5.4844
+quantum_nolegal 2015 42 30.1 epoch 2 loss 5.0306
+quantum_nolegal 2015 42 41.0 epoch 3 loss 4.8464
+quantum_nolegal 2015 42 51.7 epoch 4 loss 4.8078
+quantum_nolegal 2015 42 62.1 epoch 5 loss 4.7899
+quantum_nolegal 2015 42 62.1 scoring 2014
+quantum_nolegal 2015 42 107.9 validation threshold 4.268011204898357
+quantum_nolegal 2015 42 107.9 scoring 2015
+quantum_nolegal 2015 42 148.3 done average precision 0.0018737842225066362

@@ -1,0 +1,4 @@
+UNvote quantum 64.9 epoch 0 loss 2.5204 val {'random': 59.69, 'historical': 93.64, 'inductive': 78.81} improved
+UNvote quantum 129.3 epoch 1 loss 2.3975 val {'random': 59.8, 'historical': 94.58, 'inductive': 78.73} improved
+UNvote quantum 194.4 epoch 2 loss 2.3903 val {'random': 59.88, 'historical': 94.68, 'inductive': 78.94} improved
+UNvote quantum 198.1 test {'random': {'ap': 59.74569538142954, 'auc': 64.90076189917295}, 'historical': {'ap': 93.99606943417601, 'auc': 95.4375977728872}, 'inductive': {'ap': 80.8979384429427, 'auc': 86.4793687741925}}

@@ -1,0 +1,14 @@
+Model,Source,Runs,Macro average precision (%),Macro ROC-AUC (%),Pooled average precision (%),Pooled ROC-AUC (%)
+Heterogeneous Graph Enrichment,Published,as published,88.10,85.90,not reported,not reported
+Earlier citation version without the temporal graph,Earlier runs,3,88.01,87.13,95.47,94.07
+"Earlier citation version, setting chosen on validation",Earlier runs,3,86.61,86.69,94.40,94.26
+Relational Graph Convolutional Network,Published,as published,85.90,82.80,not reported,not reported
+Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,85.48 ± 1.33,85.82 ± 0.76,94.09 ± 2.05,95.09 ± 0.95
+Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,85.34 ± 1.51,85.69 ± 0.90,93.92 ± 1.76,95.15 ± 0.69
+Earlier citation version with the temporal graph,Earlier runs,3,85.21,85.52,93.67,93.25
+Court-type popularity count (untrained),Earlier runs,3,83.84,84.20,94.52,94.26
+Visible popularity count (untrained),Earlier runs,3,83.84,84.25,94.54,94.31
+Variational Graph Autoencoder,Published,as published,82.90,82.70,not reported,not reported
+Graph Convolutional Network,Published,as published,80.40,81.70,not reported,not reported
+Graph Attention Network,Published,as published,79.60,81.20,not reported,not reported
+Text-only stochastic gradient descent,Published,as published,72.10,72.60,not reported,not reported

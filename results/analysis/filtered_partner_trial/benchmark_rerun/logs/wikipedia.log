@@ -1,0 +1,4 @@
+wikipedia classical 5.5 epoch 0 loss 3.0402 val {'random': 92.23, 'historical': 87.53, 'inductive': 78.9} improved
+wikipedia classical 9.8 epoch 1 loss 2.2243 val {'random': 95.52, 'historical': 89.53, 'inductive': 83.72} improved
+wikipedia classical 14.1 epoch 2 loss 1.9997 val {'random': 95.84, 'historical': 90.19, 'inductive': 85.15} improved
+wikipedia classical 15.1 test {'random': {'ap': 95.65875312763144, 'auc': 94.02102681548811}, 'historical': {'ap': 89.15405932868688, 'auc': 86.52122391813869}, 'inductive': {'ap': 84.67330243101107, 'auc': 78.411509818213}}

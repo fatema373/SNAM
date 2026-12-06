@@ -1,0 +1,4 @@
+reddit quantum 225.9 epoch 0 loss 1.2647 val {'random': 98.46, 'historical': 84.48, 'inductive': 85.77} improved
+reddit quantum 411.0 epoch 1 loss 0.7983 val {'random': 98.53, 'historical': 84.94, 'inductive': 87.24} improved
+reddit quantum 595.0 epoch 2 loss 0.7694 val {'random': 98.61, 'historical': 85.26, 'inductive': 88.15} improved
+reddit quantum 601.0 test {'random': {'ap': 98.746537737229, 'auc': 98.4963769682326}, 'historical': {'ap': 86.96556279362741, 'auc': 83.9825523402641}, 'inductive': {'ap': 89.0813854547188, 'auc': 82.27398314361398}}

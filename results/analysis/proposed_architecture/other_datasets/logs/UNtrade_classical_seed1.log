@@ -1,0 +1,4 @@
+UNtrade classical 6.7 epoch 0 loss 2.6667 val {'random': 64.85, 'historical': 92.45, 'inductive': 90.76} improved
+UNtrade classical 11.9 epoch 1 loss 2.4714 val {'random': 64.99, 'historical': 92.74, 'inductive': 90.84} improved
+UNtrade classical 17.5 epoch 2 loss 2.4452 val {'random': 65.55, 'historical': 91.91, 'inductive': 90.46} improved
+UNtrade classical 18.7 test {'random': {'ap': 65.01314381598743, 'auc': 70.61533231191885}, 'historical': {'ap': 92.83522494324717, 'auc': 93.26660403165211}, 'inductive': {'ap': 88.95784938701016, 'auc': 89.6824798412058}}

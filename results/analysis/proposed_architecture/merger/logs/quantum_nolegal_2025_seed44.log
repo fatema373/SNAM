@@ -1,0 +1,9 @@
+quantum_nolegal 2025 44 81.9 epoch 1 loss 5.0839
+quantum_nolegal 2025 44 145.8 epoch 2 loss 4.824
+quantum_nolegal 2025 44 212.8 epoch 3 loss 4.7829
+quantum_nolegal 2025 44 268.0 epoch 4 loss 4.7677
+quantum_nolegal 2025 44 314.5 epoch 5 loss 4.7471
+quantum_nolegal 2025 44 314.5 scoring 2024
+quantum_nolegal 2025 44 428.0 validation threshold 2.50371590256691
+quantum_nolegal 2025 44 428.0 scoring 2025
+quantum_nolegal 2025 44 548.3 done average precision 0.014358219787319037

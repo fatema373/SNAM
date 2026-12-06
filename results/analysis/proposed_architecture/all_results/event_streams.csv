@@ -1,0 +1,238 @@
+Dataset,Negatives,Model,Source,Runs,Average precision (%),ROC-AUC (%)
+Wikipedia,random,DyGFormer (our rerun),Earlier reruns,3,99.23 ± 0.03,99.18
+Wikipedia,random,DyGFormer,Published,as published,99.03 ± 0.02,98.91 ± 0.02
+Wikipedia,random,Causal Anonymous Walk Network,Published,as published,98.76 ± 0.03,98.54 ± 0.04
+Wikipedia,random,Temporal Graph Network,Published,as published,98.45 ± 0.06,98.37 ± 0.07
+Wikipedia,random,Temporal Graph Network (our rerun),Earlier reruns,3,98.22 ± 0.08,98.15
+Wikipedia,random,GraphMixer,Published,as published,97.25 ± 0.03,96.92 ± 0.03
+Wikipedia,random,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,97.18 ± 0.07,96.67
+Wikipedia,random,Temporal Graph Attention Network,Published,as published,96.94 ± 0.06,96.67 ± 0.07
+Wikipedia,random,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,96.72 ± 0.35,96.36
+Wikipedia,random,JODIE,Published,as published,96.50 ± 0.14,96.33 ± 0.07
+Wikipedia,random,Temporal Contrastive Learning,Published,as published,96.47 ± 0.16,95.84 ± 0.18
+Wikipedia,random,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,95.99 ± 0.27,94.49 ± 0.41
+Wikipedia,random,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,95.54 ± 0.13,93.88 ± 0.18
+Wikipedia,random,DyRep,Published,as published,94.86 ± 0.06,94.37 ± 0.09
+Wikipedia,random,EdgeBank (our rerun),Earlier reruns,1,90.37 ± 0.00,90.78
+Wikipedia,random,EdgeBank,Published,as published,90.37 ± 0.00,90.78 ± 0.00
+Wikipedia,historical,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,92.08 ± 0.86,90.53
+Wikipedia,historical,GraphMixer,Published,as published,90.90 ± 0.10,87.68 ± 0.17
+Wikipedia,historical,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,90.45 ± 0.30,87.54
+Wikipedia,historical,Temporal Contrastive Learning,Published,as published,89.05 ± 0.39,85.76 ± 0.46
+Wikipedia,historical,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,88.90 ± 0.24,86.11 ± 0.37
+Wikipedia,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,88.65 ± 0.37,85.31 ± 0.58
+Wikipedia,historical,Temporal Graph Network (our rerun),Earlier reruns,3,87.55 ± 0.61,83.21
+Wikipedia,historical,Temporal Graph Attention Network,Published,as published,87.38 ± 0.22,82.87 ± 0.22
+Wikipedia,historical,Temporal Graph Network,Published,as published,86.86 ± 0.33,82.74 ± 0.32
+Wikipedia,historical,JODIE,Published,as published,83.01 ± 0.66,80.77 ± 0.73
+Wikipedia,historical,DyGFormer,Published,as published,82.23 ± 2.54,78.80 ± 1.95
+Wikipedia,historical,DyRep,Published,as published,79.93 ± 0.56,77.74 ± 0.33
+Wikipedia,historical,DyGFormer (our rerun),Earlier reruns,3,78.20 ± 4.44,78.32
+Wikipedia,historical,EdgeBank,Published,as published,73.35 ± 0.00,77.27 ± 0.00
+Wikipedia,historical,EdgeBank (our rerun),Earlier reruns,1,73.09 ± 0.00,77.10
+Wikipedia,historical,Causal Anonymous Walk Network,Published,as published,71.21 ± 1.67,67.84 ± 0.64
+Wikipedia,inductive,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,88.74 ± 1.07,84.34
+Wikipedia,inductive,GraphMixer,Published,as published,88.59 ± 0.17,84.28 ± 0.30
+Wikipedia,inductive,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,87.70 ± 0.72,82.55
+Wikipedia,inductive,Temporal Graph Attention Network,Published,as published,87.00 ± 0.16,81.93 ± 0.22
+Wikipedia,inductive,Temporal Contrastive Learning,Published,as published,86.76 ± 0.72,82.19 ± 0.48
+Wikipedia,inductive,Temporal Graph Network (our rerun),Earlier reruns,3,86.29 ± 1.29,81.38
+Wikipedia,inductive,Temporal Graph Network,Published,as published,85.62 ± 0.44,80.97 ± 0.31
+Wikipedia,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,84.17 ± 0.66,77.73 ± 0.93
+Wikipedia,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,84.12 ± 0.51,77.74 ± 0.62
+Wikipedia,inductive,EdgeBank (our rerun),Earlier reruns,1,80.65 ± 0.00,81.74
+Wikipedia,inductive,EdgeBank,Published,as published,80.63 ± 0.00,81.73 ± 0.00
+Wikipedia,inductive,DyGFormer,Published,as published,78.29 ± 5.38,75.09 ± 3.70
+Wikipedia,inductive,JODIE,Published,as published,75.65 ± 0.79,70.96 ± 0.78
+Wikipedia,inductive,Causal Anonymous Walk Network,Published,as published,74.06 ± 2.62,70.95 ± 0.95
+Wikipedia,inductive,DyRep,Published,as published,70.21 ± 1.58,67.36 ± 0.96
+Wikipedia,inductive,DyGFormer (our rerun),Earlier reruns,3,64.95 ± 8.26,67.65
+Reddit,random,DyGFormer (our rerun),Earlier reruns,3,99.25 ± 0.01,99.19
+Reddit,random,DyGFormer,Published,as published,99.22 ± 0.01,99.15 ± 0.01
+Reddit,random,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,99.14 ± 0.08,99.09
+Reddit,random,Causal Anonymous Walk Network,Published,as published,99.11 ± 0.01,99.01 ± 0.01
+Reddit,random,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,99.03 ± 0.05,98.94
+Reddit,random,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,98.98 ± 0.03,98.81 ± 0.05
+Reddit,random,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,98.85 ± 0.10,98.65 ± 0.15
+Reddit,random,Temporal Graph Network,Published,as published,98.63 ± 0.06,98.60 ± 0.06
+Reddit,random,Temporal Graph Attention Network,Published,as published,98.52 ± 0.02,98.47 ± 0.02
+Reddit,random,Temporal Graph Network (our rerun),Earlier reruns,3,98.48 ± 0.05,98.45
+Reddit,random,JODIE,Published,as published,98.31 ± 0.14,98.31 ± 0.05
+Reddit,random,DyRep,Published,as published,98.22 ± 0.04,98.17 ± 0.05
+Reddit,random,Temporal Contrastive Learning,Published,as published,97.53 ± 0.02,97.42 ± 0.02
+Reddit,random,GraphMixer,Published,as published,97.31 ± 0.01,97.17 ± 0.02
+Reddit,random,EdgeBank,Published,as published,94.86 ± 0.00,95.37 ± 0.00
+Reddit,random,EdgeBank (our rerun),Earlier reruns,1,94.86 ± 0.00,95.37
+Reddit,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,86.27 ± 0.66,83.16 ± 0.74
+Reddit,historical,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,86.26 ± 0.19,83.47
+Reddit,historical,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,85.72 ± 0.53,83.48
+Reddit,historical,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,83.89 ± 0.89,80.67 ± 0.75
+Reddit,historical,DyGFormer,Published,as published,81.57 ± 0.67,80.54 ± 0.29
+Reddit,historical,Temporal Graph Network,Published,as published,81.22 ± 0.61,81.11 ± 0.19
+Reddit,historical,Causal Anonymous Walk Network,Published,as published,80.82 ± 0.45,80.27 ± 0.30
+Reddit,historical,JODIE,Published,as published,80.03 ± 0.36,80.52 ± 0.32
+Reddit,historical,DyRep,Published,as published,79.83 ± 0.31,80.15 ± 0.18
+Reddit,historical,Temporal Graph Network (our rerun),Earlier reruns,3,79.74 ± 0.36,80.26
+Reddit,historical,Temporal Graph Attention Network,Published,as published,79.55 ± 0.20,79.33 ± 0.16
+Reddit,historical,DyGFormer (our rerun),Earlier reruns,3,79.50 ± 1.24,79.92
+Reddit,historical,GraphMixer,Published,as published,78.44 ± 0.18,77.80 ± 0.12
+Reddit,historical,Temporal Contrastive Learning,Published,as published,77.14 ± 0.16,76.49 ± 0.16
+Reddit,historical,EdgeBank (our rerun),Earlier reruns,1,73.66 ± 0.00,78.63
+Reddit,historical,EdgeBank,Published,as published,73.59 ± 0.00,78.58 ± 0.00
+Reddit,inductive,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,92.62 ± 0.38,87.84
+Reddit,inductive,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,92.57 ± 0.23,87.79
+Reddit,inductive,Causal Anonymous Walk Network,Published,as published,91.67 ± 0.24,88.04 ± 0.29
+Reddit,inductive,DyGFormer (our rerun),Earlier reruns,3,91.46 ± 0.55,86.67
+Reddit,inductive,DyGFormer,Published,as published,91.11 ± 0.40,86.23 ± 0.51
+Reddit,inductive,Temporal Graph Attention Network,Published,as published,89.59 ± 0.24,87.13 ± 0.20
+Reddit,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,88.49 ± 0.58,81.52 ± 0.76
+Reddit,inductive,Temporal Graph Network,Published,as published,88.10 ± 0.24,84.56 ± 0.24
+Reddit,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,87.85 ± 0.10,81.54 ± 0.10
+Reddit,inductive,Temporal Contrastive Learning,Published,as published,87.45 ± 0.29,84.67 ± 0.29
+Reddit,inductive,Temporal Graph Network (our rerun),Earlier reruns,3,87.24 ± 0.25,84.05
+Reddit,inductive,JODIE,Published,as published,86.98 ± 0.16,83.51 ± 0.15
+Reddit,inductive,DyRep,Published,as published,86.30 ± 0.26,82.90 ± 0.31
+Reddit,inductive,EdgeBank (our rerun),Earlier reruns,1,85.57 ± 0.00,85.97
+Reddit,inductive,EdgeBank,Published,as published,85.48 ± 0.00,85.93 ± 0.00
+Reddit,inductive,GraphMixer,Published,as published,85.26 ± 0.11,82.21 ± 0.13
+LastFM,random,DyGFormer,Published,as published,93.00 ± 0.12,93.05 ± 0.10
+LastFM,random,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,90.72 ± 0.69,90.73
+LastFM,random,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,88.20 ± 0.11,87.58
+LastFM,random,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,87.57 ± 0.13,86.09 ± 0.26
+LastFM,random,Causal Anonymous Walk Network,Published,as published,86.99 ± 0.06,85.92 ± 0.10
+LastFM,random,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,86.35 ± 0.58,85.02 ± 0.56
+LastFM,random,EdgeBank (our rerun),Earlier reruns,1,79.29 ± 0.00,83.77
+LastFM,random,EdgeBank,Published,as published,79.29 ± 0.00,83.77 ± 0.00
+LastFM,random,Temporal Graph Network,Published,as published,77.07 ± 3.97,78.47 ± 2.94
+LastFM,random,GraphMixer,Published,as published,75.61 ± 0.24,73.53 ± 0.12
+LastFM,random,Temporal Graph Attention Network,Published,as published,73.42 ± 0.21,71.59 ± 0.18
+LastFM,random,Temporal Graph Network (our rerun),Earlier reruns,3,72.86 ± 2.16,73.45
+LastFM,random,DyRep,Published,as published,71.92 ± 2.21,71.16 ± 1.89
+LastFM,random,JODIE,Published,as published,70.85 ± 2.13,70.49 ± 1.66
+LastFM,random,Temporal Contrastive Learning,Published,as published,67.27 ± 2.16,64.06 ± 1.16
+LastFM,historical,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,90.79 ± 0.18,90.47
+LastFM,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,90.20 ± 0.06,90.02 ± 0.07
+LastFM,historical,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,90.00 ± 0.35,89.87 ± 0.39
+LastFM,historical,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,87.04 ± 2.91,84.38
+LastFM,historical,DyGFormer,Published,as published,81.57 ± 0.48,78.78 ± 0.35
+LastFM,historical,Temporal Graph Network (our rerun),Earlier reruns,3,77.16 ± 4.55,76.64
+LastFM,historical,Temporal Graph Network,Published,as published,76.87 ± 4.64,77.97 ± 3.04
+LastFM,historical,DyRep,Published,as published,74.92 ± 2.46,74.65 ± 1.98
+LastFM,historical,JODIE,Published,as published,74.35 ± 3.81,75.22 ± 2.36
+LastFM,historical,EdgeBank (our rerun),Earlier reruns,1,73.21 ± 0.00,78.22
+LastFM,historical,EdgeBank,Published,as published,73.03 ± 0.00,78.09 ± 0.00
+LastFM,historical,GraphMixer,Published,as published,72.47 ± 0.49,64.21 ± 0.73
+LastFM,historical,Temporal Graph Attention Network,Published,as published,71.59 ± 0.24,64.27 ± 0.26
+LastFM,historical,Causal Anonymous Walk Network,Published,as published,69.86 ± 0.43,67.88 ± 0.24
+LastFM,historical,Temporal Contrastive Learning,Published,as published,59.30 ± 2.31,47.24 ± 3.13
+LastFM,inductive,EdgeBank,Published,as published,75.49 ± 0.00,77.37 ± 0.00
+LastFM,inductive,EdgeBank (our rerun),Earlier reruns,1,75.47 ± 0.00,77.36
+LastFM,inductive,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,74.61 ± 2.20,68.31
+LastFM,inductive,DyGFormer,Published,as published,73.97 ± 0.50,69.25 ± 0.36
+LastFM,inductive,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,73.79 ± 0.91,69.71
+LastFM,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,73.57 ± 0.21,68.40 ± 0.13
+LastFM,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,72.41 ± 0.91,67.90 ± 0.57
+LastFM,inductive,Temporal Graph Attention Network,Published,as published,71.13 ± 0.17,63.99 ± 0.21
+LastFM,inductive,Temporal Graph Network (our rerun),Earlier reruns,3,68.84 ± 4.65,66.43
+LastFM,inductive,GraphMixer,Published,as published,68.12 ± 0.33,60.22 ± 0.32
+LastFM,inductive,Causal Anonymous Walk Network,Published,as published,67.48 ± 0.77,67.92 ± 0.44
+LastFM,inductive,Temporal Graph Network,Published,as published,65.95 ± 5.98,65.46 ± 4.27
+LastFM,inductive,DyRep,Published,as published,64.41 ± 2.70,62.15 ± 2.12
+LastFM,inductive,JODIE,Published,as published,62.67 ± 4.49,61.32 ± 3.49
+LastFM,inductive,Temporal Contrastive Learning,Published,as published,58.21 ± 0.89,46.93 ± 2.59
+UN Trade,random,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,68.23 ± 0.15,72.38
+UN Trade,random,DyGFormer,Published,as published,66.46 ± 1.29,70.20 ± 1.44
+UN Trade,random,Causal Anonymous Walk Network,Published,as published,65.39 ± 0.12,68.54 ± 0.18
+UN Trade,random,Temporal Graph Network,Published,as published,65.03 ± 1.37,69.10 ± 1.67
+UN Trade,random,JODIE,Published,as published,64.94 ± 0.31,69.62 ± 0.44
+UN Trade,random,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,64.53 ± 1.66,70.24 ± 0.81
+UN Trade,random,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,64.03 ± 1.29,70.11 ± 0.59
+UN Trade,random,Temporal Graph Network (our rerun),Earlier reruns,3,63.46 ± 0.65,67.57
+UN Trade,random,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,63.37 ± 0.59,69.67
+UN Trade,random,DyRep,Published,as published,63.21 ± 0.93,67.44 ± 0.83
+UN Trade,random,GraphMixer,Published,as published,62.61 ± 0.27,65.52 ± 0.51
+UN Trade,random,Temporal Contrastive Learning,Published,as published,62.21 ± 0.03,64.72 ± 0.05
+UN Trade,random,Temporal Graph Attention Network,Published,as published,61.47 ± 0.18,64.01 ± 0.12
+UN Trade,random,EdgeBank,Published,as published,60.41 ± 0.00,66.75 ± 0.00
+UN Trade,random,EdgeBank (our rerun),Earlier reruns,1,60.41 ± 0.00,66.75
+UN Trade,random,DyGFormer (our rerun),Earlier reruns,3,58.30 ± 1.12,59.04
+UN Trade,historical,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,93.66 ± 0.29,93.62
+UN Trade,historical,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,93.48 ± 0.63,93.44 ± 0.17
+UN Trade,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,92.88 ± 0.61,93.29 ± 0.19
+UN Trade,historical,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,89.26 ± 0.39,91.63
+UN Trade,historical,EdgeBank,Published,as published,81.32 ± 0.00,86.61 ± 0.00
+UN Trade,historical,EdgeBank (our rerun),Earlier reruns,1,81.08 ± 0.00,86.44
+UN Trade,historical,DyGFormer,Published,as published,64.41 ± 1.40,73.86 ± 1.13
+UN Trade,historical,JODIE,Published,as published,61.39 ± 1.83,68.92 ± 1.40
+UN Trade,historical,DyRep,Published,as published,59.19 ± 1.07,64.36 ± 1.40
+UN Trade,historical,Temporal Graph Network,Published,as published,58.44 ± 5.51,63.93 ± 5.41
+UN Trade,historical,Temporal Graph Network (our rerun),Earlier reruns,3,57.08 ± 2.29,62.25
+UN Trade,historical,GraphMixer,Published,as published,57.05 ± 1.22,63.20 ± 1.54
+UN Trade,historical,Temporal Contrastive Learning,Published,as published,55.90 ± 1.17,61.43 ± 1.04
+UN Trade,historical,Temporal Graph Attention Network,Published,as published,55.74 ± 0.91,60.37 ± 0.68
+UN Trade,historical,Causal Anonymous Walk Network,Published,as published,55.71 ± 0.38,63.09 ± 0.74
+UN Trade,historical,DyGFormer (our rerun),Earlier reruns,3,54.70 ± 3.54,52.27
+UN Trade,inductive,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,89.35 ± 0.13,90.37
+UN Trade,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,89.20 ± 0.21,90.02 ± 0.29
+UN Trade,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,89.13 ± 0.20,89.91 ± 0.31
+UN Trade,inductive,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,89.08 ± 0.04,90.32
+UN Trade,inductive,EdgeBank (our rerun),Earlier reruns,1,73.00 ± 0.00,74.25
+UN Trade,inductive,EdgeBank,Published,as published,72.97 ± 0.00,74.20 ± 0.00
+UN Trade,inductive,Causal Anonymous Walk Network,Published,as published,62.54 ± 0.67,71.73 ± 0.74
+UN Trade,inductive,Temporal Contrastive Learning,Published,as published,61.06 ± 1.74,67.80 ± 1.21
+UN Trade,inductive,Temporal Graph Network,Published,as published,61.04 ± 6.01,66.37 ± 5.39
+UN Trade,inductive,Temporal Graph Attention Network,Published,as published,60.61 ± 1.24,66.13 ± 0.78
+UN Trade,inductive,JODIE,Published,as published,60.42 ± 1.48,66.82 ± 1.27
+UN Trade,inductive,DyRep,Published,as published,60.19 ± 1.24,65.60 ± 1.28
+UN Trade,inductive,GraphMixer,Published,as published,60.15 ± 1.29,66.53 ± 1.22
+UN Trade,inductive,Temporal Graph Network (our rerun),Earlier reruns,3,59.51 ± 2.76,64.46
+UN Trade,inductive,DyGFormer (our rerun),Earlier reruns,3,58.20 ± 4.86,54.01
+UN Trade,inductive,DyGFormer,Published,as published,55.79 ± 1.02,62.56 ± 1.51
+UN Vote,random,Temporal Graph Network,Published,as published,65.72 ± 2.17,69.71 ± 2.65
+UN Vote,random,JODIE,Published,as published,63.91 ± 0.81,68.53 ± 0.95
+UN Vote,random,DyRep,Published,as published,62.81 ± 0.80,67.18 ± 1.04
+UN Vote,random,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,59.87 ± 0.13,65.07
+UN Vote,random,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,59.86 ± 0.07,64.98
+UN Vote,random,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,59.77 ± 0.04,64.92 ± 0.02
+UN Vote,random,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,59.74 ± 0.02,64.93 ± 0.02
+UN Vote,random,EdgeBank (our rerun),Earlier reruns,1,58.49 ± 0.00,62.97
+UN Vote,random,EdgeBank,Published,as published,58.49 ± 0.00,62.97 ± 0.00
+UN Vote,random,Temporal Graph Network (our rerun),Earlier reruns,3,57.96 ± 1.57,61.36
+UN Vote,random,DyGFormer,Published,as published,55.55 ± 0.42,57.12 ± 0.62
+UN Vote,random,DyGFormer (our rerun),Earlier reruns,3,53.83 ± 1.71,55.31
+UN Vote,random,Causal Anonymous Walk Network,Published,as published,52.84 ± 0.10,53.09 ± 0.22
+UN Vote,random,Temporal Graph Attention Network,Published,as published,52.21 ± 0.98,52.83 ± 1.12
+UN Vote,random,GraphMixer,Published,as published,52.11 ± 0.16,52.46 ± 0.27
+UN Vote,random,Temporal Contrastive Learning,Published,as published,51.90 ± 0.30,51.88 ± 0.36
+UN Vote,historical,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,94.45 ± 0.48,96.16
+UN Vote,historical,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,94.32 ± 0.71,95.72
+UN Vote,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,94.14 ± 0.21,95.51 ± 0.07
+UN Vote,historical,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,93.41 ± 0.21,94.84 ± 0.13
+UN Vote,historical,EdgeBank,Published,as published,84.89 ± 0.00,89.62 ± 0.00
+UN Vote,historical,EdgeBank (our rerun),Earlier reruns,1,84.76 ± 0.00,89.53
+UN Vote,historical,JODIE,Published,as published,70.02 ± 0.81,76.84 ± 1.01
+UN Vote,historical,Temporal Graph Network,Published,as published,69.37 ± 3.93,73.40 ± 5.20
+UN Vote,historical,DyRep,Published,as published,69.30 ± 1.12,74.72 ± 1.43
+UN Vote,historical,DyGFormer,Published,as published,60.84 ± 1.58,64.27 ± 1.78
+UN Vote,historical,Temporal Graph Network (our rerun),Earlier reruns,3,60.16 ± 5.52,64.62
+UN Vote,historical,DyGFormer (our rerun),Earlier reruns,3,55.43 ± 0.12,57.85
+UN Vote,historical,Temporal Graph Attention Network,Published,as published,52.96 ± 2.14,53.95 ± 3.15
+UN Vote,historical,Temporal Contrastive Learning,Published,as published,52.30 ± 2.35,52.29 ± 2.39
+UN Vote,historical,Causal Anonymous Walk Network,Published,as published,51.26 ± 0.04,51.27 ± 0.33
+UN Vote,historical,GraphMixer,Published,as published,51.20 ± 1.60,52.61 ± 1.44
+UN Vote,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),Our runs,3,80.91 ± 0.05,86.48 ± 0.01
+UN Vote,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),Our runs,3,80.74 ± 0.13,86.42 ± 0.04
+UN Vote,inductive,Earlier event-stream version without the graph (14 pair features),Earlier reruns,3,80.56 ± 0.11,86.43
+UN Vote,inductive,Earlier event-stream version of our model (14 pair features),Earlier reruns,3,80.21 ± 0.45,86.24
+UN Vote,inductive,JODIE,Published,as published,67.79 ± 1.46,73.73 ± 1.61
+UN Vote,inductive,Temporal Graph Network,Published,as published,67.63 ± 2.67,72.69 ± 3.72
+UN Vote,inductive,DyRep,Published,as published,67.53 ± 1.98,72.80 ± 2.16
+UN Vote,inductive,EdgeBank (our rerun),Earlier reruns,1,66.31 ± 0.00,72.87
+UN Vote,inductive,EdgeBank,Published,as published,66.30 ± 0.00,72.85 ± 0.00
+UN Vote,inductive,Temporal Graph Network (our rerun),Earlier reruns,3,58.25 ± 3.85,63.05
+UN Vote,inductive,Temporal Graph Attention Network,Published,as published,52.89 ± 1.61,53.04 ± 2.58
+UN Vote,inductive,Causal Anonymous Walk Network,Published,as published,52.19 ± 0.34,52.75 ± 0.90
+UN Vote,inductive,DyGFormer,Published,as published,51.91 ± 0.84,53.37 ± 1.26
+UN Vote,inductive,GraphMixer,Published,as published,51.60 ± 0.73,51.89 ± 0.74
+UN Vote,inductive,DyGFormer (our rerun),Earlier reruns,3,51.01 ± 1.81,51.16
+UN Vote,inductive,Temporal Contrastive Learning,Published,as published,50.62 ± 0.82,52.02 ± 1.64
