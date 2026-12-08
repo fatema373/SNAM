@@ -1,0 +1,9 @@
+quantum_nolegal 2020 42 30.6 epoch 1 loss 5.4055
+quantum_nolegal 2020 42 48.6 epoch 2 loss 4.9495
+quantum_nolegal 2020 42 66.5 epoch 3 loss 4.8442
+quantum_nolegal 2020 42 88.2 epoch 4 loss 4.8212
+quantum_nolegal 2020 42 121.4 epoch 5 loss 4.7887
+quantum_nolegal 2020 42 121.4 scoring 2019
+quantum_nolegal 2020 42 185.3 validation threshold 2.742190070450306
+quantum_nolegal 2020 42 185.3 scoring 2020
+quantum_nolegal 2020 42 260.1 done average precision 0.009534794868934968

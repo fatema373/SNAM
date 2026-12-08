@@ -1,0 +1,18 @@
+{
+  "Feature-only Neural Network": {
+    "repeat": -1.2885850001086387,
+    "first_time": -0.8641674445388525
+  },
+  "Unpartitioned Message Passing Neural Network": {
+    "repeat": -0.5452761948875801,
+    "first_time": -1.3080683886030322
+  },
+  "Partitioning Message Passing": {
+    "repeat": -0.532715337619251,
+    "first_time": -1.0055364190185025
+  },
+  "Beta Wavelet Graph Neural Network": {
+    "repeat": -0.41548500718913434,
+    "first_time": -0.9200445977373213
+  }
+}

@@ -1,0 +1,111 @@
+{
+ "best_epoch": 9,
+ "validation": {
+  "random": {
+   "ap": 66.31982756528873,
+   "auc": 71.2127421819872
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 59.462995353653284,
+   "auc": 63.30684497468636
+  },
+  "historical": {
+   "ap": 61.04696318992124,
+   "auc": 64.86516020340822
+  },
+  "inductive": {
+   "ap": 59.47770917915094,
+   "auc": 64.49207345972803
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.6010095032122661,
+   "seconds": 1088,
+   "improved": true,
+   "val_random_ap": 58.019722623517545,
+   "val_random_auc": 60.92007818243507
+  },
+  {
+   "epoch": 1,
+   "loss": 0.5904068526105462,
+   "seconds": 1210,
+   "improved": false,
+   "val_random_ap": 56.75963541883816,
+   "val_random_auc": 59.94551943214207
+  },
+  {
+   "epoch": 2,
+   "loss": 0.5809717359329303,
+   "seconds": 1136,
+   "improved": true,
+   "val_random_ap": 59.71122583892212,
+   "val_random_auc": 62.51952965729445
+  },
+  {
+   "epoch": 3,
+   "loss": 0.581022453335483,
+   "seconds": 1152,
+   "improved": true,
+   "val_random_ap": 60.44330507448533,
+   "val_random_auc": 63.34824006199411
+  },
+  {
+   "epoch": 4,
+   "loss": 0.5736402695084338,
+   "seconds": 1126,
+   "improved": true,
+   "val_random_ap": 62.391302550828186,
+   "val_random_auc": 65.6899657216005
+  },
+  {
+   "epoch": 5,
+   "loss": 0.5841206669357661,
+   "seconds": 1048,
+   "improved": true,
+   "val_random_ap": 63.87560907545479,
+   "val_random_auc": 67.86433201684798
+  },
+  {
+   "epoch": 6,
+   "loss": 0.5783867397763598,
+   "seconds": 833,
+   "improved": false,
+   "val_random_ap": 61.92614718533205,
+   "val_random_auc": 66.07019352473151
+  },
+  {
+   "epoch": 7,
+   "loss": 0.5664004319472107,
+   "seconds": 756,
+   "improved": false,
+   "val_random_ap": 62.96191625763117,
+   "val_random_auc": 67.58823233041747
+  },
+  {
+   "epoch": 8,
+   "loss": 0.5564866789428424,
+   "seconds": 765,
+   "improved": true,
+   "val_random_ap": 66.09230652790762,
+   "val_random_auc": 70.62024072549166
+  },
+  {
+   "epoch": 9,
+   "loss": 0.5539499966725903,
+   "seconds": 739,
+   "improved": true,
+   "val_random_ap": 66.31982756528873,
+   "val_random_auc": 71.2127421819872
+  }
+ ],
+ "dataset": "UNvote",
+ "model": "tgn",
+ "seed": 1,
+ "epochs": 10,
+ "patience": 3,
+ "smoke": 0
+}

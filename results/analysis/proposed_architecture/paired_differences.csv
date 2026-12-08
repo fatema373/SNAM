@@ -1,0 +1,6 @@
+Comparison,Mean difference in AP,Wins,Losses
+Classical model (new architecture) minus Quantum model (new architecture),0.00047393464581870913,4,5
+Classical model (new architecture) minus Earlier classical model,7.945707193857258e-05,5,4
+Quantum model (new architecture) minus Earlier quantum model,0.00010979797678703199,5,4
+Classical model (new architecture) minus Earlier Feature-only Neural Network,0.0007407490932407026,7,2
+Quantum model (new architecture) minus Earlier Feature-only Neural Network,0.00026681444742199354,6,3

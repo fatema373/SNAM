@@ -1,0 +1,4 @@
+lastfm quantum 205.0 epoch 0 loss 2.3309 val {'random': 86.04, 'historical': 88.02, 'inductive': 68.86} improved
+lastfm quantum 377.4 epoch 1 loss 2.1095 val {'random': 85.82, 'historical': 88.44, 'inductive': 69.89} 
+lastfm quantum 542.9 epoch 2 loss 2.0909 val {'random': 86.39, 'historical': 88.49, 'inductive': 69.7} improved
+lastfm quantum 548.5 test {'random': {'ap': 87.4719540216841, 'auc': 85.80820831880499}, 'historical': {'ap': 90.26512100725073, 'auc': 90.10361933169267}, 'inductive': {'ap': 73.55808099002526, 'auc': 68.37614328217103}}

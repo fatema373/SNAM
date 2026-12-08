@@ -1,0 +1,22 @@
+{
+  "config_digest": "648759ebee2b2d44826f72f04b0c84d3df42a49351b734c91e09305231375f76",
+  "fold": {
+    "test_year": 2015,
+    "validation_year": 2014,
+    "development_last": 2013,
+    "final_last": 2014
+  },
+  "kind": "feature",
+  "choice": {
+    "window": 0,
+    "regularization": 0.01,
+    "repeat_offset": 9.0,
+    "thresholds": {
+      "combined": 6.416393518447876,
+      "first_time": -0.29582303762435913,
+      "repeat": 6.416393518447876
+    }
+  },
+  "frozen_before_test": true,
+  "validation_combined_average_precision": 0.0011746597788726053
+}

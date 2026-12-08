@@ -1,0 +1,4 @@
+reddit classical 34.5 epoch 0 loss 1.129 val {'random': 98.63, 'historical': 82.93, 'inductive': 86.56} improved
+reddit classical 64.5 epoch 1 loss 0.7578 val {'random': 98.73, 'historical': 82.28, 'inductive': 86.65} improved
+reddit classical 94.3 epoch 2 loss 0.7374 val {'random': 98.86, 'historical': 81.51, 'inductive': 87.05} improved
+reddit classical 96.6 test {'random': {'ap': 98.96651483002155, 'auc': 98.78166550963962}, 'historical': {'ap': 83.25707339148657, 'auc': 80.36191191394146}, 'inductive': {'ap': 87.90001551787687, 'auc': 81.64931254176877}}

@@ -1,0 +1,16 @@
+{
+ "Classical Partner-Choice Temporal Graph Neural Network": {
+  "pairs": 9,
+  "mean_difference": 7.94570719386359e-05,
+  "wins": 5,
+  "losses": 4,
+  "ties": 0
+ },
+ "Feature-only partner-choice network (matched control)": {
+  "pairs": 9,
+  "mean_difference": 0.0007407490932407587,
+  "wins": 7,
+  "losses": 2,
+  "ties": 0
+ }
+}

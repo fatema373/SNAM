@@ -1,0 +1,88 @@
+{
+ "best_epoch": 0,
+ "validation": {
+  "random": {
+   "ap": 87.41448904510085,
+   "auc": 86.92786370736418
+  },
+  "historical": {
+   "ap": 88.50079115270269,
+   "auc": 88.20237717143317
+  },
+  "inductive": {
+   "ap": 68.83403076894587,
+   "auc": 65.89439199516248
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 88.9306880181964,
+   "auc": 88.33685314385103
+  },
+  "historical": {
+   "ap": 90.27880205784095,
+   "auc": 89.92136548067815
+  },
+  "inductive": {
+   "ap": 72.64369588294356,
+   "auc": 68.58152779270104
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.8530143402232342,
+   "seconds": 31,
+   "improved": true,
+   "val_random_ap": 87.41448904510085,
+   "val_random_auc": 86.92786370736418,
+   "val_historical_ap": 88.50079115270269,
+   "val_historical_auc": 88.20237717143317,
+   "val_inductive_ap": 68.83403076894587,
+   "val_inductive_auc": 65.89439199516248
+  },
+  {
+   "epoch": 1,
+   "loss": 1.780937168534843,
+   "seconds": 32,
+   "improved": false,
+   "val_random_ap": 87.22781551947392,
+   "val_random_auc": 86.63034326749217,
+   "val_historical_ap": 88.74066275602186,
+   "val_historical_auc": 88.34740619645375,
+   "val_inductive_ap": 69.14516659555908,
+   "val_inductive_auc": 66.29015302391298
+  },
+  {
+   "epoch": 2,
+   "loss": 1.7743424236213692,
+   "seconds": 30,
+   "improved": false,
+   "val_random_ap": 87.04301766084772,
+   "val_random_auc": 86.55305246584875,
+   "val_historical_ap": 88.94035838923439,
+   "val_historical_auc": 88.62382162179433,
+   "val_inductive_ap": 69.46791657586756,
+   "val_inductive_auc": 66.92502749259228
+  },
+  {
+   "epoch": 3,
+   "loss": 1.7699106852686333,
+   "seconds": 30,
+   "improved": false,
+   "val_random_ap": 86.64901228272792,
+   "val_random_auc": 86.21686243763787,
+   "val_historical_ap": 89.12542549225228,
+   "val_historical_auc": 88.88831103679722,
+   "val_inductive_ap": 68.86398545499685,
+   "val_inductive_auc": 66.38908704784488
+  }
+ ],
+ "dataset": "lastfm",
+ "model": "control_h05",
+ "seed": 1,
+ "hard": 0.5,
+ "graph": false,
+ "epochs": 10,
+ "patience": 3
+}

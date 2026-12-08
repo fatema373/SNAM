@@ -1,0 +1,91 @@
+Dataset,Negatives,Model,Seed,Average precision (%),ROC-AUC (%)
+Wikipedia,random,Classical Partner-Choice Temporal Graph Neural Network (new),0,95.67767114488895,94.04736937632195
+Wikipedia,historical,Classical Partner-Choice Temporal Graph Neural Network (new),0,89.16461813557898,86.53686696107013
+Wikipedia,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),0,84.65683425753798,78.39534187484517
+Wikipedia,random,Classical Partner-Choice Temporal Graph Neural Network (new),1,95.52679648186387,93.89329770003239
+Wikipedia,historical,Classical Partner-Choice Temporal Graph Neural Network (new),1,88.8429231196311,85.90300567846185
+Wikipedia,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),1,84.06177896660377,77.68465057451552
+Wikipedia,random,Classical Partner-Choice Temporal Graph Neural Network (new),2,95.4293787806997,93.68886888088569
+Wikipedia,historical,Classical Partner-Choice Temporal Graph Neural Network (new),2,88.6963520806093,85.88688599249222
+Wikipedia,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),2,83.65001570608487,77.15285466567579
+Wikipedia,random,Quantum Partner-Choice Temporal Graph Neural Network (new),0,96.20086634744763,94.79276000876543
+Wikipedia,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),0,88.25867434687702,84.64146384744375
+Wikipedia,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),0,83.64489937595764,76.94431901331961
+Wikipedia,random,Quantum Partner-Choice Temporal Graph Neural Network (new),1,96.08705033185437,94.66091781950877
+Wikipedia,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),1,89.0020657268597,85.73145105661311
+Wikipedia,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),1,84.91543154303808,78.75220569180055
+Wikipedia,random,Quantum Partner-Choice Temporal Graph Neural Network (new),2,95.68858644833527,94.01891713828388
+Wikipedia,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),2,88.68658022502004,85.55321804912444
+Wikipedia,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),2,83.94595279722652,77.48403966348447
+Reddit,random,Classical Partner-Choice Temporal Graph Neural Network (new),0,99.0144173701314,98.86953846751906
+Reddit,historical,Classical Partner-Choice Temporal Graph Neural Network (new),0,84.90405262483503,81.52216719638103
+Reddit,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),0,87.9220713416462,81.45796785596916
+Reddit,random,Classical Partner-Choice Temporal Graph Neural Network (new),1,98.95488573435013,98.78465569466837
+Reddit,historical,Classical Partner-Choice Temporal Graph Neural Network (new),1,83.51819032472673,80.11840731358723
+Reddit,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),1,87.74186773202824,81.51954706995538
+Reddit,random,Classical Partner-Choice Temporal Graph Neural Network (new),2,98.96651483002155,98.78166550963962
+Reddit,historical,Classical Partner-Choice Temporal Graph Neural Network (new),2,83.25707339148657,80.36191191394146
+Reddit,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),2,87.90001551787687,81.64931254176877
+Reddit,random,Quantum Partner-Choice Temporal Graph Neural Network (new),0,98.8480753496123,98.66689570159399
+Reddit,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),0,86.20742602908591,82.9577128073244
+Reddit,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),0,87.93197235159492,80.75311514836045
+Reddit,random,Quantum Partner-Choice Temporal Graph Neural Network (new),1,98.746537737229,98.4963769682326
+Reddit,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),1,86.96556279362741,83.9825523402641
+Reddit,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),1,89.0813854547188,82.27398314361398
+Reddit,random,Quantum Partner-Choice Temporal Graph Neural Network (new),2,98.9556826821935,98.78646677742512
+Reddit,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),2,85.64845317017873,82.5405809128585
+Reddit,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),2,88.4421279240469,81.54646954491618
+LastFM,random,Classical Partner-Choice Temporal Graph Neural Network (new),0,86.97483073160018,85.64854696434477
+LastFM,historical,Classical Partner-Choice Temporal Graph Neural Network (new),0,90.32456036433479,90.20820092879279
+LastFM,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),0,73.3265359654438,68.55642773703184
+LastFM,random,Classical Partner-Choice Temporal Graph Neural Network (new),1,86.23838702098482,84.8556270307288
+LastFM,historical,Classical Partner-Choice Temporal Graph Neural Network (new),1,90.05511544578536,89.9588420165571
+LastFM,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),1,72.39215714265579,67.59445787341392
+LastFM,random,Classical Partner-Choice Temporal Graph Neural Network (new),2,85.83277865264647,84.55977116327688
+LastFM,historical,Classical Partner-Choice Temporal Graph Neural Network (new),2,89.62750601058305,89.44703822805818
+LastFM,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),2,71.50911021757148,67.53543093632759
+LastFM,random,Quantum Partner-Choice Temporal Graph Neural Network (new),0,87.71468837781286,86.3079050926099
+LastFM,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),0,90.19807046046793,90.00764530223739
+LastFM,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),0,73.77578756219229,68.54227358383977
+LastFM,random,Quantum Partner-Choice Temporal Graph Neural Network (new),1,87.50996948476057,86.15362219820781
+LastFM,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),1,90.13898945487017,89.95680735499444
+LastFM,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),1,73.36429608059335,68.29596125153952
+LastFM,random,Quantum Partner-Choice Temporal Graph Neural Network (new),2,87.4719540216841,85.80820831880499
+LastFM,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),2,90.26512100725073,90.10361933169267
+LastFM,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),2,73.55808099002526,68.37614328217103
+UN Trade,random,Classical Partner-Choice Temporal Graph Neural Network (new),0,62.57694304115265,69.45732003840178
+UN Trade,historical,Classical Partner-Choice Temporal Graph Neural Network (new),0,94.09659477960798,93.60627504973658
+UN Trade,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),0,89.27652645589012,90.14601021307753
+UN Trade,random,Classical Partner-Choice Temporal Graph Neural Network (new),1,65.01314381598743,70.61533231191885
+UN Trade,historical,Classical Partner-Choice Temporal Graph Neural Network (new),1,92.83522494324717,93.26660403165211
+UN Trade,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),1,88.95784938701016,89.6824798412058
+UN Trade,random,Classical Partner-Choice Temporal Graph Neural Network (new),2,64.50748666794316,70.24355768697113
+UN Trade,historical,Classical Partner-Choice Temporal Graph Neural Network (new),2,93.4991413349956,93.44875880529727
+UN Trade,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),2,89.35746250315643,90.21716447548178
+UN Trade,random,Quantum Partner-Choice Temporal Graph Neural Network (new),0,62.88020139101753,69.4887565986364
+UN Trade,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),0,93.21164919062495,93.2691857288011
+UN Trade,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),0,89.33987262703708,90.23510847058925
+UN Trade,random,Quantum Partner-Choice Temporal Graph Neural Network (new),1,66.2039387386835,71.09364970766413
+UN Trade,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),1,92.17259585376237,93.1116413394298
+UN Trade,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),1,88.95065135562909,89.61082606496068
+UN Trade,random,Quantum Partner-Choice Temporal Graph Neural Network (new),2,64.50930135313766,70.12519935193012
+UN Trade,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),2,93.25380987977273,93.48617014395859
+UN Trade,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),2,89.08886754606065,89.89855826331788
+UN Vote,random,Classical Partner-Choice Temporal Graph Neural Network (new),0,59.71176122195617,64.92402509476348
+UN Vote,historical,Classical Partner-Choice Temporal Graph Neural Network (new),0,93.35126449275629,94.76719709669798
+UN Vote,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),0,80.75474230183457,86.44944971264734
+UN Vote,random,Classical Partner-Choice Temporal Graph Neural Network (new),1,59.753229225101876,64.95237205324064
+UN Vote,historical,Classical Partner-Choice Temporal Graph Neural Network (new),1,93.64812487561953,94.99576919139396
+UN Vote,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),1,80.60815664307455,86.37800047338524
+UN Vote,random,Classical Partner-Choice Temporal Graph Neural Network (new),2,59.746857371167025,64.92268643752224
+UN Vote,historical,Classical Partner-Choice Temporal Graph Neural Network (new),2,93.2373707568002,94.7637203320913
+UN Vote,inductive,Classical Partner-Choice Temporal Graph Neural Network (new),2,80.86044081963965,86.43978244276789
+UN Vote,random,Quantum Partner-Choice Temporal Graph Neural Network (new),0,59.741938513006076,64.91655647689639
+UN Vote,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),0,94.37834785789056,95.51734498317217
+UN Vote,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),0,80.8721784981645,86.49074996159773
+UN Vote,random,Quantum Partner-Choice Temporal Graph Neural Network (new),1,59.807949253431595,64.93343563869604
+UN Vote,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),1,94.0561463015664,95.58529717981796
+UN Vote,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),1,80.96827319940357,86.47498274992228
+UN Vote,random,Quantum Partner-Choice Temporal Graph Neural Network (new),2,59.74569538142954,64.90076189917295
+UN Vote,historical,Quantum Partner-Choice Temporal Graph Neural Network (new),2,93.99606943417601,95.4375977728872
+UN Vote,inductive,Quantum Partner-Choice Temporal Graph Neural Network (new),2,80.8979384429427,86.4793687741925

@@ -1,0 +1,50 @@
+{
+  "features_ap_seed42": [
+    "features_ap",
+    42
+  ],
+  "graph_7yr_ap_seed42": [
+    "graph_7yr_ap",
+    42
+  ],
+  "classical_7yr_ap_seed42": [
+    "classical_7yr_ap",
+    42
+  ],
+  "quantum_7yr_ap_seed42": [
+    "quantum_7yr_ap",
+    42
+  ],
+  "features_ap_seed43": [
+    "features_ap",
+    43
+  ],
+  "graph_7yr_ap_seed43": [
+    "graph_7yr_ap",
+    43
+  ],
+  "classical_7yr_ap_seed43": [
+    "classical_7yr_ap",
+    43
+  ],
+  "quantum_7yr_ap_seed43": [
+    "quantum_7yr_ap",
+    43
+  ],
+  "features_ap_seed44": [
+    "features_ap",
+    44
+  ],
+  "graph_7yr_ap_seed44": [
+    "graph_7yr_ap",
+    44
+  ],
+  "classical_7yr_ap_seed44": [
+    "classical_7yr_ap",
+    44
+  ],
+  "quantum_7yr_ap_seed44": [
+    "quantum_7yr_ap",
+    44
+  ]
+}

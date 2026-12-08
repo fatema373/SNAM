@@ -1,0 +1,32 @@
+{
+  "Logistic Regression, 11 baseline features": {
+    "params": {
+      "C": 0.01
+    },
+    "validation_ap": 0.13115025601189806,
+    "validation_threshold": -3.2801811695098877
+  },
+  "Logistic Regression, 34 version-2 features": {
+    "params": {
+      "C": 0.01
+    },
+    "validation_ap": 0.16282289697801305,
+    "validation_threshold": -3.4929540157318115
+  },
+  "Boosted Trees, 11 baseline features": {
+    "params": {
+      "min_child_samples": 100,
+      "num_leaves": 4
+    },
+    "validation_ap": 0.14021712461203392,
+    "validation_threshold": -3.4334979175939946
+  },
+  "Boosted Trees, 34 version-2 features": {
+    "params": {
+      "min_child_samples": 50,
+      "num_leaves": 8
+    },
+    "validation_ap": 0.15605114708894482,
+    "validation_threshold": -2.9031080737430175
+  }
+}

@@ -44,7 +44,7 @@ def sparse_tensor(matrix):
                                    check_invariants=True).coalesce()
 
 
-def make_example(cases, year):
+def make_example(cases, year, known_cases=None):
     """Inputs use only dates strictly before January 1 of the target year.
 
     Labels are separate from inputs. Unknown target-year companies are excluded
@@ -53,7 +53,8 @@ def make_example(cases, year):
     """
     cutoff = pd.Timestamp(year, 1, 1)
     history = cases[cases.date < cutoff].sort_values(['date', 'case_id'])
-    names = sorted({c for cs in history.companies for c in cs})
+    identity_history = history if known_cases is None else known_cases[known_cases.date < cutoff]
+    names = sorted({c for cs in identity_history.companies for c in cs})
     index = {c: i for i, c in enumerate(names)}
     n = len(names)
     freq, last_pair = Counter(), {}

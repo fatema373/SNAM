@@ -1,0 +1,6 @@
+model,compared_with,pairs,mean_ap_difference,wins,losses
+Quantum Partner-Choice Temporal Graph Neural Network (six simulated qubits),Classical Partner-Choice Temporal Graph Neural Network,9,-0.0005042755506671684,2,7
+Quantum Partner-Choice Temporal Graph Neural Network (six simulated qubits),Feature-only partner-choice network (matched control),9,0.0001570164706349615,6,3
+Classical Partner-Choice Temporal Graph Neural Network,Feature-only partner-choice network (matched control),9,0.0006612920213021299,6,3
+Quantum Partner-Choice Temporal Graph Neural Network (six simulated qubits),"Joint Logistic Regression (20 features, validation-selected C)",9,0.003307652118815305,9,0
+Classical Partner-Choice Temporal Graph Neural Network,"Joint Logistic Regression (20 features, validation-selected C)",9,0.0038119276694824735,9,0

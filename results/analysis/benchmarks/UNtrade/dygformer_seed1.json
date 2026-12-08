@@ -1,0 +1,127 @@
+{
+ "best_epoch": 6,
+ "validation": {
+  "random": {
+   "ap": 59.22585609729648,
+   "auc": 60.31283608552507
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 59.393801492962325,
+   "auc": 60.466798097735605
+  },
+  "historical": {
+   "ap": 53.63043851115476,
+   "auc": 53.72518515672362
+  },
+  "inductive": {
+   "ap": 58.39639937102948,
+   "auc": 57.76055496319918
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 219.37593661977706,
+   "seconds": 634,
+   "improved": true,
+   "val_random_ap": 56.36973965111238,
+   "val_random_auc": 57.31799951036256
+  },
+  {
+   "epoch": 1,
+   "loss": 106.20641752012833,
+   "seconds": 628,
+   "improved": false,
+   "val_random_ap": 54.87533954489222,
+   "val_random_auc": 55.33134243044271
+  },
+  {
+   "epoch": 2,
+   "loss": 57.163336019904236,
+   "seconds": 628,
+   "improved": false,
+   "val_random_ap": 55.981428893332854,
+   "val_random_auc": 58.020533747712165
+  },
+  {
+   "epoch": 3,
+   "loss": 37.56128020817614,
+   "seconds": 622,
+   "improved": false,
+   "val_random_ap": 51.99194425437984,
+   "val_random_auc": 51.09338076968682
+  },
+  {
+   "epoch": 4,
+   "loss": 24.82402006368897,
+   "seconds": 617,
+   "improved": true,
+   "val_random_ap": 57.768192714424806,
+   "val_random_auc": 60.22000840266902
+  },
+  {
+   "epoch": 5,
+   "loss": 17.002962745245082,
+   "seconds": 645,
+   "improved": false,
+   "val_random_ap": 57.5334989024111,
+   "val_random_auc": 59.27180667698525
+  },
+  {
+   "epoch": 6,
+   "loss": 6.1357850750943,
+   "seconds": 617,
+   "improved": true,
+   "val_random_ap": 59.22585609729648,
+   "val_random_auc": 60.31283608552507
+  },
+  {
+   "epoch": 7,
+   "loss": 1.3502477846580052,
+   "seconds": 621,
+   "improved": false,
+   "val_random_ap": 58.4292844254813,
+   "val_random_auc": 58.91380106977415
+  },
+  {
+   "epoch": 8,
+   "loss": 0.6935421046687336,
+   "seconds": 617,
+   "improved": false,
+   "val_random_ap": 58.24617000817699,
+   "val_random_auc": 60.590185038139545
+  },
+  {
+   "epoch": 9,
+   "loss": 0.6590565651056586,
+   "seconds": 615,
+   "improved": false,
+   "val_random_ap": 58.21691419289864,
+   "val_random_auc": 60.704301574103326
+  },
+  {
+   "epoch": 10,
+   "loss": 0.647858334301705,
+   "seconds": 605,
+   "improved": false,
+   "val_random_ap": 56.47526718408402,
+   "val_random_auc": 58.83885088295091
+  },
+  {
+   "epoch": 11,
+   "loss": 0.6510405550942018,
+   "seconds": 603,
+   "improved": false,
+   "val_random_ap": 58.72672594537273,
+   "val_random_auc": 62.043076766508555
+  }
+ ],
+ "dataset": "UNtrade",
+ "model": "dygformer",
+ "seed": 1,
+ "epochs": 20,
+ "patience": 5,
+ "smoke": 0
+}

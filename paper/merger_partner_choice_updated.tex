@@ -1,0 +1,340 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+\documentclass{icis}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\title{Forecasting Company Co-participation in European Merger Cases with Classical and Quantum Temporal Graph Models}
+\shorttitle{Forecasting Co-participation in European Merger Cases}
+\researchtype{Completed Research Paper}
+\conference{International Conference on Information Systems --- Working Draft}
+
+% Working copy. The 2026 class is used for drafting. Check the 2027 author
+% instructions and replace the footer once the Orlando format is available.
+%
+% Abstract for the submission form
+% We investigate whether public merger-case histories can help corporate development
+% analysts rank company pairs for follow-up. We predict next-year joint participation
+% in European Commission merger cases, scoring every pair of historically known
+% companies. Across 2015, 2020 and 2025, the classical and simulated quantum
+% Partner-Choice Temporal Graph Neural Networks reach mean average precision of
+% 0.00983 and 0.00936, respectively, against at most 0.00200 for three temporal
+% link prediction methods from the literature in our implementations. The
+% classical model ranks better than the quantum model in four of nine paired
+% runs, and the quantum model has higher pooled precision, recall and F1 at
+% validation-selected cutoffs. Both recover few of the observed links. The
+% forecasts are exploratory. The results support further study of case-history
+% screening and show how ranking gains can coexist with low precision and recall.
+%
+% Impact statement for the submission form
+% Public merger-case histories can help analysts decide which company pairs to
+% investigate. The evaluation shows the workload and coverage associated with
+% that use. At the tested cutoffs, both graph models produce many more false
+% alerts than correct ones and miss most observed links.
+%
+% Keywords: corporate development; merger control; temporal link prediction;
+% decision support; quantum machine learning.
+%
+% Local evidence: SNAM/results/analysis/proposed_architecture (merger_tables.md,
+% all_results/) and SNAM/results/analysis/filtered_partner_trial (classical runs).
+% The model input (cases with at least two companies) has SHA-256
+% b92445ccca173d54d453402e5989c7861582ae3fe56a8c6cd56bd1a1cd7f9e33.
+% Drafting disclosure for author review: OpenAI Codex and Anthropic Claude
+% assisted with code, experiments, organizing saved results, literature lookup,
+% and LaTeX preparation. Confirm the venue's disclosure requirements.
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+A corporate development analyst can use past merger cases to identify firms that may warrant closer monitoring. A record of previous filings shows which companies were active, which firms appeared together, and which sectors were involved. Turning that history into a forecast is difficult. A company that is likely to appear in another case can plausibly appear with many different firms, and most possible pairs will have no joint case in the next year. A ranking can help direct attention, but its value depends on how many alerts an analyst must review and how many relevant cases fall below the cutoff.
+
+We ask how classical and simulated quantum temporal graph models compare in ranking next-year company co-participation. Both models use the same pair features and partner-choice scoring design. The term \emph{partner choice} refers to the model's ranking objective. The observed event is two participant identities appearing in the same European Commission merger case. A case can group firms in different roles, and co-participation alone cannot establish which firm selected another, the existence of an alliance, or the outcome of a transaction.
+
+We train each model with one target, any next-year connection, and evaluate one ranking over all eligible pairs. The three forecast years contain 426 observed links among 204.6 million eligible pair-years. The classical model has the higher mean average precision but ranks better than the quantum model in only four of nine forecast--seed comparisons, and the quantum model has the higher pooled F1 at its validation-selected thresholds. This difference matters for the business use case. A higher average ranking score does not necessarily give an analyst better alerts.
+
+\section{Related Work}
+
+\subsection{Interfirm Relationships and Merger Records}
+
+Corporate strategy research uses joint ventures and alliances to study how firms organize activities across organizational boundaries. Kogut (1988) discusses transaction costs, strategic behavior, and organizational learning as distinct explanations for joint ventures. Gulati and Gargiulo (1999) find that previous alliances and the surrounding network are associated with subsequent alliance formation. These studies motivate retaining past joint appearances and indirect network history as potential predictors. The present data record case participation, so we use those signals to test forecast quality and leave questions about strategic intent and governance outside the empirical claims.
+
+Bartalevich (2021) uses cleared European Commission cases from 2004 to 2015 to identify the most expansive acquirers and describe their transactions. Arsini et al.\ (2023) use patent-based technological relatedness and sector information to predict acquisitions among candidate companies. Their evaluation samples negative pairs. We use earlier registry histories and evaluate every eligible unordered pair for a fixed annual horizon. This design makes it possible to measure alert precision under the low prevalence an analyst would actually encounter in this registry-based task.
+
+\subsection{Temporal Graph Learning and Predictive Evaluation}
+
+Rossi et al.\ (2020) show how node memory can be updated from a stream of graph events. Yu et al.\ (2023) use historical neighbor co-occurrence to help predict links in dynamic graphs. Poursafaei et al.\ (2022) show that the choice of negative pairs can change how temporal link prediction methods compare. These studies motivate preserving event order and earlier joint appearances. Our forecast is made at the start of each year and evaluated over the full population of eligible pairs.
+
+Average precision and precision--recall curves show how many high-scoring predictions are correct when positive outcomes are rare (Saito \& Rehmsmeier, 2015). This follows the distinction Shmueli and Koppius (2011) make between evaluating predictions and explaining why an event occurs. We assess the ordering of pairs and then measure the alerts generated by a threshold fixed before each forecast year.
+
+\subsection{Parameterized Quantum Memory}
+
+Variational quantum models encode inputs into circuit operations. Schuld et al.\ (2021) show that encoding choices affect the functions such models can represent. Chen et al.\ (2022) use variational circuits in a recurrent sequence model. In our model, each company's simulated state carries between annual graph snapshots, and a classical decoder uses expectation values from the final state. We use the comparison to test whether this implementation improves forecast quality in the merger data. The simulation does not measure performance on quantum hardware.
+
+\section{Data and Forecast Task}
+
+\subsection{The European Commission Case Archive}
+
+The source is a frozen export from the European Commission Competition Case Search (European Commission, n.d.-a), spanning 1990 through part of 2026. The Commission's merger jurisdiction covers a defined set of transactions, including cases within its jurisdictional thresholds and cases handled through referrals (European Commission, n.d.-b). We therefore interpret the archive as a record of Commission cases, with coverage determined by the registry and the cleaning rules.
+
+The raw export contains 10,335 records. We exclude 17 ancillary procedures and 149 cases without an initiation date, leaving 10,169 cases. We use structured participant fields in 6,202 cases and parse the title in the remaining 3,967. We preserve legal-form separators during parsing where possible, normalize names, apply documented aliases, and deduplicate participants within each case. The cleaning rules also exclude specified canonical labels associated with CVC and KKR while retaining the cases and their remaining participants. Asset-like records can appear as participant identities. The resulting snapshot contains 14,878 normalized identities and 25,944 case--participant memberships, including partial 2026. The forecasts use the preceding history for each target year. Sector profiles describe participation in sector-tagged cases. They do not establish a company's own industry classification.
+
+\subsection{An Annual Forecast over All Known Pairs}
+
+We construct annual company--case--sector graphs. A participant links to each case in which it appears, and a case links to its recorded sector divisions. To construct the pair outcome, we connect each unordered pair of distinct participants in a case. A case with three participants therefore contributes three pair observations. We count a pair once per forecast year, even if it shares more than one case that year.
+
+For forecast year \(t\), the eligible population consists of all unordered pairs formed from identities observed before 1 January of \(t\). A pair is positive if its members appear together in at least one case dated to \(t\), and negative if no such case is recorded for that year. Every pair uses one training target, one ranking, and one cutoff per fitted model.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lcrrr@{}}
+\toprule
+Forecast & Training targets & Validation & Eligible pairs & Observed links \\
+\midrule
+2015 & 1998--2013 & 2014 & 38,794,836 & 102 \\
+2020 & 1998--2018 & 2019 & 65,912,421 & 140 \\
+2025 & 1998--2023 & 2024 & 99,920,316 & 184 \\
+\bottomrule
+\end{tabular}
+\caption{Forecast splits and eligible positive links.}
+\label{tab:population}
+\end{table}
+
+Table~\ref{tab:population} shows the three forecast populations. In the cleaned archive, the model's eligibility rule covers 102 of 799 observed pairs in 2015, 140 of 847 in 2020, and 184 of 896 in 2025. The other observed pairs include at least one identity first seen in the forecast year. These denominators measure the reach of the registry-based candidate rule. All reported model recall uses the eligible positives.
+
+\section{Models and Training}
+
+\subsection{Shared Features and Partner-Choice Score}
+
+Both models use the same 20 pair features (Table~\ref{tab:features}). We construct features using records dated before each target year, including the company activity inputs. The two activity inputs are the lower and higher logits from a rolling company activity model. For each forecast we select a source for the rolling logits using validation-year company activity average precision and supply the resulting logits to both models. The activity estimates use partition-based message passing in 2015 and 2020 and single-layer message passing in 2025. We fit the feature scaler on the training rows.
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+Feature group & Pair inputs & Count \\
+\midrule
+Company histories & Lower and higher values for lifetime cases, recent cases, distinct partners, and elapsed time since the last case & 8 \\
+Joint history & Count of earlier joint cases and inverse time since the last joint case & 2 \\
+Shared neighbors & Resource Allocation and recent common-neighbor count & 2 \\
+Sector histories & Cosine similarity of lifetime and recent sector profiles & 2 \\
+Other historical evidence & Fund--asset indicator, prior connection between brand groups, sector-section affinity, and shared brand group & 4 \\
+Company activity & Lower and higher rolling company activity logits & 2 \\
+\bottomrule
+\end{tabularx}
+\caption{The 20 features shared by both models. Brand groups and fund or asset indicators are derived from names.}
+\label{tab:features}
+\end{table}
+
+The partner-choice models combine two questions. Is each company likely to be active in a merger case, and does their history make a joint case more plausible? Let \(p_i\) denote the activity output for company \(i\) and \(g(i,j)\) the learned compatibility score for the pair. We score the pair by
+\[
+  s(i,j)=\log p_i+\log p_j+g(i,j).
+\]
+The score is symmetric in the two companies. We use it for ranking and thresholding. We do not interpret it as a calibrated probability of a deal.
+
+\subsection{Classical and Quantum Temporal Graph Models}
+
+The Classical Partner-Choice Temporal Graph Neural Network applies mean aggregation along company--case--sector--case--company paths in each historical year. A gated recurrent unit carries a 32-dimensional company state across the yearly graphs. The pair decoder uses the 20 pair features, the 32 elementwise products of the two states, and their 32 absolute differences. It maps the 84 inputs through a 32-unit hidden layer to a compatibility score. The company state also supplies a learned correction to the rolling activity logit.
+
+The Quantum Partner-Choice Temporal Graph Neural Network uses the same graph relations and a 16-dimensional message representation. A learned projection produces 24 rotation angles per company's annual message, bounded by applying a hyperbolic tangent and scaling by \(\pi\). The model starts each company in a six-qubit zero state and applies two circuit layers per year. A layer encodes input through \(R_Y\) and \(R_Z\) rotations, applies a trainable \(R_Z\), \(R_Y\), \(R_Z\) sequence, and entangles neighboring qubits in a ring of controlled-NOT gates. The state carries across years. At the cutoff, the model reads the \(X\), \(Y\), and \(Z\) expectations of each qubit and six neighboring \(Z\otimes Z\) correlations. The resulting 24 values replace the classical state in the activity head and pair decoder. The decoder has 68 inputs and retains the 32-unit hidden layer. The circuit runs by exact statevector simulation. The message and memory widths differ between the two models, which limits what the comparison can attribute to the memory type alone.
+
+\subsection{Training Objectives}
+
+The models learn from cases with at least two distinct companies. We remove the 195 single-company cases from the graphs, features, activity inputs and training rows; companies seen only in those cases remain eligible at prediction time, so the scored pairs do not change. For both graph models, a listwise loss ranks each company's observed partners above the alternatives among companies active in the training year. A binary loss supervises company activity. An additional pairwise loss compares positive pairs with sampled negative pairs, including historical negatives. We weight this loss by 0.5. The two graph models use full history beginning in 1990, train for five epochs with AdamW at a learning rate of 0.003 and weight decay of 0.001, and use seeds 42, 43, and 44. An earlier version of both models also trained a second company output, a partner-tendency term, on all cases. We removed it together with the single-company cases, and report the earlier results for comparison.
+
+\section{Evaluation}
+
+For each forecast year, we fit on eligible training targets ending two years before it. We construct every training example from history preceding its own target year. We score the preceding year for validation and use it to choose the threshold that maximizes joint F1. We keep that threshold fixed for the forecast year. The evaluation scores every eligible pair in batches. A pair is alerted when its score equals or exceeds the cutoff. Table~\ref{tab:thresholds} reports the cutoff ranges. The validation year can contribute to the subsequent forecast's historical inputs once it is complete.
+
+Our primary ranking measure is full-population average precision. We calculate it from the precision--recall curve by weighting precision at each score level by the increase in recall. At the fixed threshold, we count correct alerts, false alerts, missed links, and true negatives, and compute precision, recall, and F1. We average average precision equally over years and seeds. To summarize alert performance across years, we pool the counts over the three forecasts within each seed, calculate precision, recall, and F1 from those counts, and then average the seed-level metrics. Yearly numbers instead average the three runs for the specified year.
+
+\section{Results}
+
+\subsection{Ranking and Alerts over All Eligible Pairs}
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Model & Mean AP & Precision & Recall & F1 & Correct / false \\
+\midrule
+Classical Partner-Choice Temporal Graph Neural Network & 0.00983 & 3.27\% & 2.11\% & 0.0254 & 9.0 / 275.0 \\
+Quantum Partner-Choice Temporal Graph Neural Network & 0.00936 & 3.45\% & 2.50\% & 0.0288 & 10.7 / 302.3 \\
+\addlinespace
+Feature-only Neural Network (earlier setup) & 0.00909 & 3.07\% & 2.58\% & 0.0280 & 11.0 / 345.7 \\
+DyGFormer (smaller implementation) & 0.00200 & 0.59\% & 3.76\% & 0.0101 & 16.0 / 2,717.3 \\
+EdgeBank & 0.00080 & 0.66\% & 12.21\% & 0.0124 & 52.0 / 7,877.0 \\
+Temporal Graph Network (smaller implementation) & 0.00070 & 0.44\% & 1.10\% & 0.0063 & 4.7 / 1,045.3 \\
+Temporal Graph Network (DyGLib size) & 0.00054 & 0.26\% & 0.63\% & 0.0037 & 2.7 / 1,016.7 \\
+\bottomrule
+\end{tabularx}
+\caption{Full-population average precision (AP) and pooled threshold results on the merger data. Alert counts are three-year totals averaged over seeds. The feature-only and literature rows come from earlier runs on all cases; the feature-only network also keeps the partner-tendency term.}
+\label{tab:overall}
+\end{table}
+
+The classical model has the higher mean average precision, by 0.00047, but is ahead in only four of nine paired runs. The standard deviation of the three seed-level mean average precision values is 0.00141 for the classical model and 0.00133 for the quantum model, with ranges of 0.00893--0.01146 and 0.00840--0.01088. The quantum model has higher pooled precision, recall and F1 in Table~\ref{tab:overall}, with more correct alerts and more false alerts. These are descriptive differences from three seeds and three reused forecast years, and we do not treat either model as better.
+
+Both models rank pairs far better than our implementations of the three literature methods, whose average precision is at most 0.00200. EdgeBank and DyGFormer find more links at their cutoffs, at the cost of many more false alerts. The feature-only network, which has no graph or company memory, reaches 0.00909. The classical model exceeds it in seven of nine paired runs and the quantum model in six, but the comparison also differs in the cases used and the partner-tendency term, and the feature-only network has the higher recall. We therefore do not claim that the temporal graph adds forecast value.
+
+Compared with the earlier versions, which used all cases and the partner-tendency term, mean average precision changes from 0.00975 to 0.00983 for the classical model and from 0.00925 to 0.00936 for the quantum model. Each new version is ahead in five of nine paired runs. The simpler architecture therefore performs about the same. Across the three forecasts, the classical and quantum models miss an average of 417.0 and 415.3 eligible links, and their mean true-negative counts are 204,626,872.0 and 204,626,844.7.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{merger_precision_recall_updated.pdf}
+\caption{Precision--recall curves over every eligible company pair for seed 42. Precision is on a logarithmic scale. The horizontal reference is the observed positive share.}
+\label{fig:pr}
+\end{figure}
+
+\subsection{Differences across Forecast Years}
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{@{}lXrrrrr@{}}
+\toprule
+Year & Model & AP & Precision & Recall & F1 & Correct / false \\
+\midrule
+2015 & Classical Partner-Choice Temporal Graph Neural Network & .00175 & .00\% & .00\% & .0000 & .0 / 7.7 \\
+ & Quantum Partner-Choice Temporal Graph Neural Network & .00176 & .00\% & .00\% & .0000 & .0 / 7.3 \\
+\addlinespace
+2020 & Classical Partner-Choice Temporal Graph Neural Network & .01172 & 3.02\% & 4.29\% & .0353 & 6.0 / 193.0 \\
+ & Quantum Partner-Choice Temporal Graph Neural Network & .01157 & 3.46\% & 4.29\% & .0382 & 6.0 / 168.3 \\
+\addlinespace
+2025 & Classical Partner-Choice Temporal Graph Neural Network & .01602 & 5.47\% & 1.63\% & .0234 & 3.0 / 74.3 \\
+ & Quantum Partner-Choice Temporal Graph Neural Network & .01473 & 3.57\% & 2.54\% & .0290 & 4.7 / 126.7 \\
+\bottomrule
+\end{tabularx}
+\caption{Yearly outcomes averaged over the three seeds. Metrics are averaged separately from counts.}
+\label{tab:yearly}
+\end{table}
+
+Both models have their lowest mean average precision in 2015 and recover no link at their 2015 cutoffs (Table~\ref{tab:yearly}). In 2020 they find the same number of links and the quantum model raises fewer false alerts. In 2025 the classical model ranks better, while its cutoffs yield about 77 alerts and 3.0 correct links per seed against about 131 alerts and 4.7 correct links for the quantum model. Figure~\ref{fig:pr} shows the precision--recall trade-off for a single seed.
+
+\subsection{Public Benchmarks}
+
+We also run adapted versions of both models on five public event streams (Wikipedia, Reddit, LastFM, UN Trade and UN Vote), using the chronological split and negative samplers of Yu et al.\ (2023) and Poursafaei et al.\ (2022), and on the OLD201k German legal citation graph under the protocol of Wendlinger et al.\ (2025). These data have no single-participant cases or sector structure. The event-stream versions score a pair with two activity terms and a compatibility term over time-sliced event graphs. The citation version uses one popularity term for the cited item and a compatibility term. Neither has a partner-tendency term. Each model uses 20 inputs defined from the history of the dataset. Event-stream runs use at most three epochs and citation runs two, with three seeds. These evaluations use one sampled negative per positive and are not comparable with the full-population merger results. Published values come from the original papers and were not rerun for these tables.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}llrrX@{}}
+\toprule
+Dataset & Negatives & Classical & Quantum & Best published \\
+\midrule
+Wikipedia & random & 95.54 $\pm$ 0.13 & 95.99 $\pm$ 0.27 & 99.03 (DyGFormer) \\
+Wikipedia & historical & 88.90 $\pm$ 0.24 & 88.65 $\pm$ 0.37 & 90.90 (GraphMixer) \\
+Wikipedia & inductive & 84.12 $\pm$ 0.51 & 84.17 $\pm$ 0.66 & 88.59 (GraphMixer) \\
+Reddit & random & 98.98 $\pm$ 0.03 & 98.85 $\pm$ 0.10 & 99.22 (DyGFormer) \\
+Reddit & historical & 83.89 $\pm$ 0.89 & 86.27 $\pm$ 0.66 & 81.57 (DyGFormer) \\
+Reddit & inductive & 87.85 $\pm$ 0.10 & 88.49 $\pm$ 0.58 & 91.67 (Causal Anonymous Walk Network) \\
+LastFM & random & 86.35 $\pm$ 0.58 & 87.57 $\pm$ 0.13 & 93.00 (DyGFormer) \\
+LastFM & historical & 90.00 $\pm$ 0.35 & 90.20 $\pm$ 0.06 & 81.57 (DyGFormer) \\
+LastFM & inductive & 72.41 $\pm$ 0.91 & 73.57 $\pm$ 0.21 & 75.49 (EdgeBank) \\
+UN Trade & random & 64.03 $\pm$ 1.29 & 64.53 $\pm$ 1.66 & 66.46 (DyGFormer) \\
+UN Trade & historical & 93.48 $\pm$ 0.63 & 92.88 $\pm$ 0.61 & 81.32 (EdgeBank) \\
+UN Trade & inductive & 89.20 $\pm$ 0.21 & 89.13 $\pm$ 0.20 & 72.97 (EdgeBank) \\
+UN Vote & random & 59.74 $\pm$ 0.02 & 59.77 $\pm$ 0.04 & 65.72 (Temporal Graph Network) \\
+UN Vote & historical & 93.41 $\pm$ 0.21 & 94.14 $\pm$ 0.21 & 84.89 (EdgeBank) \\
+UN Vote & inductive & 80.74 $\pm$ 0.13 & 80.91 $\pm$ 0.05 & 67.79 (JODIE) \\
+\bottomrule
+\end{tabularx}
+\caption{Average precision (\%) on the public event streams, mean and standard deviation over three seeds. The last column gives the highest of the nine values in Yu et al.\ (2023).}
+\label{tab:streams}
+\end{table}
+
+In Table~\ref{tab:streams}, with random negatives the classical model exceeds the best published value on 0 of 5 datasets and the quantum model on 0 of 5; with historical negatives the classical model exceeds the best published value on 4 of 5 datasets and the quantum model on 4 of 5; with inductive negatives the classical model exceeds the best published value on 2 of 5 datasets and the quantum model on 2 of 5.
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Model & Macro AP (\%) & Macro ROC-AUC (\%) \\
+\midrule
+Heterogeneous Graph Enrichment & 88.1 & 85.9 \\
+Relational Graph Convolutional Network & 85.9 & 82.8 \\
+Classical Partner-Choice Temporal Graph Neural Network & 85.48 $\pm$ 1.33 & 85.82 $\pm$ 0.76 \\
+Quantum Partner-Choice Temporal Graph Neural Network & 85.34 $\pm$ 1.51 & 85.69 $\pm$ 0.90 \\
+Variational Graph Autoencoder & 82.9 & 82.7 \\
+Graph Convolutional Network & 80.4 & 81.7 \\
+Graph Attention Network & 79.6 & 81.2 \\
+Text-only stochastic gradient descent & 72.1 & 72.6 \\
+\bottomrule
+\end{tabularx}
+\caption{OLD201k results over four date cutoffs and five test draws each. Our rows average three seeds; the other rows are published values from Wendlinger et al.\ (2025), whose models also use decision text.}
+\label{tab:legal}
+\end{table}
+
+On OLD201k the classical model reaches macro average precision of 85.48\% and the quantum model 85.34\% (Table~\ref{tab:legal}), below the published Heterogeneous Graph Enrichment value of 88.1\%.
+
+\section{Discussion}
+
+\subsection{Implications for Case Monitoring}
+
+The business use we examine is prioritizing research on company pairs from the merger registry. An analyst could use a high-scoring pair as a prompt to check public announcements, review sector overlap, or follow developments involving the two firms. At the cutoffs we tested, precision for both graph models is between 3\% and 4\%, and recall is below 3\%. The quantum model returns an average of about 313 alerts to find 10.7 observed links across the three years. The classical model returns about 284 to find 9.0. A team considering such a ranking would have to decide whether that level of review is worthwhile. We did not measure analyst time, downstream decisions, or transaction outcomes.
+
+The low recall limits what the approach can do for partner discovery: most connections that occur in a forecast year are not alerted. The two memory types give similar results, and their ordering changes with the measure and the year. The relative burden of false alerts and missed links would determine how useful either ranking is in an analyst's workflow.
+
+\subsection{Limitations}
+
+The forecast years were reused during project development, and the change of architecture was made after earlier results on those years were known. The decision thresholds were selected on the preceding validation years. The forecast-year results are exploratory. The study covers three historical forecasts and three seeds. These comparisons do not establish statistical superiority, and a future evaluation on an untouched period could produce a different ordering. The five-epoch training budget also limits what the comparison can say about each architecture after additional tuning. The literature methods on the merger data are our implementations, trained with less compute than their published settings except where noted, and on all cases.
+
+The registry snapshot supplies case initiation dates. The date a case was initiated and the date its metadata first became public may differ. We restrict features by initiation date, but historical public availability of all fields and name mappings remains unverified. Title parsing and normalization may merge distinct entities or split the same entity. Sector labels may combine revisions of the sector classification. In addition, the candidate rule leaves out firms that first enter the archive during the forecast year, and the cleaning rules exclude certain canonical participant labels. These decisions affect coverage and which links are observed.
+
+The quantum circuit is simulated; the merger runs used an Apple M1 Max GPU for the statevector arithmetic. Floating-point differences across implementations and parallel runs may contribute to variation. The encoder widths and state representations differ, and neither runtime advantage nor hardware feasibility was tested. Evaluating the memory choice more directly would require comparable encoder widths and capacity, a fixed compute budget, and replication on an untouched period.
+
+\section{Conclusion}
+
+European Commission merger histories contain information that helps rank next-year case co-participation among companies already observed. Under the same candidate definition and 20 pair inputs, the classical and simulated quantum temporal graph models give similar results: the classical model has the higher mean average precision, and the quantum model has higher pooled precision, recall and F1 at the validation-selected cutoffs. Removing single-company cases and the partner-tendency term leaves performance about unchanged with a simpler score. Both models recover few eligible links. These findings support further evaluation of case monitoring with historical networks and define the amount of evidence still needed to establish practical decision value.
+
+\section{References}
+
+\begin{icisrefs}
+Arsini, L., Straccamore, M., \& Zaccaria, A. (2023). Prediction and visualization of mergers and acquisitions using economic complexity. \emph{PLOS ONE, 18}(4), e0283217. \url{https://doi.org/10.1371/journal.pone.0283217}
+
+Bartalevich, D. (2021). European Commission merger control under Council Regulation No. 139/2004: Mapping the most expansive acquirers in merger and acquisition transactions in 2004--2015. \emph{Journal of Competition Law \& Economics, 17}(2), 380--404. \url{https://doi.org/10.1093/joclec/nhaa026}
+
+Chen, S. Y.-C., Yoo, S., \& Fang, Y.-L. L. (2022). Quantum long short-term memory. \emph{2022 IEEE International Conference on Acoustics, Speech and Signal Processing}, 8622--8626. \url{https://doi.org/10.1109/ICASSP43922.2022.9747369}
+
+European Commission. (n.d.-a). \emph{Competition Case Search}. \url{https://competition-cases.ec.europa.eu/search}
+
+European Commission. (n.d.-b). \emph{Merger control overview}. \url{https://competition-policy.ec.europa.eu/mergers/overview_en}
+
+Gulati, R., \& Gargiulo, M. (1999). Where do interorganizational networks come from? \emph{American Journal of Sociology, 104}(5), 1439--1493. \url{https://doi.org/10.1086/210179}
+
+Kogut, B. (1988). Joint ventures: Theoretical and empirical perspectives. \emph{Strategic Management Journal, 9}(4), 319--332. \url{https://doi.org/10.1002/smj.4250090403}
+
+Poursafaei, F., Huang, S., Pelrine, K., \& Rabbany, R. (2022). Towards better evaluation for dynamic link prediction. \emph{Advances in Neural Information Processing Systems, 35}, 32928--32941. \url{https://doi.org/10.52202/068431-2386}
+
+Rossi, E., Chamberlain, B., Frasca, F., Eynard, D., Monti, F., \& Bronstein, M. (2020). \emph{Temporal graph networks for deep learning on dynamic graphs}. arXiv. \url{https://arxiv.org/abs/2006.10637}
+
+Saito, T., \& Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. \emph{PLOS ONE, 10}(3), e0118432. \url{https://doi.org/10.1371/journal.pone.0118432}
+
+Schuld, M., Sweke, R., \& Meyer, J. J. (2021). Effect of data encoding on the expressive power of variational quantum-machine-learning models. \emph{Physical Review A, 103}(3), 032430. \url{https://doi.org/10.1103/PhysRevA.103.032430}
+
+Shmueli, G., \& Koppius, O. R. (2011). Predictive analytics in information systems research. \emph{MIS Quarterly, 35}(3), 553--572. \url{https://doi.org/10.2307/23042796}
+
+Wendlinger, L., Nonn, S. A., Al Zubaer, A., \& Granitzer, M. (2025). \emph{The missing link: Joint legal citation prediction using heterogeneous graph enrichment}. arXiv. \url{https://arxiv.org/abs/2506.22165}
+
+Yu, L., Sun, L., Du, B., \& Lv, W. (2023). Towards better dynamic graph learning: New architecture and unified library. \emph{Advances in Neural Information Processing Systems, 36}, 67686--67700. \url{https://doi.org/10.52202/075280-2960}
+\end{icisrefs}
+
+\appendix
+\section{Validation Thresholds}
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Model & 2015 & 2020 & 2025 \\
+\midrule
+Classical Partner-Choice Temporal Graph Neural Network & 3.741 to 5.146 & 1.890 to 3.486 & 2.590 to 5.455 \\
+Quantum Partner-Choice Temporal Graph Neural Network & 4.268 to 5.275 & 2.610 to 3.135 & 2.504 to 3.483 \\
+\bottomrule
+\end{tabularx}
+\caption{Ranges of the three validation-selected score cutoffs applied to each forecast year. Each seed uses its own fixed cutoff. Raw score scales differ by model.}
+\label{tab:thresholds}
+\end{table}
+
+\end{document}

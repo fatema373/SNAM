@@ -1,0 +1,22 @@
+{
+  "config_digest": "648759ebee2b2d44826f72f04b0c84d3df42a49351b734c91e09305231375f76",
+  "fold": {
+    "test_year": 2020,
+    "validation_year": 2019,
+    "development_last": 2018,
+    "final_last": 2019
+  },
+  "kind": "logistic",
+  "choice": {
+    "window": 0,
+    "regularization": 0.001,
+    "repeat_offset": 9.0,
+    "thresholds": {
+      "combined": 4.779716129827075,
+      "first_time": 2.356643378191639,
+      "repeat": 4.779716129827075
+    }
+  },
+  "frozen_before_test": true,
+  "validation_combined_average_precision": 0.001465186467966614
+}

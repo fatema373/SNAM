@@ -1,0 +1,100 @@
+{
+ "best_epoch": 1,
+ "validation": {
+  "random": {
+   "ap": 87.00586313626839,
+   "auc": 86.48531473592533
+  },
+  "historical": {
+   "ap": 88.76340646421184,
+   "auc": 88.5228758247896
+  },
+  "inductive": {
+   "ap": 68.37918458350642,
+   "auc": 66.10504348428047
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 88.54432639822465,
+   "auc": 88.0221369954417
+  },
+  "historical": {
+   "ap": 90.47848911192307,
+   "auc": 90.20576155734601
+  },
+  "inductive": {
+   "ap": 72.26442467576616,
+   "auc": 68.78511213472696
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 1.839933861766524,
+   "seconds": 28,
+   "improved": true,
+   "val_random_ap": 86.97689552498711,
+   "val_random_auc": 86.4586534155993,
+   "val_historical_ap": 88.75360708773745,
+   "val_historical_auc": 88.47684186286482,
+   "val_inductive_ap": 69.27899540936438,
+   "val_inductive_auc": 66.40001318716688
+  },
+  {
+   "epoch": 1,
+   "loss": 1.7821845592519625,
+   "seconds": 29,
+   "improved": true,
+   "val_random_ap": 87.00586313626839,
+   "val_random_auc": 86.48531473592533,
+   "val_historical_ap": 88.76340646421184,
+   "val_historical_auc": 88.5228758247896,
+   "val_inductive_ap": 68.37918458350642,
+   "val_inductive_auc": 66.10504348428047
+  },
+  {
+   "epoch": 2,
+   "loss": 1.7749989765021572,
+   "seconds": 30,
+   "improved": false,
+   "val_random_ap": 87.02546807550424,
+   "val_random_auc": 86.46896650076206,
+   "val_historical_ap": 88.89888957055912,
+   "val_historical_auc": 88.59858058324576,
+   "val_inductive_ap": 69.35563932608265,
+   "val_inductive_auc": 66.97723563777419
+  },
+  {
+   "epoch": 3,
+   "loss": 1.7710395189662895,
+   "seconds": 30,
+   "improved": false,
+   "val_random_ap": 86.9745663003549,
+   "val_random_auc": 86.58033436402451,
+   "val_historical_ap": 89.033812576758,
+   "val_historical_auc": 88.72680516741926,
+   "val_inductive_ap": 69.36368732816814,
+   "val_inductive_auc": 66.80129727452595
+  },
+  {
+   "epoch": 4,
+   "loss": 1.7689135872202812,
+   "seconds": 32,
+   "improved": false,
+   "val_random_ap": 86.60405590431137,
+   "val_random_auc": 86.27803949760019,
+   "val_historical_ap": 89.06953308602998,
+   "val_historical_auc": 88.7270622438064,
+   "val_inductive_ap": 70.34631167566009,
+   "val_inductive_auc": 68.0885983286473
+  }
+ ],
+ "dataset": "lastfm",
+ "model": "control_h05",
+ "seed": 2,
+ "hard": 0.5,
+ "graph": false,
+ "epochs": 10,
+ "patience": 3
+}

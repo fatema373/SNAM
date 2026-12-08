@@ -1,0 +1,30 @@
+{
+  "config_digest": "f797f495ceb7201cde39b80570a9bdea5d8ea382afd2d542f8c480f13d95c6cc",
+  "fold": {
+    "test_year": 2020,
+    "validation_year": 2019,
+    "development_last": 2018,
+    "final_last": 2019
+  },
+  "selections": {
+    "logistic": {
+      "window": 0,
+      "regularization": 0.01,
+      "validation_threshold": -3.2859941168460627,
+      "average_precision": 0.13083774671016138
+    },
+    "feature": {
+      "window": 0,
+      "regularization": 0.01,
+      "validation_threshold": -3.493333101272583,
+      "average_precision": 0.0045915291174741975
+    },
+    "graph": {
+      "window": 3,
+      "regularization": 0.01,
+      "validation_threshold": -3.8662874698638916,
+      "average_precision": 0.037451771279530824
+    }
+  },
+  "frozen_before_test": true
+}

@@ -1,0 +1,74 @@
+{
+  "graph_7yr_normalized_seed42": [
+    "graph_7yr_normalized",
+    42
+  ],
+  "graph_7yr_raw_seed42": [
+    "graph_7yr_raw",
+    42
+  ],
+  "graph_10yr_normalized_seed42": [
+    "graph_10yr_normalized",
+    42
+  ],
+  "graph_10yr_raw_seed42": [
+    "graph_10yr_raw",
+    42
+  ],
+  "features_normalized_seed42": [
+    "features_normalized",
+    42
+  ],
+  "features_raw_seed42": [
+    "features_raw",
+    42
+  ],
+  "graph_7yr_normalized_seed43": [
+    "graph_7yr_normalized",
+    43
+  ],
+  "graph_7yr_raw_seed43": [
+    "graph_7yr_raw",
+    43
+  ],
+  "graph_10yr_normalized_seed43": [
+    "graph_10yr_normalized",
+    43
+  ],
+  "graph_10yr_raw_seed43": [
+    "graph_10yr_raw",
+    43
+  ],
+  "features_normalized_seed43": [
+    "features_normalized",
+    43
+  ],
+  "features_raw_seed43": [
+    "features_raw",
+    43
+  ],
+  "graph_7yr_normalized_seed44": [
+    "graph_7yr_normalized",
+    44
+  ],
+  "graph_7yr_raw_seed44": [
+    "graph_7yr_raw",
+    44
+  ],
+  "graph_10yr_normalized_seed44": [
+    "graph_10yr_normalized",
+    44
+  ],
+  "graph_10yr_raw_seed44": [
+    "graph_10yr_raw",
+    44
+  ],
+  "features_normalized_seed44": [
+    "features_normalized",
+    44
+  ],
+  "features_raw_seed44": [
+    "features_raw",
+    44
+  ]
+}

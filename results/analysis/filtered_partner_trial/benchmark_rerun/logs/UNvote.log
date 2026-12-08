@@ -1,0 +1,4 @@
+UNvote classical 11.2 epoch 0 loss 2.4603 val {'random': 59.63, 'historical': 92.93, 'inductive': 77.74} improved
+UNvote classical 20.5 epoch 1 loss 2.4013 val {'random': 59.71, 'historical': 92.65, 'inductive': 77.93} improved
+UNvote classical 30.1 epoch 2 loss 2.3955 val {'random': 59.74, 'historical': 93.11, 'inductive': 78.43} improved
+UNvote classical 32.5 test {'random': {'ap': 59.7074320504854, 'auc': 64.92090178942256}, 'historical': {'ap': 93.40122462695729, 'auc': 94.79623905319404}, 'inductive': {'ap': 80.75826007952348, 'auc': 86.45279434969865}}

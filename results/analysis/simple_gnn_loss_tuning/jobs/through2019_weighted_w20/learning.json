@@ -1,0 +1,18 @@
+{
+  "initial_sha256": "b7bd4816db8386d6ce3db972bfdfa8ac807cdd356ed387f170174106aec934e1",
+  "samples_sha256": "ee81f768429545364e376bfd54b607937ed08f67e11f85b909d341887cb14285",
+  "graph_gradient_l1": 5.71855962855625,
+  "parameter_change_l1": 447.00344455242157,
+  "initial_loss": 1.3014811958585466,
+  "final_loss": 1.0030373824494225,
+  "last_year": 2019,
+  "window": 1,
+  "policy": "section",
+  "loss": "weighted_w20",
+  "loss_spec": {
+    "pos_weight": 20.0
+  },
+  "reused": false,
+  "checkpoint": "results/analysis/simple_gnn_loss_tuning/jobs/through2019_weighted_w20/model_through2019_1yr_section_weighted_w20.pt",
+  "seconds": 2.650602102279663
+}

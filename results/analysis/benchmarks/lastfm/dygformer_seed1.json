@@ -1,0 +1,111 @@
+{
+ "best_epoch": 8,
+ "validation": {
+  "random": {
+   "ap": 92.8975193937099,
+   "auc": 92.98131363305028
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 93.70183187812307,
+   "auc": 93.86774820702509
+  },
+  "historical": {
+   "ap": 82.56195643448628,
+   "auc": 78.45219408069491
+  },
+  "inductive": {
+   "ap": 72.17518474533749,
+   "auc": 66.05710667386975
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.3663059486932826,
+   "seconds": 1615,
+   "improved": true,
+   "val_random_ap": 90.72217473366953,
+   "val_random_auc": 90.92970049250708
+  },
+  {
+   "epoch": 1,
+   "loss": 0.34366716700747785,
+   "seconds": 1587,
+   "improved": true,
+   "val_random_ap": 91.47959874010107,
+   "val_random_auc": 91.91726707444643
+  },
+  {
+   "epoch": 2,
+   "loss": 0.3289340868546907,
+   "seconds": 1605,
+   "improved": true,
+   "val_random_ap": 92.10415145708176,
+   "val_random_auc": 92.44452433070158
+  },
+  {
+   "epoch": 3,
+   "loss": 0.3218494052006582,
+   "seconds": 1594,
+   "improved": true,
+   "val_random_ap": 92.51275838693515,
+   "val_random_auc": 92.69458964054793
+  },
+  {
+   "epoch": 4,
+   "loss": 0.3172356117894027,
+   "seconds": 1593,
+   "improved": true,
+   "val_random_ap": 92.69579010680984,
+   "val_random_auc": 92.83400030648565
+  },
+  {
+   "epoch": 5,
+   "loss": 0.3130280686677426,
+   "seconds": 1588,
+   "improved": true,
+   "val_random_ap": 92.79058526125702,
+   "val_random_auc": 92.90630807962475
+  },
+  {
+   "epoch": 6,
+   "loss": 0.3141079634823849,
+   "seconds": 1577,
+   "improved": true,
+   "val_random_ap": 92.84070195297124,
+   "val_random_auc": 92.93449949471282
+  },
+  {
+   "epoch": 7,
+   "loss": 0.31059816664401246,
+   "seconds": 1830,
+   "improved": false,
+   "val_random_ap": 92.80587341490813,
+   "val_random_auc": 92.91168994182689
+  },
+  {
+   "epoch": 8,
+   "loss": 0.30797334910098795,
+   "seconds": 1836,
+   "improved": true,
+   "val_random_ap": 92.8975193937099,
+   "val_random_auc": 92.98131363305028
+  },
+  {
+   "epoch": 9,
+   "loss": 0.30986714340420674,
+   "seconds": 1857,
+   "improved": false,
+   "val_random_ap": 92.90011065588,
+   "val_random_auc": 92.98052493065614
+  }
+ ],
+ "dataset": "lastfm",
+ "model": "dygformer",
+ "seed": 1,
+ "epochs": 10,
+ "patience": 3,
+ "smoke": 0
+}

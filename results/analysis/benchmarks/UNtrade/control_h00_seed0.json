@@ -1,0 +1,172 @@
+{
+ "best_epoch": 5,
+ "validation": {
+  "random": {
+   "ap": 69.08650207057663,
+   "auc": 73.28600389954744
+  },
+  "historical": {
+   "ap": 88.80338915592567,
+   "auc": 91.17160653215694
+  },
+  "inductive": {
+   "ap": 89.89680542087632,
+   "auc": 90.09127083559414
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 68.33778771843927,
+   "auc": 72.47623475616264
+  },
+  "historical": {
+   "ap": 89.61195029615776,
+   "auc": 91.8280498347806
+  },
+  "inductive": {
+   "ap": 89.12049578626495,
+   "auc": 90.24188921655268
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 2.50837518426575,
+   "seconds": 36,
+   "improved": true,
+   "val_random_ap": 68.13369149087933,
+   "val_random_auc": 72.72150582494329,
+   "val_historical_ap": 89.54681830572417,
+   "val_historical_auc": 91.53296561321955,
+   "val_inductive_ap": 89.74759940429716,
+   "val_inductive_auc": 89.84823697715233
+  },
+  {
+   "epoch": 1,
+   "loss": 2.457876694253733,
+   "seconds": 25,
+   "improved": true,
+   "val_random_ap": 68.70505486861973,
+   "val_random_auc": 73.07513027203177,
+   "val_historical_ap": 88.82662766026736,
+   "val_historical_auc": 91.1674734539193,
+   "val_inductive_ap": 89.89582611280002,
+   "val_inductive_auc": 90.10250057120034
+  },
+  {
+   "epoch": 2,
+   "loss": 2.4553906230878626,
+   "seconds": 19,
+   "improved": true,
+   "val_random_ap": 68.85670187349369,
+   "val_random_auc": 73.17463132311842,
+   "val_historical_ap": 89.07615601741294,
+   "val_historical_auc": 91.25641450829791,
+   "val_inductive_ap": 90.26037293271114,
+   "val_inductive_auc": 90.43557937569796
+  },
+  {
+   "epoch": 3,
+   "loss": 2.4526506403255324,
+   "seconds": 23,
+   "improved": false,
+   "val_random_ap": 68.66706737197423,
+   "val_random_auc": 72.96390730545296,
+   "val_historical_ap": 89.62320271327474,
+   "val_historical_auc": 91.5173723707449,
+   "val_inductive_ap": 90.23528855017946,
+   "val_inductive_auc": 90.370309297616
+  },
+  {
+   "epoch": 4,
+   "loss": 2.451075180616748,
+   "seconds": 22,
+   "improved": false,
+   "val_random_ap": 68.69584500730191,
+   "val_random_auc": 72.96558150556449,
+   "val_historical_ap": 89.78533300324393,
+   "val_historical_auc": 91.62645998416588,
+   "val_inductive_ap": 89.5786640074212,
+   "val_inductive_auc": 89.91690391257498
+  },
+  {
+   "epoch": 5,
+   "loss": 2.4504182963836483,
+   "seconds": 24,
+   "improved": true,
+   "val_random_ap": 69.08650207057663,
+   "val_random_auc": 73.28600389954744,
+   "val_historical_ap": 88.80338915592567,
+   "val_historical_auc": 91.17160653215694,
+   "val_inductive_ap": 89.89680542087632,
+   "val_inductive_auc": 90.09127083559414
+  },
+  {
+   "epoch": 6,
+   "loss": 2.4500550098364458,
+   "seconds": 22,
+   "improved": false,
+   "val_random_ap": 68.952591582023,
+   "val_random_auc": 73.16592635931812,
+   "val_historical_ap": 89.30091967752388,
+   "val_historical_auc": 91.36696843502722,
+   "val_inductive_ap": 89.97986302378081,
+   "val_inductive_auc": 90.17794333553955
+  },
+  {
+   "epoch": 7,
+   "loss": 2.4495387121799856,
+   "seconds": 21,
+   "improved": false,
+   "val_random_ap": 68.6451963125106,
+   "val_random_auc": 72.93546978172519,
+   "val_historical_ap": 89.08604827756578,
+   "val_historical_auc": 91.30674472796822,
+   "val_inductive_ap": 89.60682485062954,
+   "val_inductive_auc": 89.94683897255707
+  },
+  {
+   "epoch": 8,
+   "loss": 2.4489781651298492,
+   "seconds": 23,
+   "improved": false,
+   "val_random_ap": 68.77857798116254,
+   "val_random_auc": 73.082707288733,
+   "val_historical_ap": 89.77421983057758,
+   "val_historical_auc": 91.60489014578003,
+   "val_inductive_ap": 90.34995405985669,
+   "val_inductive_auc": 90.43104166269399
+  },
+  {
+   "epoch": 9,
+   "loss": 2.4490667271135185,
+   "seconds": 21,
+   "improved": false,
+   "val_random_ap": 69.06107694050931,
+   "val_random_auc": 73.23984033281997,
+   "val_historical_ap": 88.68401844997892,
+   "val_historical_auc": 91.2120035137922,
+   "val_inductive_ap": 89.13161930456283,
+   "val_inductive_auc": 89.53473173779773
+  },
+  {
+   "epoch": 10,
+   "loss": 2.4474124345752055,
+   "seconds": 20,
+   "improved": false,
+   "val_random_ap": 69.07217288486619,
+   "val_random_auc": 73.2433039631769,
+   "val_historical_ap": 88.96825322976608,
+   "val_historical_auc": 91.275345859855,
+   "val_inductive_ap": 90.09216793816469,
+   "val_inductive_auc": 90.18536344355101
+  }
+ ],
+ "dataset": "UNtrade",
+ "model": "control_h00",
+ "seed": 0,
+ "hard": 0.0,
+ "graph": false,
+ "epochs": 20,
+ "patience": 5
+}

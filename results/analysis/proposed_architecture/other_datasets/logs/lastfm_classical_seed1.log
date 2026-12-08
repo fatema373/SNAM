@@ -1,0 +1,4 @@
+lastfm classical 28.4 epoch 0 loss 2.2783 val {'random': 85.13, 'historical': 87.9, 'inductive': 67.84} improved
+lastfm classical 54.9 epoch 1 loss 2.0847 val {'random': 85.72, 'historical': 88.23, 'inductive': 68.05} improved
+lastfm classical 82.2 epoch 2 loss 2.0646 val {'random': 85.75, 'historical': 88.43, 'inductive': 68.41} 
+lastfm classical 87.2 test {'random': {'ap': 86.23838702098482, 'auc': 84.8556270307288}, 'historical': {'ap': 90.05511544578536, 'auc': 89.9588420165571}, 'inductive': {'ap': 72.39215714265579, 'auc': 67.59445787341392}}

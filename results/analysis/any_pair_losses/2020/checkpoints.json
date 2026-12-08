@@ -1,0 +1,134 @@
+{
+  "model_0_seed42": [
+    "Cross-entropy",
+    42
+  ],
+  "model_1_seed42": [
+    "Weighted cross-entropy",
+    42
+  ],
+  "model_2_seed42": [
+    "Focal loss",
+    42
+  ],
+  "model_3_seed42": [
+    "Pairwise logistic ranking",
+    42
+  ],
+  "model_4_seed42": [
+    "Average-precision surrogate",
+    42
+  ],
+  "model_5_seed42": [
+    "Mixed negatives, cross-entropy",
+    42
+  ],
+  "model_6_seed42": [
+    "Mixed negatives, pairwise ranking",
+    42
+  ],
+  "model_7_seed42": [
+    "Mixed negatives, average-precision surrogate",
+    42
+  ],
+  "model_8_seed42": [
+    "Temporal Graph Neural Network, validation-selected ranking loss",
+    42
+  ],
+  "trees_0_seed42": [
+    "Version 5 activity \u00d7 pairing",
+    42
+  ],
+  "trees_1_seed42": [
+    "Version 6 activity \u00d7 pairing",
+    42
+  ],
+  "model_9_seed43": [
+    "Cross-entropy",
+    43
+  ],
+  "model_10_seed43": [
+    "Weighted cross-entropy",
+    43
+  ],
+  "model_11_seed43": [
+    "Focal loss",
+    43
+  ],
+  "model_12_seed43": [
+    "Pairwise logistic ranking",
+    43
+  ],
+  "model_13_seed43": [
+    "Average-precision surrogate",
+    43
+  ],
+  "model_14_seed43": [
+    "Mixed negatives, cross-entropy",
+    43
+  ],
+  "model_15_seed43": [
+    "Mixed negatives, pairwise ranking",
+    43
+  ],
+  "model_16_seed43": [
+    "Mixed negatives, average-precision surrogate",
+    43
+  ],
+  "model_17_seed43": [
+    "Temporal Graph Neural Network, validation-selected ranking loss",
+    43
+  ],
+  "trees_2_seed43": [
+    "Version 5 activity \u00d7 pairing",
+    43
+  ],
+  "trees_3_seed43": [
+    "Version 6 activity \u00d7 pairing",
+    43
+  ],
+  "model_18_seed44": [
+    "Cross-entropy",
+    44
+  ],
+  "model_19_seed44": [
+    "Weighted cross-entropy",
+    44
+  ],
+  "model_20_seed44": [
+    "Focal loss",
+    44
+  ],
+  "model_21_seed44": [
+    "Pairwise logistic ranking",
+    44
+  ],
+  "model_22_seed44": [
+    "Average-precision surrogate",
+    44
+  ],
+  "model_23_seed44": [
+    "Mixed negatives, cross-entropy",
+    44
+  ],
+  "model_24_seed44": [
+    "Mixed negatives, pairwise ranking",
+    44
+  ],
+  "model_25_seed44": [
+    "Mixed negatives, average-precision surrogate",
+    44
+  ],
+  "model_26_seed44": [
+    "Temporal Graph Neural Network, validation-selected ranking loss",
+    44
+  ],
+  "trees_4_seed44": [
+    "Version 5 activity \u00d7 pairing",
+    44
+  ],
+  "trees_5_seed44": [
+    "Version 6 activity \u00d7 pairing",
+    44
+  ]
+}

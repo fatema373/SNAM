@@ -1,0 +1,191 @@
+{
+ "best_epoch": 19,
+ "validation": {
+  "random": {
+   "ap": 98.51093432296369,
+   "auc": 98.4097518531222
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 98.2876073412673,
+   "auc": 98.21913636883323
+  },
+  "historical": {
+   "ap": 88.14632956081189,
+   "auc": 83.67216076906952
+  },
+  "inductive": {
+   "ap": 87.48215495677223,
+   "auc": 82.30700975628345
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 0.36861381933019666,
+   "seconds": 96,
+   "improved": true,
+   "val_random_ap": 93.76976894699929,
+   "val_random_auc": 93.71539470550125
+  },
+  {
+   "epoch": 1,
+   "loss": 0.30171012632512106,
+   "seconds": 101,
+   "improved": true,
+   "val_random_ap": 95.7428062619022,
+   "val_random_auc": 95.51652780159682
+  },
+  {
+   "epoch": 2,
+   "loss": 0.2481883629752791,
+   "seconds": 105,
+   "improved": true,
+   "val_random_ap": 97.00327949566213,
+   "val_random_auc": 96.74567164961222
+  },
+  {
+   "epoch": 3,
+   "loss": 0.23386343865852638,
+   "seconds": 98,
+   "improved": false,
+   "val_random_ap": 96.93535889264243,
+   "val_random_auc": 96.68669648811904
+  },
+  {
+   "epoch": 4,
+   "loss": 0.23031016037308524,
+   "seconds": 103,
+   "improved": true,
+   "val_random_ap": 97.06899636606752,
+   "val_random_auc": 96.83438723108291
+  },
+  {
+   "epoch": 5,
+   "loss": 0.22109681650482374,
+   "seconds": 98,
+   "improved": true,
+   "val_random_ap": 97.22468372388234,
+   "val_random_auc": 97.05634787248229
+  },
+  {
+   "epoch": 6,
+   "loss": 0.2141366997559376,
+   "seconds": 104,
+   "improved": false,
+   "val_random_ap": 97.25228789197857,
+   "val_random_auc": 97.04349697021667
+  },
+  {
+   "epoch": 7,
+   "loss": 0.2029470364228258,
+   "seconds": 115,
+   "improved": true,
+   "val_random_ap": 97.64507948211285,
+   "val_random_auc": 97.46541726214295
+  },
+  {
+   "epoch": 8,
+   "loss": 0.1923652061541092,
+   "seconds": 118,
+   "improved": true,
+   "val_random_ap": 97.74981712875032,
+   "val_random_auc": 97.60686912860382
+  },
+  {
+   "epoch": 9,
+   "loss": 0.1879899839462318,
+   "seconds": 115,
+   "improved": true,
+   "val_random_ap": 98.01633701656985,
+   "val_random_auc": 97.89640694372989
+  },
+  {
+   "epoch": 10,
+   "loss": 0.1792650449782463,
+   "seconds": 118,
+   "improved": true,
+   "val_random_ap": 98.10566586162606,
+   "val_random_auc": 97.97841355589854
+  },
+  {
+   "epoch": 11,
+   "loss": 0.17617746615057508,
+   "seconds": 118,
+   "improved": true,
+   "val_random_ap": 98.31563620262379,
+   "val_random_auc": 98.19432742144478
+  },
+  {
+   "epoch": 12,
+   "loss": 0.17069025528548387,
+   "seconds": 120,
+   "improved": false,
+   "val_random_ap": 98.19428283044456,
+   "val_random_auc": 98.08647194592123
+  },
+  {
+   "epoch": 13,
+   "loss": 0.1685961503443753,
+   "seconds": 123,
+   "improved": true,
+   "val_random_ap": 98.32647127379062,
+   "val_random_auc": 98.22280826616361
+  },
+  {
+   "epoch": 14,
+   "loss": 0.16775398060973054,
+   "seconds": 126,
+   "improved": false,
+   "val_random_ap": 98.1771125254924,
+   "val_random_auc": 98.06284404237886
+  },
+  {
+   "epoch": 15,
+   "loss": 0.166205081501471,
+   "seconds": 126,
+   "improved": false,
+   "val_random_ap": 98.28389247836606,
+   "val_random_auc": 98.17078917281196
+  },
+  {
+   "epoch": 16,
+   "loss": 0.1626252946191527,
+   "seconds": 124,
+   "improved": true,
+   "val_random_ap": 98.39470936116598,
+   "val_random_auc": 98.29116794336782
+  },
+  {
+   "epoch": 17,
+   "loss": 0.16188265176792743,
+   "seconds": 120,
+   "improved": false,
+   "val_random_ap": 98.30270258094814,
+   "val_random_auc": 98.18616337010995
+  },
+  {
+   "epoch": 18,
+   "loss": 0.1603500047340769,
+   "seconds": 122,
+   "improved": false,
+   "val_random_ap": 98.3477924058783,
+   "val_random_auc": 98.25887802740145
+  },
+  {
+   "epoch": 19,
+   "loss": 0.15601659777202628,
+   "seconds": 114,
+   "improved": true,
+   "val_random_ap": 98.51093432296369,
+   "val_random_auc": 98.4097518531222
+  }
+ ],
+ "dataset": "wikipedia",
+ "model": "tgn",
+ "seed": 2,
+ "epochs": 20,
+ "patience": 5,
+ "smoke": 0
+}

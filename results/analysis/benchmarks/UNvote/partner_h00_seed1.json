@@ -1,0 +1,100 @@
+{
+ "best_epoch": 1,
+ "validation": {
+  "random": {
+   "ap": 59.98760012981048,
+   "auc": 65.31491765032665
+  },
+  "historical": {
+   "ap": 93.42617620817005,
+   "auc": 95.27151458310391
+  },
+  "inductive": {
+   "ap": 75.74511584218536,
+   "auc": 83.88614743549124
+  }
+ },
+ "test": {
+  "random": {
+   "ap": 59.90222100994973,
+   "auc": 65.01746119153393
+  },
+  "historical": {
+   "ap": 93.76388564652237,
+   "auc": 95.59220926473228
+  },
+  "inductive": {
+   "ap": 80.19419787833625,
+   "auc": 86.25688779468732
+  }
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "loss": 2.5854155870638493,
+   "seconds": 179,
+   "improved": true,
+   "val_random_ap": 59.9856904001577,
+   "val_random_auc": 65.23087932342321,
+   "val_historical_ap": 92.08920647124289,
+   "val_historical_auc": 93.98215916235665,
+   "val_inductive_ap": 76.33751006153643,
+   "val_inductive_auc": 83.942743221682
+  },
+  {
+   "epoch": 1,
+   "loss": 2.5600683373103306,
+   "seconds": 171,
+   "improved": true,
+   "val_random_ap": 59.98760012981048,
+   "val_random_auc": 65.31491765032665,
+   "val_historical_ap": 93.42617620817005,
+   "val_historical_auc": 95.27151458310391,
+   "val_inductive_ap": 75.74511584218536,
+   "val_inductive_auc": 83.88614743549124
+  },
+  {
+   "epoch": 2,
+   "loss": 2.5540287666746324,
+   "seconds": 149,
+   "improved": false,
+   "val_random_ap": 59.64713995810175,
+   "val_random_auc": 65.22264095708522,
+   "val_historical_ap": 93.11004210812304,
+   "val_historical_auc": 95.26232656783208,
+   "val_inductive_ap": 73.56649080349999,
+   "val_inductive_auc": 82.7181999960627
+  },
+  {
+   "epoch": 3,
+   "loss": 2.5502962881498763,
+   "seconds": 171,
+   "improved": false,
+   "val_random_ap": 59.89593934579518,
+   "val_random_auc": 65.348356235585,
+   "val_historical_ap": 94.69328345390493,
+   "val_historical_auc": 95.81159296471128,
+   "val_inductive_ap": 77.15116505690634,
+   "val_inductive_auc": 84.79427460908397
+  },
+  {
+   "epoch": 4,
+   "loss": 2.5461450343526253,
+   "seconds": 162,
+   "improved": false,
+   "val_random_ap": 59.318575382393234,
+   "val_random_auc": 65.11982659244025,
+   "val_historical_ap": 91.71728420944487,
+   "val_historical_auc": 94.70434060432723,
+   "val_inductive_ap": 73.49875887003357,
+   "val_inductive_auc": 82.73782619348043
+  }
+ ],
+ "dataset": "UNvote",
+ "model": "partner_h00",
+ "seed": 1,
+ "hard": 0.0,
+ "graph": true,
+ "epochs": 10,
+ "patience": 3
+}

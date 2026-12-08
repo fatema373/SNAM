@@ -1,0 +1,64 @@
+{
+  "checkpoint": "quantum_seed42.pt",
+  "input_sha256": "eef33f891f16439651d728195af51088d5e910606f39545cd3cd68cb8969b4d6",
+  "forecast_year": 2025,
+  "validation_year": 2024,
+  "seed": 42,
+  "test": {
+    "populations": {
+      "first_time": {
+        "threshold": 3.348216377456931,
+        "average_precision": 0.0020203100010423147,
+        "candidates": 99898816,
+        "positives": 151,
+        "true_positive": 0,
+        "false_positive": 6,
+        "false_negative": 151,
+        "true_negative": 99898659,
+        "predicted_positive": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "repeat": {
+        "threshold": 3.348216377456931,
+        "average_precision": 0.07212112961606529,
+        "candidates": 21500,
+        "positives": 33,
+        "true_positive": 5,
+        "false_positive": 114,
+        "false_negative": 28,
+        "true_negative": 21353,
+        "predicted_positive": 119,
+        "precision": 0.04201680672268908,
+        "recall": 0.15151515151515152,
+        "f1": 0.06578947368421052
+      },
+      "any": {
+        "threshold": 3.348216377456931,
+        "average_precision": 0.014314139349604342,
+        "candidates": 99920316,
+        "positives": 184,
+        "true_positive": 5,
+        "false_positive": 120,
+        "false_negative": 179,
+        "true_negative": 99920012,
+        "predicted_positive": 125,
+        "precision": 0.04,
+        "recall": 0.02717391304347826,
+        "f1": 0.032362459546925564
+      }
+    },
+    "positive_score_batch_drift": 0.0
+  },
+  "prediction_example": {
+    "pair": [
+      "DEUTSCHE BANK",
+      "SAP"
+    ],
+    "score": -3.880714050909976,
+    "threshold": 3.348216377456931,
+    "alert": false,
+    "observed": false
+  }
+}

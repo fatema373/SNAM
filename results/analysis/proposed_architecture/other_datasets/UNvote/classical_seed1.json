@@ -1,0 +1,105 @@
+{
+  "best_epoch": 2,
+  "validation": {
+    "random": {
+      "ap": 59.76680477498299,
+      "auc": 65.20005280065483
+    },
+    "historical": {
+      "ap": 93.19971504548292,
+      "auc": 94.27248159924748
+    },
+    "inductive": {
+      "ap": 76.71495166220842,
+      "auc": 83.75495979564766
+    }
+  },
+  "test": {
+    "random": {
+      "ap": 59.753229225101876,
+      "auc": 64.95237205324064
+    },
+    "historical": {
+      "ap": 93.64812487561953,
+      "auc": 94.99576919139396
+    },
+    "inductive": {
+      "ap": 80.60815664307455,
+      "auc": 86.37800047338524
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 2.495517609313404,
+      "seconds": 15,
+      "improved": true,
+      "val_random_ap": 59.660937445403675,
+      "val_random_auc": 65.05769019263269,
+      "val_historical_ap": 92.58363481143034,
+      "val_historical_auc": 93.5666965327716,
+      "val_inductive_ap": 78.28842710527024,
+      "val_inductive_auc": 84.73872843248473
+    },
+    {
+      "epoch": 1,
+      "loss": 2.4064548675782413,
+      "seconds": 14,
+      "improved": true,
+      "val_random_ap": 59.739120229585794,
+      "val_random_auc": 65.18778417427622,
+      "val_historical_ap": 92.85624470915829,
+      "val_historical_auc": 93.97127121915598,
+      "val_inductive_ap": 77.23614801657448,
+      "val_inductive_auc": 84.04107717688409
+    },
+    {
+      "epoch": 2,
+      "loss": 2.402846461518856,
+      "seconds": 14,
+      "improved": true,
+      "val_random_ap": 59.76680477498299,
+      "val_random_auc": 65.20005280065483,
+      "val_historical_ap": 93.19971504548292,
+      "val_historical_auc": 94.27248159924748,
+      "val_inductive_ap": 76.71495166220842,
+      "val_inductive_auc": 83.75495979564766
+    }
+  ],
+  "dataset": "UNvote",
+  "model": "classical",
+  "seed": 1,
+  "epochs": 3,
+  "pair_features": [
+    "pair_count_uv",
+    "pair_count_vu",
+    "pair_never",
+    "pair_log_gap",
+    "pair_decayed",
+    "u_events",
+    "u_partners",
+    "u_log_gap",
+    "u_decayed",
+    "v_events",
+    "v_partners",
+    "v_log_gap",
+    "v_decayed",
+    "common_neighbours",
+    "u_recent_events",
+    "v_recent_events",
+    "u_recent_partners",
+    "v_recent_partners",
+    "recent_common_neighbours",
+    "resource_allocation"
+  ],
+  "historical_negative_weight": 0.0,
+  "training_batch_size": 1600,
+  "evaluation_batch_size": 200,
+  "train_events": 609463,
+  "validation_events": 135298,
+  "test_events": 155119,
+  "validation_time": 1830297600.0,
+  "test_time": 2019686400.0,
+  "simulator_device": null,
+  "qubits": null
+}

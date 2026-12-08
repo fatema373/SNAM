@@ -1,0 +1,9 @@
+Model,Seeds,Macro AP,Macro ROC-AUC,AP at 20%,AP at 40%,AP at 60%,AP at 80%
+"Classical, ours",3,85.48 ± 1.33,85.82 ± 0.76,75.89 ± 4.44,86.03 ± 0.61,89.16 ± 0.12,90.83 ± 0.39
+"Quantum, ours",3,85.34 ± 1.51,85.69 ± 0.90,75.67 ± 4.44,85.90 ± 1.09,88.92 ± 0.43,90.87 ± 0.24
+Text-only stochastic gradient descent (published),-,72.1,72.6,-,-,-,-
+Graph Attention Network (published),-,79.6,81.2,-,-,-,-
+Graph Convolutional Network (published),-,80.4,81.7,-,-,-,-
+Variational Graph Autoencoder (published),-,82.9,82.7,-,-,-,-
+Relational Graph Convolutional Network (published),-,85.9,82.8,-,-,-,-
+Heterogeneous Graph Enrichment (published),-,88.1,85.9,-,-,-,-
